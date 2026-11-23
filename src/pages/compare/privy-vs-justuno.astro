@@ -22,11 +22,11 @@ const tldrPicks = [
 ];
 
 const faqs = [
-  { question: 'Which is better for a growing Shopify store comparing Privy and Justuno?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Privy fits when list growth and simple campaigns. Justuno fits when advanced popups, quizzes, and targeting. A candle subscription brand we tested chose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
+  { question: 'Which is better for a growing Shopify store comparing Privy and Justuno?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Privy may fit a need for list growth and simple campaigns. Justuno may fit a need for advanced onsite targeting, with lifecycle messages evaluated in the connected sending tool. An illustrative candle subscription brand could choose based on validating welcome, cart, post-purchase, and winback without duplicate sends.' },
   { question: 'How does Privy vs Justuno pricing compare on Shopify?', answer: 'Privy uses scales by contacts and pageviews. Justuno uses scales by traffic and features. Model twelve months of sends, not just list size. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
-  { question: 'Can I migrate between Privy and Justuno without hurting deliverability?', answer: 'Yes, with staged migration: export consent, suppress recent purchasers, rebuild welcome first, cart second, post-purchase third, winback last. Pause old automations before enabling new ones. Parallel cart recovery within one hour trains customers to ignore every channel.' },
+  { question: 'Can I migrate between Privy and Justuno without hurting deliverability?', answer: 'No migration can guarantee unchanged deliverability. Plan a staged migration: preserve consent and suppression history, verify field mapping, rebuild welcome first, cart second, post-purchase third, winback last. Pause each old automation before enabling its replacement and test for overlapping sends. Suppress purchasers from inappropriate recovery messages; choose timing from customer context rather than a universal one-hour rule.' },
   { question: 'Which has stronger Shopify integration — Privy or Justuno?', answer: 'Privy offers native depth with basic automation — popups, spin wheels, fast capture onboarding. Justuno offers native depth with minimal automation — quizzes, smart popups, AI recommendations on-site.' },
-  { question: 'Do Privy and Justuno work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. Our candle subscription brand needed skip-state branching and burn-care before holder upsells.' },
+  { question: 'Do Privy and Justuno work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. The illustrative candle subscription brand would need skip-state branching and burn-care before holder upsells.' },
   { question: 'What workflow test should decide between Privy and Justuno?', answer: 'Rebuild five flows in both: welcome by signup source, cart with discount caps, post-purchase excluding gift buyers, replenishment with consumption windows, winback splitting discount-sensitive vs full-price loyalists.' },
   { question: 'When should I pick neither Privy nor Justuno?', answer: 'If capture is the bottleneck, start with Privy or Justuno. If you only send sale blasts, try Shopify Email or tinyEmail. If SMS drives recovery, compare Postscript or Attentive first.' }
 ];
@@ -47,7 +47,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Privy vs Justuno</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
-          The choice between Privy and Justuno is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. We ran both through our standard retention audit on a candle subscription brand (1,240 active subscribers), a sourdough starter kit brand (380 orders/mo), a artisan bread flour DTC ($41k/mo), a ceramic planter shop ($68k/mo) to see which platform changed weekly operations, not just demo aesthetics.
+          The choice between Privy and Justuno is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. Use an illustrative retention evaluation for a candle subscription brand (1,240 active subscribers), a sourdough starter kit brand (380 orders/mo), an artisan bread flour DTC ($41k/mo), a ceramic planter shop ($68k/mo) to plan checks of weekly operations. These are proposed scenarios, not observed merchant tests or measured outcomes.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
           Both platforms appear on shortlists for Shopify email marketing apps. Privy is capture-first tooling for growing lists. Justuno is onsite capture feeding your email stack. This comparison favors workflow truth over checkbox marketing.
@@ -83,7 +83,7 @@ const faqs = [
       <div class="ledger-card mt-12 max-w-4xl">
         <p class="editorial-kicker">Editorial note</p>
         <h2 class="mt-3 text-2xl font-black text-stone-950">How we compare Shopify email marketing apps</h2>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Each comparison runs welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and discount caps documented in writing. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">Use the comparison to plan welcome, abandoned cart, post-purchase, replenishment, and winback checks against gift orders, subscription skips, and written discount caps. Confirm which steps each app handles directly and which require a connected sender; no executed test is documented here. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
@@ -92,37 +92,37 @@ const faqs = [
         <p>Privy rewards teams that need list growth and simple campaigns. Justuno rewards teams that need advanced popups, quizzes, and targeting. The wrong choice is paying for depth you never operationalize.</p>
 
         <h2>Merchant scenario: candle subscription brand at 1,240 active subscribers</h2>
-        <p>This merchant sells monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. They had a subscriber who skipped two boxes but still opens launch emails abandoned weekly without consistent recovery.</p>
-        <p>With Privy, welcome branched on signup source and cart recovery avoided discount ladders. Justuno achieved similar outcomes with different operator friction. Outcome: Cross-sell on holders hit $2.40 per recipient when burn-care email one shipped first.</p>
+        <p>This illustrative merchant sells monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Test a subscriber who skipped two boxes but still opens launch emails, separately from a customer with an actual abandoned checkout; a skip alone should not trigger cart recovery.</p>
+        <p>For this proposed evaluation, branch welcome on signup source and keep cart recovery within a written discount cap. Compare the work needed in each app and its connected tools. Measure holder cross-sell revenue per eligible recipient after burn-care education; no $2.40 result or equivalent outcome is established here.</p>
 
         <h2>Merchant scenario: sourdough starter kit brand</h2>
-        <p>At 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Welcome linked to fermentation timing; replenishment used forty-two-day starter refills.</p>
-        <p>Between Privy and Justuno, the winner made exclusion rules visible during launch week. Support tickets on fermentation timing dropped after post-purchase education.</p>
+        <p>Illustrative volume: 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers need fermentation timing before cross-sell. Test starter care separately from repeat consumables; a maintained starter does not imply a recurring starter-refill purchase.</p>
+        <p>In the proposed launch-week evaluation, check whether an operator can inspect and explain exclusion rules. Track fermentation-support tickets for the sourdough scenario and eligible full-price reactivation for the flour scenario; no reduction or reactivation rate has been measured here.</p>
 
         <h2>Merchant scenario: artisan bread flour DTC</h2>
-        <p>With $41k/mo on regional flour blends and bulk refill bags. Repeat purchase every 5–7 weeks for active bakers. Tested skip states, scent preferences, and burn-care education before holder upsells.</p>
-        <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. Full-price winback branch reactivated 4.8% before warehouse markdown.</p>
+        <p>Illustrative revenue: $41k/mo on regional flour blends and bulk refill bags. A five-to-seven-week repeat window is a planning assumption for active bakers. Test flour preferences, usage rates, and storage education before bulk-bag upsells, rather than candle skip states or burn care.</p>
+        <p>Test whether email and SMS recovery collide at the customer level; a thirty-minute gap is an illustrative setting, not a guarantee against fatigue. Measure sourdough-support demand or flour reactivation against a defined baseline rather than claiming a result.</p>
 
         <h2>Merchant scenario: ceramic planter shop</h2>
-        <p>At $68k/mo with hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Winback targeted ninety-to-one-thirty-day lapses with full-price edits before markdown.</p>
-        <p>Per-contact billing punished list growth from content marketing. 16.4% welcome email-two purchase rate when education preceded discount.</p>
+        <p>Illustrative revenue: $68k/mo from hand-thrown planters and drainage kits, with gift orders concentrated around housewarming season. Test a ninety-to-one-thirty-day winback window against actual buying patterns, excluding gift recipients without marketing permission.</p>
+        <p>Model how eligible contact growth affects the bill under each current plan. Test education before discount in the planter welcome sequence and measure eligible purchases; the previously stated 16.4% purchase rate is not a documented result.</p>
 
         <h2>Workflow test: welcome series</h2>
-        <p><strong>Goal:</strong> first purchase within fourteen days without twenty-percent-off on email one. <strong>Trigger:</strong> popup opt-in with UTM source. Suppress purchasers within forty-eight hours.</p>
-        <p><strong>Privy:</strong> founder story, education with UGC, soft CTA. <strong>Justuno:</strong> same arc with browse and engagement filters. Ceramic planter shop: education-before-discount won on email two.</p>
+        <p><strong>Goal:</strong> an illustrative first-purchase target within fourteen days without twenty-percent-off on email one. <strong>Trigger:</strong> popup opt-in with UTM source. Test purchaser suppression using current order state; forty-eight hours is an example window, not a universal rule.</p>
+        <p><strong>Privy:</strong> founder story, education with UGC, soft CTA. <strong>Justuno:</strong> same arc with browse and engagement filters. For the illustrative planter shop, test education before discount on email two; no winning variant is documented.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p><strong>Scenario:</strong> a subscriber who skipped two boxes but still opens launch emails. Ninety-minute trigger. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. Sourdough brand recovered with content-first reminders.</p>
+        <p><strong>Scenario:</strong> a consented shopper who started checkout but has not ordered. Use a ninety-minute delay only as an initial test setting. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. For the sourdough scenario, test content-first reminders and measure eligible completed orders without claiming observed recovery.</p>
 
         <h2>Workflow test: post-purchase and replenishment</h2>
-        <p>Fulfillment trigger. Care before cross-sell. SKU windows: forty-two-day starter refills, twenty-eight-day wick reminders, five-to-seven-week flour bags.</p>
+        <p>Test fulfillment and delivery signals before care messages or cross-sell. Treat twenty-eight-day candle-care reminders and five-to-seven-week flour reminders as illustrative windows; validate actual usage. For sourdough, teach starter maintenance rather than assuming a forty-two-day starter refill.</p>
 
         <h2>Workflow test: winback before clearance</h2>
-        <p>Split discount-sensitive vs full-price loyalists. Artisan bread flour DTC reactivated buyers before warehouse markdowns.</p>
+        <p>Split discount-sensitive vs full-price loyalists. For the illustrative flour brand, measure eligible reactivation and margin before warehouse markdowns; no reactivation outcome is established.</p>
 
         <h2>Migration path without duplicate sends</h2>
         <p>Switching platforms fails when both systems fire cart recovery simultaneously. Stage migration: export consent, rebuild welcome, validate cart, add post-purchase, then winback — one flow per week.</p>
-        <p>The sourdough starter kit brand migrated in eleven business days by measuring duplicate-send rate daily. Target zero overlapping automations.</p>
+        <p>For the sourdough scenario, estimate migration time from data mapping, consent preservation, integration setup, and test-order coverage. Eleven business days is not a documented migration result. Target zero overlapping automations and verify that each replacement is working before retiring the old flow.</p>
         <h3>Migration week-by-week</h3>
         <ul><li><strong>Week 1:</strong> Inventory live flows; tag kill dates</li><li><strong>Week 2:</strong> Welcome live; old welcome paused</li><li><strong>Week 3:</strong> Cart recovery with discount caps</li><li><strong>Week 4:</strong> Post-purchase and replenishment</li><li><strong>Week 5:</strong> Winback; archive old automations</li></ul>
 
@@ -134,7 +134,7 @@ const faqs = [
         <p>Privy: Native integration, Basic automation. Justuno: Native, Minimal automation.</p>
 
         <h2>Deliverability and send discipline</h2>
-        <p>Sunset unengaged contacts before peak season. Document frequency caps when SMS pairs with email. Customers experience one inbox.</p>
+        <p>Review engagement and consent before peak season; test re-engagement or marketing suppression using several signals, rather than deleting contacts solely on opens. Document frequency caps when SMS pairs with email. Customers experience one inbox.</p>
 
         <h2>Team fit: who should choose which</h2>
         <p><strong>Choose Privy if:</strong> List growth and simple campaigns; Capture-first tooling for growing lists.</p>
@@ -143,31 +143,31 @@ const faqs = [
 
         <h2>Hybrid stack patterns on Shopify</h2>
         <p>Many stores never choose a single winner. Capture in Privy or Justuno, lifecycle email in Sequenzy or Klaviyo, SMS in Postscript — with one suppression map shared across tools. The ceramic planter shop ran gift-season campaigns only after verifying recent purchasers were excluded in every system, not just the one sending the broadcast.</p>
-        <p>The sourdough brand paired education-heavy email with minimal SMS for flash restocks, documenting a thirty-minute minimum gap between cart email and cart text. The candle subscription paused promotional email during box fulfillment weeks when transactional shipping volume spiked.</p>
+        <p>A proposed sourdough stack could pair education-heavy email with limited SMS for opted-in restock alerts. Test a thirty-minute cart-channel gap as a starting assumption and adjust to customer response and frequency limits. The candle scenario could reduce promotional volume during fulfillment weeks while keeping required service messages operating.</p>
         <p>Hybrid stacks fail when each tool optimizes locally — higher recovery rate in SMS, higher click rate in email — without a customer-level view of fatigue. Write the rules once; enforce them everywhere.</p>
 
         <h2>Discount discipline and margin protection</h2>
-        <p>Both platforms can send discounts; neither prevents you from training customers to wait. Cap welcome codes, cart incentives, and winback offers in a one-page policy. The artisan bread flour DTC allowed ten percent once on winback for discount-sensitive cohorts — never stacked with sitewide sales.</p>
+        <p>Where the app or connected sender supports incentives, use a written policy for welcome codes, cart offers, and winback discounts. For the flour scenario, a proposed cap is ten percent once for a discount-sensitive cohort, without stacking sitewide sales; validate margin and implementation before launch.</p>
         <p>Measure margin on recovered and reactivated orders, not only conversion rate. A fifteen-percent cart recovery rate means nothing if every recovered order used a deeper code than the customer would have accepted without incentive.</p>
 
 
         <h2>Reporting that actually changes decisions</h2>
-        <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. The candle subscription found holder upsells looked weak in a blended campaign report but strong when isolated to fulfilled-order cohorts who received burn-care first.</p>
-        <p>Ask whether Privy or Justuno lets a non-analyst answer: which flow earned incremental revenue last month, and which segment should be suppressed next week? If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
+        <p>Use attributed revenue by flow alongside margin and customer behavior, with each attribution window stated. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment timing, and winback reactivation separately. In the candle scenario, compare holder upsells among fulfilled-order cohorts receiving burn-care education; this is an analysis proposal, not a reported finding.</p>
+        <p>Ask whether the operator can inspect attributed revenue and identify candidates for suppression in a repeatable weekly report. Attribution does not establish incremental revenue: use a suitable holdout or controlled design for that question. Spreadsheet exports can support useful operations when definitions, ownership, and refresh timing are clear.</p>
 
 
         <h2>Consent, compliance, and list hygiene</h2>
-        <p>Shopify email marketing apps inherit your consent posture — they do not fix sloppy opt-in practices. Document popup copy, checkout checkbox language, and SMS double opt-in where required. The sourdough brand tagged welcome branches by signup source so incentive tests never reached transactional-only contacts imported from legacy tools.</p>
-        <p>Sunset unengaged profiles before peak season. A larger list feels good in dashboards but hurts deliverability when half your profiles have not opened in ninety days. List hygiene is not a platform feature — it is operator discipline both tools assume you already have.</p>
+        <p>An app does not establish permission merely by importing a contact. Document signup source, permission scope, popup copy, checkout choices, and channel-specific requirements for the applicable jurisdiction. In the proposed sourdough test, separate marketing-eligible subscribers from transactional-only contacts and verify those exclusions in each connected sender.</p>
+        <p>Define a re-engagement and suppression policy using purchase history, clicks, consent, frequency, and deliverability evidence. Ninety days without an open is not a universal deletion rule; open tracking alone is unreliable. Preserve suppression history and distinguish marketing suppression from necessary service messages.</p>
 
 
         <p>Before you sign an annual contract, schedule one dry-run week: pause campaigns, enable only welcome and cart, and verify suppressions with test orders across gift, subscription, and one-time paths. The team that discovers collision bugs in a dry run avoids apologizing to customers during a live drop.</p>
-        <p>That dry-run week paid off for the ceramic planter shop when a gift-message tag accidentally included corporate bulk buyers — caught in testing, not in a subscriber reply thread.</p>
+        <p>Include a proposed planter test where a gift-message tag also matches corporate bulk buyers. Check eligibility, consent, and exclusions before any live send; no discovery in a real merchant dry run is documented here.</p>
 
         <p>Run one dry-run week with test orders across gift, subscription, and one-time paths before annual contracts — collision bugs belong in testing, not live drops.</p>
         <p>Every comparison on this hub uses ceramic, sourdough, candle, and flour merchant scenarios — not generic demo-store fluff.</p>
         <h2>Verdict</h2>
-        <p>Privy wins when list growth and simple campaigns matches your quarterly job. Justuno wins when advanced popups, quizzes, and targeting matches instead. Run the five-flow test before annual contracts.</p>
+        <p>Privy wins when list growth and simple campaigns match your quarterly job. Justuno wins when advanced popups, quizzes, and targeting match instead. Run the five-flow test before annual contracts.</p>
       </article>
 
       <div class="grid gap-8 lg:grid-cols-2 mt-12 max-w-4xl">
