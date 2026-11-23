@@ -29,7 +29,7 @@ const apps = [
 
 <BaseLayout title={title} description={description} site={site} path={path}>
   <ArticleSchema title={title} description={description} siteName={site.name} domain={site.domain} path={path} />
-  <main class="container page-stack">
+  <div class="container page-stack">
     <a class="link text-sm" href="/guides">← All operator guides</a>
     <p class="eyebrow mt-6">Shopify email marketing apps</p>
     <h1>{title}</h1>
@@ -77,5 +77,5 @@ const apps = [
     <h2>Decision rules that prevent buyer’s remorse</h2>
     <ul><li>Choose native Shopify event depth when product and order context drives the business case.</li><li>Choose send-based economics only after modeling peak campaigns and automation together.</li><li>Choose SMS separately when consent, quiet hours, and opt-outs need a dedicated owner.</li><li>Choose the simpler tool when the team cannot staff advanced branching and reporting.</li><li>Document export, domain ownership, suppression logic, and rollback before signing an annual plan.</li></ul>
     <p>For the next step, use the <a class="link" href="/guides/implementation-plan">implementation plan</a>, review <a class="link" href="/guides/consent-compliance">consent and compliance</a>, and check <a class="link" href="/guides/deliverability">deliverability</a>. Browse the <a class="link" href="/apps">app directory</a> or compare alternatives when a finalist fails the pilot.</p>
-  </main>
+  </div>
 </BaseLayout>
