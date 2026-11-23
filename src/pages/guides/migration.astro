@@ -58,7 +58,7 @@ const klaviyo = appBySlug('klaviyo')!;
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Document monthly send volume, profile count, and SMS credits</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Assign internal owner for post-launch flow edits</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Run one workflow on paper: trigger, audience, suppression, offer, metric</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit consent sources and timestamps for email and SMS</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit purpose and channel permission, evidence and timestamps separately for email and SMS; apply current opt-outs before every send</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Block major changes during BFCM prep unless incident-driven</li>
       </ul>
     </div>
@@ -76,7 +76,7 @@ const klaviyo = appBySlug('klaviyo')!;
       <p class="editorial-kicker">Weekly operating rhythm</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-stone-800">Cadence that keeps Migration playbook honest</h2>
       <p>Monday: scan flow collision alerts and discount exposure by segment.</p>
-      <p>Wednesday: segment orphan audit — any segment with no send purpose in 60 days merges or deletes.</p>
+      <p>Wednesday: review segments with no recent send purpose; check flow, reporting and exclusion dependencies before retiring a definition. Retain the suppression records needed to prevent opted-out contacts from being reactivated.</p>
       <p>Friday: revenue and margin review per active automation, not campaign vanity metrics.</p>
     </div>
 
@@ -95,7 +95,7 @@ const klaviyo = appBySlug('klaviyo')!;
     <div class="prose-shopify mb-12">
       <h2>Measurement and proof</h2>
       <p>Define one primary metric for this playbook — incremental revenue, deliverability rate, or discount exposure cap.</p>
-      <p>Compare 14-day before/after when changing rules; hold out 5–10% where possible.</p>
+      <p>Compare matched 14-day before/after windows descriptively, accounting for seasonality and audience changes. For causal lift, plan a randomized eligible cohort holdout for optional marketing with adequate sample size and observation time; required service messages remain outside that holdout. Compare net contribution over matched windows after refunds, discounts counted once, COGS, fulfillment, software, SMS, migration and operator costs.</p>
       <p>Share results with finance using the same definition as <a class="link" href="/guides/revenue-attribution">revenue attribution</a>.</p>
     </div>
 
@@ -120,9 +120,9 @@ const klaviyo = appBySlug('klaviyo')!;
 
     <div class="prose-shopify mb-12">
       <h2>Deep dive: Migration playbook in three acts</h2>
-      <p>Act one — diagnose. Export what you have today: live flows, segments, discount codes, consent sources, and last 90 days send volume. Migration playbook fails when teams skip inventory and jump to new tooling.</p>
+      <p>Act one — diagnose. Export live flows, segments, discount codes, purpose/channel permission evidence, current opt-outs and last 90 days send volume. Reconcile the latest suppression and purchase state before activation; an old consent timestamp does not override a newer opt-out. Inventory queued sends as well as flow definitions.</p>
       <p>Act two — design. Write rules a new hire could execute: triggers, audiences, suppressions, offer caps, and metrics. Sequenzy accelerates this with agent-first prompts; Klaviyo requires explicit boolean documentation.</p>
-      <p>Act three — prove. Hold out where ethical, measure incrementally, and publish results internally so merchandising stops requesting ad-hoc blasts that break migration playbook discipline.</p>
+      <p>Act three — prove. Give each message purpose one live sender and queue owner. Validate the replacement in shadow mode or mutually exclusive eligible cohorts; pause and reconcile old queues before cutover. Recheck permission, suppression and purchase state at dispatch, exit obsolete recovery after purchase, and deduplicate replayed events using stable event/order and purpose identifiers. Keep required service delivery outside optional marketing holdouts and report attributed revenue separately from causal lift.</p>
     </div>
 
     <div class="card mb-12 overflow-x-auto">
