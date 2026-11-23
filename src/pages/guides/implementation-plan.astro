@@ -57,8 +57,8 @@ const klaviyo = appBySlug('klaviyo')!;
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Inventory live automations with triggers, delays, and known bugs</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Document monthly send volume, profile count, and SMS credits</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Assign internal owner for post-launch flow edits</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Run one workflow on paper: trigger, audience, suppression, offer, metric</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit consent sources and timestamps for email and SMS</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Run one workflow on paper: trigger, eligible audience, suppression, offer, metric; name one live sender per purpose, recheck purchase state before dispatch, and deduplicate replayed events</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit purpose- and channel-specific permission evidence and timestamps; recheck current opt-outs and suppression before each send</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Block major changes during BFCM prep unless incident-driven</li>
       </ul>
     </div>
@@ -76,7 +76,7 @@ const klaviyo = appBySlug('klaviyo')!;
       <p class="editorial-kicker">Weekly operating rhythm</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-stone-800">Cadence that keeps Implementation plan honest</h2>
       <p>Monday: scan flow collision alerts and discount exposure by segment.</p>
-      <p>Wednesday: segment orphan audit — any segment with no send purpose in 60 days merges or deletes.</p>
+      <p>Wednesday: review segments with no send purpose in 60 days. Check flow dependencies before retiring a segment definition; preserve consent, opt-out, and suppression records so reimports cannot reactivate excluded recipients.</p>
       <p>Friday: revenue and margin review per active automation, not campaign vanity metrics.</p>
     </div>
 
@@ -95,7 +95,7 @@ const klaviyo = appBySlug('klaviyo')!;
     <div class="prose-shopify mb-12">
       <h2>Measurement and proof</h2>
       <p>Define one primary metric for this playbook — incremental revenue, deliverability rate, or discount exposure cap.</p>
-      <p>Compare 14-day before/after when changing rules; hold out 5–10% where possible.</p>
+      <p>Use a 14-day before/after comparison as a descriptive check, not proof of causal lift. For optional marketing, consider a randomized eligible holdout sized for the decision and purchase cycle; keep required service messages outside the holdout. Compare matched cohorts and windows, net of discounts, refunds, fulfillment, platform, channel, integration, and operating costs.</p>
       <p>Share results with finance using the same definition as <a class="link" href="/guides/revenue-attribution">revenue attribution</a>.</p>
     </div>
 
