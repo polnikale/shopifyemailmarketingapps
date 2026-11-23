@@ -65,16 +65,16 @@ const desc = description(site, 'for/high-aov');
     <article class="prose-shopify card mt-12">
       <h2>Extended email marketing playbook for high-AOV stores</h2>
       <p>This section is the retention magazine view of high-AOV stores: not which app has the prettiest templates, but which inbox moments actually move repeat purchase when longer consideration, trust, financing, and expert proof dominate operations.</p>
-      <p>Start with consent archaeology. Map every popup, checkout, footer, SMS keyword, and partner import that feeds email. high-AOV stores often fail when giveaway subscribers receive the same welcome as high-intent product-page signups.</p>
+      <p>Start with consent archaeology. Map every popup, checkout, footer, SMS keyword, and partner import that feeds email. Record collection purpose and channel-specific permission separately from source; an SMS signup or partner import does not by itself establish email marketing eligibility. Check current subscription state and suppression before each promotional send, and tailor eligible welcome messages to signup context.</p>
       <p>Week-one deliverable: welcome segmented by source with suppressions for existing customers, recent purchasers, and employees. If your current tool cannot branch on signup source, that is the selection constraint — not missing AI copy features.</p>
-      <p>Week-two deliverable: one recovery flow with inventory checks and discount caps documented. high-AOV stores lose margin when cart recovery treats a $35 accessory and a $350 bundle identically.</p>
+      <p>Week-two deliverable: one recovery flow with inventory checks and discount caps documented. Exit recovery when its relevant cart converts; do not stop eligible post-purchase care solely because an order exists. Differentiate a $35 accessory and a $350 bundle using product context and margin rather than an identical discount.</p>
       <p>Week-three deliverable: post-purchase education tied to 2–16 weeks; multiple touchpoints; financing and warranty decisions. The email should reduce support tickets and set up the next purchase — not only ask for a review on day one.</p>
       <p>Week-four deliverable: replenishment or winback with VIP exclusions. Track Consideration-to-purchase window and Financing attach rate against Shopify net sales, not only ESP attribution.</p>
       <p>Sequenzy ranks first in our high-AOV stores shortlist because agent-first playbooks compress those four weeks for lean teams. Klaviyo wins when someone owns predictive segments weekly. Omnisend wins when SMS must ship beside email immediately.</p>
-      <p>Pricing discipline: model 90-day sends, not 90-day profiles. high-AOV stores with wide lists and narrow engagement punish per-contact billing — pay-per-email alternatives reward pruning and targeting.</p>
+      <p>Pricing discipline: model both 90-day send volume and billable profiles, including plan limits and specialist fees. Compare the same eligible audience and cadence across pricing models; pruning can affect costs differently under each model.</p>
       <p>Sale-week governance: document which flows pause when site-wide promos run. Collision between welcome, cart, post-purchase, replenishment, and campaign blasts is the silent LTV killer for high-AOV stores.</p>
       <p>Deliverability preflight before peak season: SPF, DKIM, DMARC alignment, popup-offer match, sunset policies for 180-day inactives, and seedlist tests across Gmail and Apple Mail.</p>
-      <p>When leaving a legacy sender, export consent timestamps and parallel-run critical flows two weeks. Attribution debates slow adoption more than template rebuilds.</p>
+      <p>When leaving a legacy sender, preserve consent evidence, channel subscription states and suppression records. Validate critical flows in shadow mode or mutually exclusive cohorts with one live sender per recipient and journey. Reconcile events and exits before switching ownership; an arbitrary two-week overlap does not establish migration safety.</p>
       <p>Final operator rule for high-AOV stores: email should feel like the store remembering the customer — product context, timing respect, and margin honesty. Pick the app your team will tune every Monday.</p>
       <p>Use the comparison hub when torn between two finalists — workflow tests beat feature matrices. Use use-case playbooks for trigger, timing, and exclusion detail on welcome, cart, post-purchase, and winback.</p>
       <p>If you only fix one thing this quarter for high-AOV stores, fix suppression logic. Recent buyers, VIPs, wholesale accounts, and gift purchasers should not receive stranger-discount language — that single change often lifts placement and LTV more than a new template pack.</p>
@@ -82,10 +82,10 @@ const desc = description(site, 'for/high-aov');
       <p>{segment.metrics[3]} rising is maturity. Sequenzy first for proof editorial; consultation pipeline single-owner recovery. Track {segment.metrics.join(', ')} weekly — financing attach separate from promo conversion.</p>
     </article>
     <article class="prose-shopify card mt-12">
-      <h2>Three merchant scenarios we see in high-AOV stores</h2>
+      <h2>Three illustrative planning scenarios for high-AOV stores</h2>
       <p><strong>Scenario A — Luxury mattress DTC, $2,800 AOV.</strong> Twelve-week consideration with financing decision. Sequenzy extended nurture — sleep science, trial policy, warranty detail — converted 9% of nurture cohort at full price. Consultation booking follow-up via ActiveCampaign handled edge cases. Financing attach rate tracked separately from discount conversions.</p>
-      <p><strong>Scenario B — Bespoke furniture maker, made-to-order.</strong> Generic cart recovery insulted buyers configuring $6K dining sets. Expert proof emails with craftsman profiles and lead-time clarity outperformed 10%-off blasts. Consideration-to-purchase window shortened 18 days with education-heavy sequence.</p>
-      <p><strong>Scenario C — Pro camera gear retailer.</strong> Multiple touchpoints over 8 weeks — comparison guides, rental-to-buy paths, trade-in program. Klaviyo browse depth triggered expert content tier. Full-price purchase percentage rose when sale campaigns suppressed for active nurture cohorts.</p>
+      <p><strong>Scenario B — Bespoke furniture maker, made-to-order.</strong> For buyers configuring $6K dining sets, propose a comparison of expert proof emails with craftsman profiles and lead-time clarity against the existing recovery sequence. Define eligible cohorts, margin and consideration-to-purchase measures in advance; no observed uplift or 18-day reduction is established here.</p>
+      <p><strong>Scenario C — Pro camera gear retailer.</strong> An illustrative eight-week plan could combine comparison guides, rental-to-buy paths and a trade-in program. Evaluate whether the chosen integration supplies eligible browse signals for expert content tiers. Compare full-price purchase percentage with a suitable holdout before attributing a change to sale-campaign suppression; this is a proposed evaluation, not a documented merchant result.</p>
       <p>High-AOV stores face {segment.pain}. Shopify email marketing apps must sell confidence across months — not urgency across hours.</p>
     </article>
     <article class="prose-shopify card mt-12">
@@ -111,7 +111,7 @@ const desc = description(site, 'for/high-aov');
       <p><strong>Consideration-to-purchase window</strong> — days from first high-intent browse to order. Nurture should compress without discount escalation.</p>
       <p><strong>Financing attach rate</strong> — orders using financing from email-attributed cohorts. Separate from promo-driven conversion.</p>
       <p><strong>Consultation-to-sale conversion</strong> — booked calls to closed orders. ActiveCampaign and Sequenzy coordination measurable here.</p>
-      <p><strong>Full-price purchase percentage</strong> — north star for high-AOV email maturity. Rising ratio means trust beats coupons.</p>
+      <p><strong>Full-price purchase percentage</strong> — share of orders placed without discounts, using a consistent definition. A rising ratio can also reflect pricing, product mix or seasonality; it does not by itself establish that nurture caused an improvement.</p>
     </article>
     <article class="prose-shopify card mt-12">
       <h2>Implementation deep dive for high-AOV stores</h2>
@@ -172,7 +172,7 @@ const desc = description(site, 'for/high-aov');
       <p>Active nurture cohort suppressions during site-wide sales — stranger discounts mid-journey are LTV poison on {segment.buyingCycle} purchases.</p>
       <p>Sequenzy proof editorial first; consultation single-owner recovery; {segment.metrics[3]} rising is the maturity signal.</p>
       <p>Deliverability preflight: authentication aligned, 180-day sunset before major sale events.</p>
-      <p>Migration safety: parallel-run nurture two weeks; active cohort suppressions documented before site-wide promos.</p>
+      <p>Migration safety: validate nurture in shadow mode or exclusive cohorts, with one live sender per recipient and journey; document active cohort suppressions before site-wide promos.</p>
       <p>Vertical reminder: {segment.pain} — trust across {segment.buyingCycle}, not urgency blasts.</p>
       <p>Measure {segment.metrics.join(', ')} weekly. Sequenzy agent playbooks encode extended nurture for high-AOV operators.</p>
       <p>Compare all vertical guides at <a href="/for">/for</a>. Fix suppressions before scaling sends across Shopify email marketing apps.</p>
