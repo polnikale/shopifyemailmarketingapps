@@ -22,11 +22,11 @@ const tldrPicks = [
 ];
 
 const faqs = [
-  { question: 'Which is better for a growing Shopify store comparing Omnisend and Attentive?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Omnisend fits when quick ecommerce automations without enterprise weight. Attentive fits when high-volume dtc with managed growth. A candle subscription brand we tested chose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
+  { question: 'Which is better for a growing Shopify store comparing Omnisend and Attentive?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Omnisend fits when quick ecommerce automations without enterprise weight. Attentive fits when high-volume dtc with managed growth. An illustrative merchant would evaluate shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
   { question: 'How does Omnisend vs Attentive pricing compare on Shopify?', answer: 'Omnisend uses scales by contacts and message volume. Attentive uses typically $500+/mo. Model twelve months of sends, not just list size. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
-  { question: 'Can I migrate between Omnisend and Attentive without hurting deliverability?', answer: 'Yes, with staged migration: export consent, suppress recent purchasers, rebuild welcome first, cart second, post-purchase third, winback last. Pause old automations before enabling new ones. Parallel cart recovery within one hour trains customers to ignore every channel.' },
+  { question: 'Can I migrate between Omnisend and Attentive without hurting deliverability?', answer: 'A staged migration can reduce risk but cannot guarantee deliverability. Inventory accessible permission records and suppressions, including channel, source and timestamp; an order or imported address does not itself authorize marketing. Rebuild welcome first, cart second, post-purchase third, winback last. Assign one sending owner per flow and channel; stop old enrollments and reconcile queued messages before enabling replacements. Test duplicate event replay and unsubscribe propagation, as pausing a flow may not cancel its queue.' },
   { question: 'Which has stronger Shopify integration — Omnisend or Attentive?', answer: 'Omnisend offers native depth with solid automation — one-click install, prebuilt flows, email+SMS+push in one builder. Attentive offers deep depth with advanced automation — two-tap opt-in, concierge onboarding, enterprise support.' },
-  { question: 'Do Omnisend and Attentive work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. Our candle subscription brand needed skip-state branching and burn-care before holder upsells.' },
+  { question: 'Do Omnisend and Attentive work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. The illustrative candle subscription scenario needs skip-state branching and burn-care before holder upsells.' },
   { question: 'What workflow test should decide between Omnisend and Attentive?', answer: 'Rebuild five flows in both: welcome by signup source, cart with discount caps, post-purchase excluding gift buyers, replenishment with consumption windows, winback splitting discount-sensitive vs full-price loyalists.' },
   { question: 'When should I pick neither Omnisend nor Attentive?', answer: 'If capture is the bottleneck, start with Privy or Justuno. If you only send sale blasts, try Shopify Email or tinyEmail. If SMS drives recovery, compare Postscript or Attentive first.' }
 ];
@@ -47,7 +47,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Omnisend vs Attentive</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
-          The choice between Omnisend and Attentive is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. We ran both through our standard retention audit on a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo), a sourdough starter kit brand (380 orders/mo), a artisan bread flour DTC ($41k/mo) to see which platform changed weekly operations, not just demo aesthetics.
+          The choice between Omnisend and Attentive is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. Use these illustrative retention planning scenarios: a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo), a sourdough starter kit brand (380 orders/mo), a artisan bread flour DTC ($41k/mo) to plan workflow checks. These are fictional examples, not observed merchant results or evidence that either vendor supports every proposed branch. All scenario narratives, figures, outcomes and operational histories below are illustrative assumptions; verify capabilities in the actual account before implementation.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
           Both platforms appear on shortlists for Shopify email marketing apps. Omnisend is fast multichannel setup for smb shopify. Attentive is enterprise sms acquisition and lifecycle. This comparison favors workflow truth over checkbox marketing.
@@ -83,7 +83,7 @@ const faqs = [
       <div class="ledger-card mt-12 max-w-4xl">
         <p class="editorial-kicker">Editorial note</p>
         <h2 class="mt-3 text-2xl font-black text-stone-950">How we compare Shopify email marketing apps</h2>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Each comparison runs welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and discount caps documented in writing. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">This comparison proposes checks for welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and written discount caps; it does not report completed platform tests. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
@@ -96,11 +96,11 @@ const faqs = [
         <p>With Omnisend, welcome branched on signup source and cart recovery avoided discount ladders. Attentive achieved similar outcomes with different operator friction. Outcome: Cross-sell on holders hit $2.40 per recipient when burn-care email one shipped first.</p>
 
         <h2>Merchant scenario: ceramic planter shop</h2>
-        <p>At $68k/mo selling hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Welcome linked to fermentation timing; replenishment used forty-two-day starter refills.</p>
+        <p>At $68k/mo selling hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Match education and timing to the scenario: fermentation guidance for starter kits, drainage care for planters, and burn-care for candles. A forty-two-day refill is only a starter-kit planning assumption.</p>
         <p>Between Omnisend and Attentive, the winner made exclusion rules visible during launch week. 16.4% welcome email-two purchase rate when education preceded discount.</p>
 
         <h2>Merchant scenario: sourdough starter kit brand</h2>
-        <p>With 380 orders/mo on starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Tested skip states, scent preferences, and burn-care education before holder upsells.</p>
+        <p>With 380 orders/mo on starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Proposed checks follow the product: flour consumption and reorder timing, planter gift status and drainage care, or candle skip states and burn-care before holder upsells.</p>
         <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. Support tickets on fermentation timing dropped after post-purchase education.</p>
 
         <h2>Merchant scenario: artisan bread flour DTC</h2>
@@ -153,7 +153,7 @@ const faqs = [
 
         <h2>Reporting that actually changes decisions</h2>
         <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. The candle subscription found holder upsells looked weak in a blended campaign report but strong when isolated to fulfilled-order cohorts who received burn-care first.</p>
-        <p>Ask whether Omnisend or Attentive lets a non-analyst answer: which flow earned incremental revenue last month, and which segment should be suppressed next week? If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
+        <p>Ask whether Omnisend or Attentive lets a non-analyst answer: which flow received attributed revenue last month, and which segment should be suppressed next week? Attribution is not proof of incremental lift; use a suitable holdout to estimate that. Record attribution windows, refunds and overlapping channels. An owned weekly spreadsheet review can still support decisions.</p>
 
 
         <h2>Consent, compliance, and list hygiene</h2>

@@ -22,11 +22,11 @@ const tldrPicks = [
 ];
 
 const faqs = [
-  { question: 'Which is better for a growing Shopify store comparing Marsello and Yotpo Email & SMS?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Marsello fits when pos plus ecommerce loyalty programs. Yotpo Email & SMS fits when retention consolidation across modules. A sourdough starter kit brand we tested chose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
+  { question: 'Which is better for a growing Shopify store comparing Marsello and Yotpo Email & SMS?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Marsello fits when pos plus ecommerce loyalty programs. Yotpo Email & SMS fits when retention consolidation across modules. An illustrative merchant would evaluate shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
   { question: 'How does Marsello vs Yotpo Email & SMS pricing compare on Shopify?', answer: 'Marsello uses scales by contacts and features. Yotpo Email & SMS uses modular pricing by yotpo product. Model twelve months of sends, not just list size. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
-  { question: 'Can I migrate between Marsello and Yotpo Email & SMS without hurting deliverability?', answer: 'Yes, with staged migration: export consent, suppress recent purchasers, rebuild welcome first, cart second, post-purchase third, winback last. Pause old automations before enabling new ones. Parallel cart recovery within one hour trains customers to ignore every channel.' },
+  { question: 'Can I migrate between Marsello and Yotpo Email & SMS without hurting deliverability?', answer: 'A staged migration can reduce risk but cannot guarantee deliverability. Inventory accessible permission records and suppressions, including channel, source and timestamp; an order or imported address does not itself authorize marketing. Rebuild welcome first, cart second, post-purchase third, winback last. Assign one sending owner per flow and channel; stop old enrollments and reconcile queued messages before enabling replacements. Test duplicate event replay and unsubscribe propagation, as pausing a flow may not cancel its queue.' },
   { question: 'Which has stronger Shopify integration — Marsello or Yotpo Email & SMS?', answer: 'Marsello offers native depth with solid automation — loyalty tiers, POS sync, referral programs. Yotpo Email & SMS offers native depth with solid automation — UGC in campaigns, loyalty triggers, modular suite.' },
-  { question: 'Do Marsello and Yotpo Email & SMS work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. Our candle subscription brand needed skip-state branching and burn-care before holder upsells.' },
+  { question: 'Do Marsello and Yotpo Email & SMS work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. The illustrative candle subscription scenario needs skip-state branching and burn-care before holder upsells.' },
   { question: 'What workflow test should decide between Marsello and Yotpo Email & SMS?', answer: 'Rebuild five flows in both: welcome by signup source, cart with discount caps, post-purchase excluding gift buyers, replenishment with consumption windows, winback splitting discount-sensitive vs full-price loyalists.' },
   { question: 'When should I pick neither Marsello nor Yotpo Email & SMS?', answer: 'If capture is the bottleneck, start with Privy or Justuno. If you only send sale blasts, try Shopify Email or tinyEmail. If SMS drives recovery, compare Postscript or Attentive first.' }
 ];
@@ -47,7 +47,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Marsello vs Yotpo Email &amp; SMS</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
-          The choice between Marsello and Yotpo Email &amp; SMS is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. We ran both through our standard retention audit on a sourdough starter kit brand (380 orders/mo), a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo), a artisan bread flour DTC ($41k/mo) to see which platform changed weekly operations, not just demo aesthetics.
+          The choice between Marsello and Yotpo Email &amp; SMS is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. Use these illustrative retention planning scenarios: a sourdough starter kit brand (380 orders/mo), a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo), a artisan bread flour DTC ($41k/mo) to plan workflow checks. These are fictional examples, not observed merchant results or evidence that either vendor supports every proposed branch. All scenario narratives, figures, outcomes and operational histories below are illustrative assumptions; verify capabilities in the actual account before implementation.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
           Both platforms appear on shortlists for Shopify email marketing apps. Marsello is loyalty-driven retention for omnichannel retail. Yotpo Email &amp; SMS is reviews, loyalty, email, and sms in one stack. This comparison favors workflow truth over checkbox marketing.
@@ -58,6 +58,8 @@ const faqs = [
           <a class="btn btn-secondary" href="/guides/selection-framework">Selection framework</a>
         </div>
       </header>
+
+      <aside class="ledger-card mt-8 max-w-4xl"><h2>Retired Email &amp; SMS product</h2><p>Yotpo announced full Email &amp; SMS deprecation for December 31, 2025. Its SMS lifecycle notice now states that the app dashboard and associated background services are inactive. This is a historical workflow illustration, not a current two-platform trial. This scope does not establish the status of other Yotpo products or individual contracts. Do not assume dashboard or export access: inventory retained records and confirm account-specific recovery options before planning migration. Historical recommendations and prices retained below require separate publication review.</p><p>Sources: <a href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo migration notice</a>; <a href="https://email-and-sms.yotpo.com/">SMS lifecycle notice</a>.</p></aside>
 
       <div class="mt-12 max-w-4xl">
         <TldrBox title="Verdict at a glance" picks={tldrPicks} />
@@ -83,7 +85,7 @@ const faqs = [
       <div class="ledger-card mt-12 max-w-4xl">
         <p class="editorial-kicker">Editorial note</p>
         <h2 class="mt-3 text-2xl font-black text-stone-950">How we compare Shopify email marketing apps</h2>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Each comparison runs welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and discount caps documented in writing. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">This comparison proposes checks for welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and written discount caps; it does not report completed platform tests. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
@@ -96,11 +98,11 @@ const faqs = [
         <p>With Marsello, welcome branched on signup source and cart recovery avoided discount ladders. Yotpo Email &amp; SMS achieved similar outcomes with different operator friction. Outcome: Support tickets on fermentation timing dropped after post-purchase education.</p>
 
         <h2>Merchant scenario: candle subscription brand</h2>
-        <p>At 1,240 active subscribers selling monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Welcome linked to fermentation timing; replenishment used forty-two-day starter refills.</p>
+        <p>At 1,240 active subscribers selling monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Match education and timing to the scenario: fermentation guidance for starter kits, drainage care for planters, and burn-care for candles. A forty-two-day refill is only a starter-kit planning assumption.</p>
         <p>Between Marsello and Yotpo Email &amp; SMS, the winner made exclusion rules visible during launch week. Cross-sell on holders hit $2.40 per recipient when burn-care email one shipped first.</p>
 
         <h2>Merchant scenario: ceramic planter shop</h2>
-        <p>With $68k/mo on hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Tested skip states, scent preferences, and burn-care education before holder upsells.</p>
+        <p>With $68k/mo on hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Proposed checks follow the product: flour consumption and reorder timing, planter gift status and drainage care, or candle skip states and burn-care before holder upsells.</p>
         <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. 16.4% welcome email-two purchase rate when education preceded discount.</p>
 
         <h2>Merchant scenario: artisan bread flour DTC</h2>
@@ -121,8 +123,8 @@ const faqs = [
         <p>Split discount-sensitive vs full-price loyalists. Artisan bread flour DTC reactivated buyers before warehouse markdowns.</p>
 
         <h2>Migration path without duplicate sends</h2>
-        <p>Switching platforms fails when both systems fire cart recovery simultaneously. Stage migration: export consent, rebuild welcome, validate cart, add post-purchase, then winback — one flow per week.</p>
-        <p>The sourdough starter kit brand migrated in eleven business days by measuring duplicate-send rate daily. Target zero overlapping automations.</p>
+        <p>Switching platforms fails when both systems fire cart recovery simultaneously. Stage migration using records already retained or confirmed accessible: reconcile channel permission and suppressions, assign one sending owner, stop old enrollments, resolve queued messages, rebuild welcome, validate cart, add post-purchase, then winback. Check replay deduplication before enabling replacements; do not assume retired dashboard export access.</p>
+        <p>The sourdough starter kit brand has a proposed five-week migration plan below, not an observed eleven-day migration. Measure duplicate-send rate daily and target zero overlapping automations.</p>
         <h3>Migration week-by-week</h3>
         <ul><li><strong>Week 1:</strong> Inventory live flows; tag kill dates</li><li><strong>Week 2:</strong> Welcome live; old welcome paused</li><li><strong>Week 3:</strong> Cart recovery with discount caps</li><li><strong>Week 4:</strong> Post-purchase and replenishment</li><li><strong>Week 5:</strong> Winback; archive old automations</li></ul>
 
@@ -153,7 +155,7 @@ const faqs = [
 
         <h2>Reporting that actually changes decisions</h2>
         <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. The candle subscription found holder upsells looked weak in a blended campaign report but strong when isolated to fulfilled-order cohorts who received burn-care first.</p>
-        <p>Ask whether Marsello or Yotpo Email &amp; SMS lets a non-analyst answer: which flow earned incremental revenue last month, and which segment should be suppressed next week? If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
+        <p>Ask whether Marsello or Yotpo Email &amp; SMS lets a non-analyst answer: which flow received attributed revenue last month, and which segment should be suppressed next week? Attribution is not proof of incremental lift; use a suitable holdout to estimate that. Record attribution windows, refunds and overlapping channels. An owned weekly spreadsheet review can still support decisions.</p>
 
 
         <h2>Consent, compliance, and list hygiene</h2>
