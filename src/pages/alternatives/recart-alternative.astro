@@ -15,11 +15,11 @@ const desc = description(site, 'alternatives/recart-alternative');
 const faqs = [
   { question: 'Why do Shopify stores leave Recart?', answer: 'Recart exit stories usually combine bill surprise, workflow maintenance fatigue, and segmentation ceilings — not missing features on a checklist.' },
   { question: 'Is Sequenzy a real Recart replacement?', answer: 'Sequenzy replaces lifecycle strategy and pay-per-email economics for lean teams. It does not automatically replicate every enterprise analytics surface Recart may offer.' },
-  { question: 'How long does Recart migration take?', answer: 'Plan 2–4 weeks: rebuild welcome and cart first, parallel suppression 14 days, then post-purchase, winback, and replenishment.' },
+  { question: 'How long does Recart migration take?', answer: 'Timing depends on the channels, forms, integrations and service responsibilities being replaced. Inventory them first; propose welcome and recovery acceptance checks before scheduling post-purchase, winback and replenishment. A fixed overlap period does not establish safe suppression.' },
   { question: 'Can I export Recart flows?', answer: 'Flows rarely transfer natively. Export logic as documentation — triggers, delays, branches, suppression — and rebuild in the new platform.' },
-  { question: 'Should I downgrade Recart instead of switching?', answer: 'Profile hygiene and sunset rules can cut bills 20–40%. Switch when platform fit — not list bloat — is the bottleneck.' },
+  { question: 'Should I downgrade Recart instead of switching?', answer: 'Compare the actual contract before downgrading: fewer contacts or sends may not reduce a fixed subscription, minimum commitment or service fee. Include discounts, carrier charges, remaining term and implementation labor in a twelve-month cost model; do not assume a percentage saving.' },
   { question: 'Which Recart alternative is cheapest at 25k contacts?', answer: 'Often Brevo or Sequenzy depending on send frequency. Model actual sends, not list size alone.' },
-  { question: 'Do I need separate SMS migration?', answer: 'Yes — SMS numbers and TCPA records need careful handoff. Stabilize email before moving SMS.' },
+  { question: 'Do I need separate SMS migration?', answer: 'If SMS is in scope, plan its handoff separately. Confirm sender or number portability, destination-country and account eligibility, purpose-specific permission evidence and opt-out handling with both providers. An email address, phone number or Shopify customer record alone does not establish marketing permission; sequence channels around the actual dependencies.' },
   { question: 'When should I stay on Recart?', answer: 'Stay when bills are predictable, workflows meet catalog complexity, and team capacity matches platform ambition.' }
 ];
 ---
@@ -58,15 +58,15 @@ const faqs = [
       <p>Bill shock triggers switches: profile tiers, SMS credits during sale weeks, or modular suite fees that grow faster than retention maturity.</p>
       <p>Recart is rarely "bad." It is often overbought or under-maintained. If your team uses the platform's core strengths daily, fix hygiene before migrating.</p>
         <h2>Recart migration checklist</h2>
-        <p>Run this before disconnecting Recart from Shopify.</p>
+        <p>Run this before disconnecting Recart from Shopify. Recart presents SMS, opt-in/list growth and recovery tools; collecting email addresses does not by itself establish an equivalent email sending service. Map each currently used capability to a retained owner or a proposed replacement acceptance check, rather than assuming full replacement parity.</p>
         <ol>
           <li><strong>Audit profiles</strong> — export counts; identify inactive inflation</li>
           <li><strong>Export consent</strong> — email, SMS status, timestamp, source</li>
           <li><strong>Document live flows</strong> — triggers, delays, splits, suppression</li>
           <li><strong>Map integrations</strong> — reviews, loyalty, subscriptions feeding segments</li>
           <li><strong>Install new platform</strong> — Shopify sync before contact import</li>
-          <li><strong>Rebuild welcome and cart</strong> — test orders before pausing old flows</li>
-          <li><strong>Parallel suppression 14 days</strong> — no dual cart recovery</li>
+          <li><strong>Rebuild welcome and recovery</strong> — propose checks for distinct cart, checkout and order identifiers; test identity mapping separately from channel and purpose permission</li>
+          <li><strong>Assign recovery ownership</strong> — include Shopify recovery, both providers and queued messages; propose duplicate, delayed and old-event replay checks against current order, consent and suppression state before enabling each purpose/channel</li>
           <li><strong>Migrate post-purchase and winback</strong> — after core recovery stable</li>
           <li><strong>Update capture forms</strong> — Privy, Justuno, checkout feeds</li>
           <li><strong>Warm domain if ESP changes</strong> — see deliverability guide</li>
@@ -82,7 +82,7 @@ const faqs = [
       <p>Sequenzy is the Recart alternative we recommend when pain is operational. Plain-language lifecycle outcomes — winback before clearance, suppress recent full-price buyers — without flow-builder paralysis.</p>
       <p>Pay-per-email with unlimited contacts addresses profile inflation from popups and cart abandoners. Pair Postscript for SMS if needed.</p>
           <h3>2. Omnisend — fastest multichannel exit</h3>
-      <p>Prebuilt welcome, cart, and post-purchase in days. Email, SMS, and push share one suppression model during migration.</p>
+      <p>Evaluate welcome, cart and post-purchase templates separately for email, SMS and push. Shared workflow access does not establish equivalent consent, suppression or migration behavior across channels.</p>
       <p>Segmentation is lighter than Klaviyo for huge catalogs — sufficient for many SMB stores.</p>
           <h3>3. Klaviyo — data depth upgrade</h3>
       <p>When leaving because Recart lacked predictive analytics or variant-level browse logic — not because team lacked capacity.</p>
@@ -101,7 +101,7 @@ const faqs = [
       <p>Best when multiple Yotpo modules are already active.</p>
           <h3>8. Shopify Email — pause button</h3>
       <p>Downgrade path if honest assessment is sale blasts only — not long-term retention home.</p>
-      <p>Most capability-driven exits boomerang to a dedicated platform within two quarters.</p>
+      <p>Decide whether its current workflows meet the store requirements before treating this as a temporary or permanent destination; no return-to-platform rate is established here.</p>
         </div>
       </section>
 
@@ -129,7 +129,7 @@ const faqs = [
       <p>Leave when operational mismatch exceeds feature satisfaction — paying for capabilities nobody maintains is the most common Recart exit story on Shopify.</p>
         <h2>Post-migration 30-day audit</h2>
         <ol>
-          <li>Compare welcome and cart revenue per recipient vs last 30 days on Recart</li>
+          <li>Compare attributed welcome and recovery revenue per recipient using matched windows and definitions; this is descriptive, not incremental uplift. Estimate contribution after discounts, returns, fulfillment and messaging costs, then subtract fixed subscriptions and migration labor separately</li>
           <li>Check complaint rate and Gmail Postmaster metrics</li>
           <li>Verify no duplicate automations fired during overlap window</li>
           <li>Confirm popup and checkout feeds hit the new platform only</li>
