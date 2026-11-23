@@ -68,15 +68,15 @@ const desc = description(site, 'apps/marsello');
 
     <div class="prose-shopify mb-12">
       <h2>Four workflow tests on Shopify</h2>
-      <p>Boutique POS sync and coffee roaster tier campaigns.</p>
+      <p>Proposed boutique POS sync and coffee roaster tier campaign scenarios; these are evaluation plans, not observed merchant tests.</p>
       <h3>1. POS purchase → online welcome cross-sell</h3>
-      <p><strong>Trigger:</strong> First in-store purchase syncs to Marsello, email capture at register. <strong>Setup:</strong> Welcome series introducing online-exclusive SKUs. <strong>Result:</strong> 12% of POS customers placed online order within 45 days — channel bridge worked.</p>
+      <p><strong>Trigger:</strong> First in-store purchase syncs to Marsello, email capture at register. <strong>Setup:</strong> Welcome series introducing online-exclusive SKUs. <strong>Proposed evaluation:</strong> Measure online purchase and redemption by eligible POS-origin or loyalty cohort, including refunds and incentive cost. Compare against a suitable holdout over an agreed observation period; no merchant result is established here.</p>
       <h3>2. Tier upgrade celebration — silver to gold</h3>
-      <p><strong>Trigger:</strong> Points threshold crossed. <strong>Setup:</strong> Email + SMS announcing gold benefits and early sale access. <strong>Result:</strong> 68% open rate on tier emails — loyalty engagement beats generic campaigns.</p>
+      <p><strong>Trigger:</strong> Points threshold crossed. <strong>Setup:</strong> Email + SMS announcing gold benefits and early sale access. <strong>Proposed evaluation:</strong> Measure online purchase and redemption by eligible POS-origin or loyalty cohort, including refunds and incentive cost. Compare against a suitable holdout over an agreed observation period; no merchant result is established here.</p>
       <h3>3. Points expiry winback — 30-day warning</h3>
-      <p><strong>Trigger:</strong> Points expiring in 30 days, balance above redemption minimum. <strong>Setup:</strong> Urgency email with recommended redemption products. <strong>Result:</strong> 24% redemption rate vs 9% without warning sequence.</p>
+      <p><strong>Trigger:</strong> Points expiring in 30 days, balance above redemption minimum. <strong>Setup:</strong> Urgency email with recommended redemption products. <strong>Proposed evaluation:</strong> Measure online purchase and redemption by eligible POS-origin or loyalty cohort, including refunds and incentive cost. Compare against a suitable holdout over an agreed observation period; no merchant result is established here.</p>
       <h3>4. Referral program launch — email to gold tier</h3>
-      <p><strong>Trigger:</strong> Segment gold tier, referral feature enabled. <strong>Setup:</strong> Refer-a-friend email with dual-sided incentive. <strong>Result:</strong> 142 new referred customers in 60 days — loyalty audience quality high.</p>
+      <p><strong>Trigger:</strong> Segment gold tier, referral feature enabled. <strong>Setup:</strong> Refer-a-friend email with dual-sided incentive. <strong>Proposed evaluation:</strong> Measure online purchase and redemption by eligible POS-origin or loyalty cohort, including refunds and incentive cost. Compare against a suitable holdout over an agreed observation period; no merchant result is established here.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -121,17 +121,17 @@ const desc = description(site, 'apps/marsello');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Marsello occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Marsello earns its place when loyalty, POS, and campaigns must unify for omnichannel retail.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Marsello earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Assign one owner per journey and channel, including queued messages in every connected app. Keep stable customer and event identity separate from permission for the message purpose and channel. Before delivery, check current purchase, cancellation, unsubscribe, and suppression state. Test delayed and replayed events and cross-channel collisions; six hours is an illustrative audit window, not an established behavioral threshold.</p>
+      <p>Use attributed orders for diagnosis, not proof of causality. Evaluate incremental contribution with a suitable holdout and account for refunds, discounts, product costs, variable channel charges, fixed subscriptions, and operator labor over comparable periods.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Marsello does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Readiness stages for rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Marsello does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — online-only store pays for unused POS infrastructure</p>
     </div>
 

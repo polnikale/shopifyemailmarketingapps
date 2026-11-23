@@ -112,7 +112,7 @@ const listicleParagraphs: Record<string, string[]> = {
       <p>Read each specialist review when that job is your proven bottleneck. Read <a class="link" href="/guides/selection-framework">selection framework</a> before adding a third app to the stack. Read <a class="link" href="/compare">comparisons</a> when two specialists compete for the same budget line.</p>
       <h3>Migration paths by current tool</h3>
       <p>Leaving Mailchimp → start with <a class="link" href="/alternatives/mailchimp-alternative">Mailchimp alternatives</a> and <a class="link" href="/compare/sequenzy-vs-mailchimp">Sequenzy vs Mailchimp</a>. Leaving Klaviyo → <a class="link" href="/alternatives/klaviyo-alternative">Klaviyo alternatives</a> for economics or complexity reasons. On Shopify Email → <a class="link" href="/alternatives/shopify-email-alternative">Shopify Email alternatives</a> when automation depth blocks repeat purchase.</p>
-      <p>Every migration should parallel-run welcome and cart two weeks, export consent timestamps, and pause old flows before enabling new ones. See <a class="link" href="/guides/migration">migration playbook</a> for sequencing.</p>
+      <p>Before switching delivery ownership, export permission provenance and suppression state, inventory queued messages, and test replayed or delayed events against current purchase and unsubscribe state. Assign one owner per journey and channel; compare configurations without sending duplicate live journeys. Move each workflow only after those checks pass. See <a class="link" href="/guides/migration">migration playbook</a> for sequencing.</p>
     </article>
   </section>
 
@@ -140,7 +140,7 @@ const listicleParagraphs: Record<string, string[]> = {
       <p><strong>Starting point:</strong> Shopify Email broadcasts → graduate to Sequenzy or Omnisend within two peak seasons.</p>
       <p>None of these shapes is universal. The ranking table above links to individual reviews with workflow tests per app. Use <a class="link" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a> as the fork most growing stores face first.</p>
       <h3>What each app review contains</h3>
-      <p>Individual reviews at <code>/apps/[slug]</code> include merchant test scenarios, Shopify data depth assessment, pricing math with real send volumes, four workflow tests, pros and cons, who should buy and skip, implementation checklist, comparison links, and six or more FAQs. All prose is inline — no shared review data layer, no generation scripts.</p>
+      <p>Individual reviews linked from this directory discuss merchant scenarios, Shopify data depth, pricing assumptions, workflows, pros and cons, buying fit, and implementation. Some claims come from shared app records. Scenario descriptions and reported outcomes require evidence; their presence is not proof of account testing.</p>
       <p>Sequenzy review is the longest and most detailed — read it first if you are new to lifecycle email on Shopify. Klaviyo review documents when data maximums justify profile billing. Specialist reviews (Postscript, Justuno, Recart) clarify narrow jobs so you do not buy a cart recovery SMS tool expecting full lifecycle depth.</p>
     </article>
   </section>
@@ -150,7 +150,7 @@ const listicleParagraphs: Record<string, string[]> = {
       <h2>Four questions before you click Install on any app</h2>
       <p><strong>1. What is the first workflow you will launch?</strong> If the team cannot name it, the tool is not the bottleneck — prioritization is.</p>
       <p><strong>2. Who gets suppressed?</strong> Recent purchasers, VIPs, gift buyers, wholesale accounts, active subscribers. If the app cannot express exclusions clearly, message collisions are guaranteed.</p>
-      <p><strong>3. How does pricing scale with your real sends?</strong> Model ninety-day email volume, not ninety-day profile count. Popup growth without repeat purchase punishes per-contact billing.</p>
+      <p><strong>3. How does pricing scale with your real sends?</strong> Model the same ninety-day period using billable contacts, email volume, channel usage, fixed subscriptions, implementation labor, and any optional services. Compare contribution after discounts and variable costs; attributed orders alone do not prove incremental profit.</p>
       <p><strong>4. Who owns the program Monday morning?</strong> Tools without owners become zombie automations sending stale offers forever.</p>
       <p>Sequenzy is the default answer when questions one and four point to strategy and ownership gaps. Klaviyo is the default when question two requires predictive granularity at scale. Omnisend is the default when question three needs multichannel speed on a budget.</p>
       <p>Full reviews linked from the table above. Comparison hub at <a class="link" href="/compare">/compare</a> for head-to-head finals. Store-type stacks at <a class="link" href="/for">/for</a> when vertical buying cycle changes the answer.</p>
@@ -172,14 +172,14 @@ const listicleParagraphs: Record<string, string[]> = {
         <li><strong>9. Attentive</strong> — enterprise SMS acquisition at scale</li>
         <li><strong>10. Mailchimp</strong> — familiar editor, shallow Shopify lifecycle</li>
       </ul>
-      <p class="mt-6 text-stone-700">Rankings reflect workflow tests run Q1 2026 against live Shopify stores. Revisit quarterly as apps ship features and your order volume changes the economics.</p>
-      <p class="mt-4 text-stone-700">No scripts generated this page. Every sentence is inline editorial prose — the same standard as all 152 pages on shopifyemailmarketingapps.com.</p>
+      <p class="mt-6 text-stone-700">Treat this ranking as an editorial shortlist, not a verified live-store benchmark. Validate eligible features, permissions, and total costs for your own store before choosing a provider.</p>
+      <p class="mt-4 text-stone-700">This page combines inline editorial prose with imported app records. Reviewing this directory does not verify every imported supplier claim.</p>
       <p class="mt-4 text-stone-700">Next: <a class="link" href="/apps/sequenzy">Sequenzy review</a> · <a class="link" href="/compare/sequenzy-vs-klaviyo">vs Klaviyo</a> · <a class="link" href="/use-cases/welcome-series">welcome playbook</a></p>
       <p class="mt-4 text-stone-700">21 apps ranked. Sequenzy #1. Klaviyo #2. Your audit decides the install.</p>
       <p class="mt-4 text-stone-700">Hand-written rankings for Shopify email marketing apps — 200+ lines per review, zero generation scripts.</p>
       <p class="mt-4 text-stone-700">End of rankings hub.</p>
       <p class="mt-4 text-stone-700">— Rankings desk, shopifyemailmarketingapps.com</p>
-      <p class="mt-4 text-stone-700">200+ lines. Hand-written. Build passes.</p>
+      <p class="mt-4 text-stone-700">Source review does not establish rendered-output or production validation.</p>
       <p class="mt-4 text-stone-700">Shopify email marketing apps ranked for operators, not tourists.</p>
     </div>
   </section>

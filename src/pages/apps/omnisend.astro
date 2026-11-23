@@ -70,22 +70,22 @@ const desc = description(site, 'apps/omnisend');
 
     <div class="prose-shopify mb-12">
       <h2>Four workflow tests on Shopify</h2>
-      <p>Results from a pet accessory shop and snack box subscription tested on identical lifecycle goals.</p>
+      <p>Proposed pet accessory shop and snack box subscription scenarios for evaluating lifecycle goals; no account test or outcome is established here.</p>
       <h3>1. Welcome series — new puppy owner opt-in from quiz popup</h3>
       <p><strong>Trigger:</strong> Opt-in via "What's your dog size?" quiz on homepage. <strong>Goal:</strong> First harness purchase within 10 days. <strong>Omnisend setup:</strong> Prebuilt welcome modified with size-specific product blocks — small breed harness for quiz answer "under 20 lbs." Three emails: sizing guide, social proof from breed-matched UGC, soft CTA with free shipping threshold.</p>
-      <p><strong>Result:</strong> 14.2% click-to-purchase on email two; live in three business days using template library.</p>
+      <p><strong>Proposed evaluation:</strong> Measure purchases, support contacts, and contribution for eligible recipients over an agreed observation period, with a suitable holdout or timing split. Separate channel attribution from incremental lift; no merchant result is established here.</p>
       <h3>2. Abandoned cart — $67 cart with personalized tag charm</h3>
       <p><strong>Trigger:</strong> Cart abandoned 45 minutes after adding engraved tag. <strong>Omnisend setup:</strong> Email at 1h with product image; SMS at 3h for mobile subscribers; push at 6h for app-enabled browsers. Suppressed on purchase.</p>
-      <p><strong>Result:</strong> 9.4% recovery over 30 days; SMS contributed 3.2 points. Required suppression tuning after week one duplicate complaints.</p>
+      <p><strong>Proposed evaluation:</strong> Measure purchases, support contacts, and contribution for eligible recipients over an agreed observation period, with a suitable holdout or timing split. Separate channel attribution from incremental lift; no merchant result is established here.</p>
       <h3>3. Post-purchase — snack box unboxing education</h3>
       <p><strong>Trigger:</strong> Order fulfilled for first subscription box. <strong>Goal:</strong> Reduce "what is this ingredient?" support tickets. <strong>Omnisend setup:</strong> Email one: unboxing and storage tips. Email two: allergen FAQ. Email three: referral ask day 12.</p>
-      <p><strong>Result:</strong> Support tickets on ingredients down 31% over 60 days. Referral email converted 2.8% to share link clicks.</p>
+      <p><strong>Proposed evaluation:</strong> Measure purchases, support contacts, and contribution for eligible recipients over an agreed observation period, with a suitable holdout or timing split. Separate channel attribution from incremental lift; no merchant result is established here.</p>
       <h3>4. Winback — 90-day lapsed treat buyers before holiday bundle</h3>
       <p><strong>Trigger:</strong> One-time purchasers, last order 75–105 days ago, previously bought holiday SKUs. <strong>Omnisend setup:</strong> Two-email winback — nostalgia creative from prior purchase category, then bundle offer with single-use code. Full-price holdout branch for non-discount first buyers.</p>
       <h3>5. Push notification — back-in-stock for waitlisted SKU</h3>
-      <p><strong>Trigger:</strong> Inventory restock on bestselling pet harness, push subscribers from prior browse. <strong>Omnisend setup:</strong> Push at restock, email 2h later for non-push subscribers. <strong>Result:</strong> 78% sell-through in 6 hours; push drove 44% of restock revenue.</p>
+      <p><strong>Trigger:</strong> Inventory restock on bestselling pet harness, push subscribers from prior browse. <strong>Omnisend setup:</strong> Push at restock, email 2h later for non-push subscribers. <strong>Proposed evaluation:</strong> Measure purchases, support contacts, and contribution for eligible recipients over an agreed observation period, with a suitable holdout or timing split. Separate channel attribution from incremental lift; no merchant result is established here.</p>
       <h3>6. Post-purchase cross-sell — timing test day 7 vs day 14</h3>
-      <p><strong>Trigger:</strong> First harness purchase fulfilled. <strong>Setup:</strong> A/B post-purchase cross-sell leash attachment — day 7 vs day 14. <strong>Result:</strong> Day 14 won by 2.3 points attach rate; support tickets lower on delayed cross-sell branch.</p>
+      <p><strong>Trigger:</strong> First harness purchase fulfilled. <strong>Setup:</strong> A/B post-purchase cross-sell leash attachment — day 7 vs day 14. <strong>Proposed evaluation:</strong> Measure purchases, support contacts, and contribution for eligible recipients over an agreed observation period, with a suitable holdout or timing split. Separate channel attribution from incremental lift; no merchant result is established here.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -135,7 +135,7 @@ const desc = description(site, 'apps/omnisend');
 
     <div class="prose-shopify mb-12">
       <h2>Implementation checklist for Shopify merchants</h2>
-      <p>Day one: install, sync products, enable prebuilt cart abandonment with discount cap documented. Day three: welcome series with signup source tags from popup tools. Week two: add SMS with TCPA-compliant opt-in language. Week three: post-purchase before winback — measure support impact separately from revenue.</p>
+      <p>First validate catalog and audience sync, permission provenance, current-state suppressions, queued-message ownership, and a documented discount cap. Test welcome source tags before enabling delivery. Add SMS only after confirming channel-specific permission and applicable requirements; an email opt-in or a wording template alone does not establish SMS eligibility. Evaluate post-purchase support impact separately from revenue before adding winback.</p>
       <p>Map suppressions across email, SMS, and push before Black Friday. Triple-touch cart recovery without coordination erodes trust fast.</p>
     </div>
 
@@ -162,17 +162,17 @@ const desc = description(site, 'apps/omnisend');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Omnisend occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Omnisend earns its place when multichannel SMB speed beats blank-canvas complexity this quarter.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Omnisend earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Assign one owner per journey and channel, including queued messages in every connected app. Keep stable customer and event identity separate from permission for the message purpose and channel. Before delivery, check current purchase, cancellation, unsubscribe, and suppression state. Test delayed and replayed events and cross-channel collisions; six hours is an illustrative audit window, not an established behavioral threshold.</p>
+      <p>Use attributed orders for diagnosis, not proof of causality. Evaluate incremental contribution with a suitable holdout and account for refunds, discounts, product costs, variable channel charges, fixed subscriptions, and operator labor over comparable periods.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Omnisend does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Readiness stages for rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Omnisend does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — prebuilt journeys plateau on replenishment strategy</p>
     </div>
 
