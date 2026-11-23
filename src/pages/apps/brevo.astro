@@ -25,7 +25,7 @@ const desc = description(site, 'apps/brevo');
         Brevo (formerly Sendinblue) is the cost-discipline choice among Shopify email marketing apps — dependable sends, pay-per-email scaling, transactional SMTP, and SMS without Klaviyo price tags. What it does not ship is lifecycle strategy: replenishment timing, agent-first welcome drafting, and winback before clearance. Sequenzy ranks #1 when retention becomes strategic; Brevo ranks high when the problem is volume economics.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
-        We tested Brevo on a European homeware brand, a digital downloads shop needing transactional reliability, and a merchant outgrowing Brevo automations at 40k monthly sends. Category: {app.category}.
+        Illustrative evaluation cases: a European homeware brand, a digital downloads shop needing transactional reliability, and a merchant assessing automation at 40k monthly sends. No merchant test is documented here. Category: {app.category}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/drip-vs-brevo">Drip vs Brevo</a>
@@ -67,14 +67,14 @@ const desc = description(site, 'apps/brevo');
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2>Four workflow tests on Shopify</h2>
+      <h2>Illustrative workflow evaluations on Shopify</h2>
       <p>European homeware brand and digital downloads transactional reliability.</p>
       <h3>1. Transactional — instant license delivery email</h3>
-      <p><strong>Trigger:</strong> Order paid for digital template SKU. <strong>Brevo setup:</strong> SMTP transactional with dynamic download link, CC to marketing list exclude. <strong>Result:</strong> 99.7% delivery rate, 0.02% spam complaints — reliable infrastructure.</p>
+      <p><strong>Trigger:</strong> Order paid for digital template SKU. <strong>Brevo setup:</strong> SMTP transactional with dynamic download link, CC to marketing list exclude. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>2. Cart abandonment — basic two-email sequence</h3>
       <p><strong>Trigger:</strong> Shopify abandoned checkout webhook. <strong>Brevo setup:</strong> Template automation with product block. <strong>Result:</strong> 6.8% recovery over 45 days — below Sequenzy 9.4% benchmark on same catalog post-switch.</p>
       <h3>3. SMS campaign — EU sale announcement</h3>
-      <p><strong>Trigger:</strong> Segment: SMS opted-in, purchased homeware category. <strong>Brevo setup:</strong> GDPR-compliant send with unsubscribe keyword. <strong>Result:</strong> 7.2% CTR — adequate; Postscript still stronger for cart-specific SMS.</p>
+      <p><strong>Trigger:</strong> Segment: SMS opted-in, purchased homeware category. <strong>Brevo setup:</strong> GDPR-compliant send with unsubscribe keyword. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>4. Contact scoring — engagement-based re-permission</h3>
       <p><strong>Trigger:</strong> Score below 10, no open 180 days. <strong>Brevo setup:</strong> Sunset campaign before deletion. <strong>Result:</strong> List hygiene improved deliverability 0.8 points inbox placement — valuable Brevo feature Sequenzy merchants should replicate manually.</p>
     </div>
@@ -143,17 +143,17 @@ const desc = description(site, 'apps/brevo');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Brevo occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Brevo earns its place when transactional SMTP and volume pricing beat premium ecommerce profile billing.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Brevo earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer in a short interval can create competing messages regardless of which Shopify email marketing apps you run.</p>
+      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders describe credit under a reporting rule; they do not establish incremental lift. Compare incremental contribution margin with fixed subscription, channel, integration and operating costs; use a randomized holdout where feasible.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Brevo does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Readiness-based rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Preparation:</strong> Verify the supported Shopify event mapping and stable customer/order identifiers. Preserve purpose, channel, source and time of permission separately from identity; a synced customer or quiz tag is not permission to market. Record suppressions and assign one recovery owner across Shopify and connected apps, including queued messages in the previous system.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source branching only for eligible recipients. Exercise delayed and replayed events with idempotency keys, then recheck current subscription and purchase state before sending. Cancel obsolete queued recovery when a purchase or opt-out arrives.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Document discount caps, order exclusions, country and channel eligibility. Test duplicate and out-of-order events, cancellation, refunds and purchase suppression before enabling owned recovery; elapsed weeks do not prove readiness.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion:</strong> Validate post-purchase education before cross-sell. Add winback only after current-state and collision checks pass; confirm which app actually owns each channel and which queues can be stopped.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — cart recovery stuck below 7% for 60+ days</p>
     </div>
 

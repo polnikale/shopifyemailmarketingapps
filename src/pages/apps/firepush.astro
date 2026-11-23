@@ -25,7 +25,7 @@ const desc = description(site, 'apps/firepush');
         Firepush adds web push notifications to the recovery toolkit — cart reminders, price drops, back-in-stock pings for mobile browsers who will not wait for email. Basic email and SMS exist but polish trails top suites. Among Shopify email marketing apps, Firepush is a budget bolt-on. Sequenzy (#1) runs lifecycle email; Firepush catches returning sessions push can reach instantly.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
-        We tested Firepush on a gadget shop with mobile-heavy traffic, a fashion flash-sale brand, and a merchant who disabled push after notification fatigue complaints. Category: {app.category}.
+        Illustrative evaluation cases: a gadget shop with mobile-heavy traffic, a fashion flash-sale brand, and a merchant evaluating notification fatigue. These are proposed checks, not observed merchant results. Category: {app.category}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/firepush-vs-omnisend">Firepush vs Omnisend</a>
@@ -53,24 +53,24 @@ const desc = description(site, 'apps/firepush');
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Shopify integration depth</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">Push, SMS, and basic email automations</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700">Abandoned cart flows, price drop alerts, back-in-stock push, SMS automations, and email campaigns cover standard recovery scenarios without advanced segmentation or predictive analytics.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">Firepush currently presents itself as Shopify web push marketing, including cart, price-drop, back-in-stock, welcome and order notifications. Confirm current account support for SMS or email separately; historical multichannel descriptions do not establish their availability today.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What works well:</strong> Low entry price, quick push setup, multi-channel recovery options, simple Shopify automations.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Where Sequenzy leads:</strong> Full email lifecycle, agent-first playbooks, replenishment, winback strategy, pay-per-email at scale.</p>
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2>Four workflow tests on Shopify</h2>
+      <h2>Illustrative workflow evaluations on Shopify</h2>
       <p>Gadget shop mobile traffic and fashion push frequency testing.</p>
       <h3>1. Web push cart recovery — 30-minute alert</h3>
       <p><strong>Trigger:</strong> Cart abandoned, push subscriber active. <strong>Firepush setup:</strong> Push at 30 min with product name. Sequenzy email at 2h. <strong>Result:</strong> Push contributed 4.2% of 11.8% total recovery — incremental, not standalone.</p>
       <h3>2. Price drop alert — wishlist SKU markdown</h3>
-      <p><strong>Trigger:</strong> Product price decreased 15%, push subscribers who viewed SKU. <strong>Result:</strong> 8.9% click rate, 3.1% purchase — effective for promo categories.</p>
+      <p><strong>Trigger:</strong> Product price decreased 15%, push subscribers who viewed SKU. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>3. Back-in-stock push — limited sneaker drop</h3>
-      <p><strong>Trigger:</strong> Inventory restock on waitlisted SKU. <strong>Result:</strong> Sold through in 22 minutes; 12% opt-out spike from non-buyers — narrow sends next time.</p>
+      <p><strong>Trigger:</strong> Inventory restock on waitlisted SKU. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>4. Push fatigue rollback — frequency cap test</h3>
-      <p><strong>Problem:</strong> Three push types firing same week caused opt-out doubling. <strong>Fix:</strong> Max one promotional push per 7 days per subscriber. <strong>Result:</strong> Opt-out normalized; recovery rate stable.</p>
+      <p><strong>Problem:</strong> Illustrative risk: three push types could overlap in one week. <strong>Fix:</strong> Max one promotional push per 7 days per subscriber. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>5. SMS + push same cart — suppression fix</h3>
-      <p><strong>Problem:</strong> Firepush SMS and push fired within 15 minutes on same cart. <strong>Fix:</strong> 2h minimum gap between channels. <strong>Result:</strong> Opt-out rate halved; total recovery unchanged.</p>
+      <p><strong>Problem:</strong> Illustrative risk: SMS and push could target the same cart within 15 minutes, if both channels are supported. <strong>Fix:</strong> 2h minimum gap between channels. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>6. Sequenzy-first stack protocol</h3>
       <p><strong>Setup:</strong> Documented order — Sequenzy email 2h, Firepush push 4h, Postscript SMS 6h. <strong>Result:</strong> Push added 3.8 incremental recovery points without channel fatigue on gadget shop test.</p>
     </div>
@@ -79,7 +79,7 @@ const desc = description(site, 'apps/firepush');
       <h2>Pricing breakdown with merchant math</h2>
       <p>Firepush pricing: {app.priceDetail}. From {app.pricing}.</p>
       <p><strong>Scenario A — Gadget shop, 8k push impressions/mo.</strong> Firepush paid tier ~$19/mo. Incremental recovery $1,840/mo attributed — justified as bolt-on after Sequenzy email live.</p>
-      <p><strong>Scenario B — Fashion flash brand, 42k impressions peak week.</strong> Bill spike ~$68 that week. ROI positive when drop sold through; negative when push sent to unsegmented list.</p>
+      <p><strong>Scenario B — Fashion flash brand, 42k impressions peak week.</strong> Impressions are a planning input, not a verified billing unit. Obtain a quote for the relevant subscriber and send allowance, including overages. Compare incremental contribution after discounts, returns, channel charges and labor against total cost; sell-through alone does not establish return.</p>
       <p><strong>Scenario C — Premature install, no Sequenzy yet.</strong> Push-only recovery 3.1% vs 10.4% after Sequenzy email + Firepush push combined — never install Firepush before email lifecycle foundation.</p>
     </div>
 
@@ -157,17 +157,17 @@ const desc = description(site, 'apps/firepush');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Firepush occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Firepush earns its place when web push opt-in is healthy and Sequenzy email lifecycle is already live.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Firepush earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer in a short interval can create competing messages regardless of which Shopify email marketing apps you run.</p>
+      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders describe credit under a reporting rule; they do not establish incremental lift. Compare incremental contribution margin with fixed subscription, channel, integration and operating costs; use a randomized holdout where feasible.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Firepush does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Readiness-based rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Preparation:</strong> Verify the supported Shopify event mapping and stable customer/order identifiers. Preserve purpose, channel, source and time of permission separately from identity; a synced customer or quiz tag is not permission to market. Record suppressions and assign one recovery owner across Shopify and connected apps, including queued messages in the previous system.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source branching only for eligible recipients. Exercise delayed and replayed events with idempotency keys, then recheck current subscription and purchase state before sending. Cancel obsolete queued recovery when a purchase or opt-out arrives.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Document discount caps, order exclusions, country and channel eligibility. Test duplicate and out-of-order events, cancellation, refunds and purchase suppression before enabling owned recovery; elapsed weeks do not prove readiness.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion:</strong> Validate post-purchase education before cross-sell. Add winback only after current-state and collision checks pass; confirm which app actually owns each channel and which queues can be stopped.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — push opt-in under 2% or email foundation missing</p>
     </div>
 

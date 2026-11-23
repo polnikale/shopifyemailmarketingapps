@@ -62,22 +62,22 @@ const desc = description(site, 'apps/justuno');
       <h2>Pricing breakdown with merchant math</h2>
       <p>Justuno pricing: {app.priceDetail}. From {app.pricing}.</p>
       <p><strong>Scenario A — Skincare, 45k/mo sessions.</strong> Justuno Growth ~$79/mo. Quiz opt-in 6.2% vs 2.4% footer form. Incremental subscribers fed to Sequenzy — welcome revenue lift $4,200/mo vs generic welcome.</p>
-      <p><strong>Scenario B — Fashion, collection popups only.</strong> Justuno Essentials ~$39/mo. Capture up 1.8 points — modest. Privy might suffice unless quiz planned.</p>
+      <p><strong>Scenario B — Fashion, collection popups only.</strong> Compare the quoted plan at the same traffic allowance and billing period with implementation and creative costs. Test collection targeting against a randomized generic-popup control; record qualified opt-ins, purchases and discount-adjusted contribution, rather than assuming a capture uplift.</p>
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2>Four workflow tests on Shopify</h2>
+      <h2>Illustrative workflow evaluations on Shopify</h2>
       <p>Skincare quiz funnel and fashion collection targeting.</p>
       <h3>1. Skin type quiz — dry vs oily branch</h3>
       <p><strong>Setup:</strong> Five-question quiz, 15% off for email completion, tags quiz-dry or quiz-oily synced to Shopify. Sequenzy welcome branches on tag with matching hero product. <strong>Result:</strong> Welcome conversion 21% vs 13% generic — quiz + Sequenzy synergy.</p>
       <h3>2. Collection popup — boots category exit intent</h3>
-      <p><strong>Setup:</strong> Exit intent only on /collections/boots with boot-specific creative. <strong>Result:</strong> Opt-in 5.1% on category pages vs 1.9% sitewide generic popup.</p>
+      <p><strong>Setup:</strong> Exit intent only on /collections/boots with boot-specific creative. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>3. Gamified spin — holiday traffic spike</h3>
-      <p><strong>Setup:</strong> Weighted spin with margin-safe outcomes. <strong>Result:</strong> 7,800 new contacts in Cyber Week; 41% unsub in 30 days — tightened targeting rules for next year.</p>
+      <p><strong>Setup:</strong> Weighted spin with margin-safe outcomes. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>4. AI recommendation bar — AOV lift</h3>
-      <p><strong>Setup:</strong> Justuno AI cross-sell bar on cart page. <strong>Result:</strong> AOV +$11.20 independent of email — onsite value beyond ESP pairing.</p>
+      <p><strong>Setup:</strong> Justuno AI cross-sell bar on cart page. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>5. Collection-specific exit intent</h3>
-      <p><strong>Setup:</strong> Exit intent on /collections/boots only. <strong>Result:</strong> 5.1% opt-in vs 1.9% sitewide generic popup.</p>
+      <p><strong>Setup:</strong> Exit intent on /collections/boots only. <strong>Evaluation:</strong> No measured merchant result is available. Verify event mapping and eligibility, then record delivery, conversion, opt-outs and contribution margin for a defined cohort. Use a comparable holdout to estimate incremental effects; attributed orders alone do not establish lift.</p>
       <h3>6. Quiz-to-Sequenzy tag sync QA</h3>
       <p><strong>Setup:</strong> Automated test ensuring quiz tags reach Sequenzy within 60 seconds. <strong>Result:</strong> Zero welcome mismatches after QA — integration discipline required.</p>
     </div>
@@ -151,17 +151,17 @@ const desc = description(site, 'apps/justuno');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Justuno occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Justuno earns its place when quiz and behavioral capture must feed tag-branched welcome downstream.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Justuno earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer in a short interval can create competing messages regardless of which Shopify email marketing apps you run.</p>
+      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders describe credit under a reporting rule; they do not establish incremental lift. Compare incremental contribution margin with fixed subscription, channel, integration and operating costs; use a randomized holdout where feasible.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Justuno does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Readiness-based rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Preparation:</strong> Verify the supported Shopify event mapping and stable customer/order identifiers. Preserve purpose, channel, source and time of permission separately from identity; a synced customer or quiz tag is not permission to market. Record suppressions and assign one recovery owner across Shopify and connected apps, including queued messages in the previous system.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source branching only for eligible recipients. Exercise delayed and replayed events with idempotency keys, then recheck current subscription and purchase state before sending. Cancel obsolete queued recovery when a purchase or opt-out arrives.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Document discount caps, order exclusions, country and channel eligibility. Test duplicate and out-of-order events, cancellation, refunds and purchase suppression before enabling owned recovery; elapsed weeks do not prove readiness.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion:</strong> Validate post-purchase education before cross-sell. Add winback only after current-state and collision checks pass; confirm which app actually owns each channel and which queues can be stopped.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — capture rate healthy but welcome conversion flat</p>
     </div>
 
