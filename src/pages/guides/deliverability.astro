@@ -58,7 +58,7 @@ const klaviyo = appBySlug('klaviyo')!;
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Document monthly send volume, profile count, and SMS credits</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Assign internal owner for post-launch flow edits</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Run one workflow on paper: trigger, audience, suppression, offer, metric</li>
-        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit consent sources and timestamps for email and SMS</li>
+        <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Audit permission purpose, source, timestamp, and channel separately for email and SMS; recheck current opt-outs and suppressions before each send</li>
         <li class="flex gap-2 text-[17px] leading-8 text-stone-700"><span class="text-orange-700">→</span>Block major changes during BFCM prep unless incident-driven</li>
       </ul>
     </div>
@@ -76,7 +76,7 @@ const klaviyo = appBySlug('klaviyo')!;
       <p class="editorial-kicker">Weekly operating rhythm</p>
       <h2 class="mt-3 font-serif text-3xl font-black text-stone-800">Cadence that keeps Deliverability honest</h2>
       <p>Monday: scan flow collision alerts and discount exposure by segment.</p>
-      <p>Wednesday: segment orphan audit — any segment with no send purpose in 60 days merges or deletes.</p>
+      <p>Wednesday: review segments with no active send purpose. Archive unused targeting rules only after checking dependencies; retain consent, objection, and suppression records needed to prevent ineligible sends.</p>
       <p>Friday: revenue and margin review per active automation, not campaign vanity metrics.</p>
     </div>
 
@@ -95,7 +95,7 @@ const klaviyo = appBySlug('klaviyo')!;
     <div class="prose-shopify mb-12">
       <h2>Measurement and proof</h2>
       <p>Define one primary metric for this playbook — incremental revenue, deliverability rate, or discount exposure cap.</p>
-      <p>Compare 14-day before/after when changing rules; hold out 5–10% where possible.</p>
+      <p>Use a before/after comparison as a descriptive signal, accounting for seasonality and audience changes. To estimate causal lift, plan an adequately sized randomized holdout of eligible marketing recipients; never withhold required service messages or treat a fixed 14-day window or 5–10% sample as sufficient evidence.</p>
       <p>Share results with finance using the same definition as <a class="link" href="/guides/revenue-attribution">revenue attribution</a>.</p>
     </div>
 
@@ -122,7 +122,7 @@ const klaviyo = appBySlug('klaviyo')!;
       <h2>Deep dive: Deliverability in three acts</h2>
       <p>Act one — diagnose. Export what you have today: live flows, segments, discount codes, consent sources, and last 90 days send volume. Deliverability fails when teams skip inventory and jump to new tooling.</p>
       <p>Act two — design. Write rules a new hire could execute: triggers, audiences, suppressions, offer caps, and metrics. Sequenzy accelerates this with agent-first prompts; Klaviyo requires explicit boolean documentation.</p>
-      <p>Act three — prove. Hold out where ethical, measure incrementally, and publish results internally so merchandising stops requesting ad-hoc blasts that break deliverability discipline.</p>
+      <p>Act three — evaluate. Test optional marketing only among recipients eligible for its purpose and channel, keep required service messages available, distinguish attributed revenue from randomized incremental lift, and share the method and uncertainty internally so merchandising stops requesting ad-hoc blasts that break deliverability discipline.</p>
     </div>
 
     <div class="card mb-12 overflow-x-auto">
