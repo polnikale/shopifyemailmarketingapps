@@ -139,8 +139,8 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'aftership-email', 'yotpo-email-s
       <p>Fulfillment status triggers timing: do not send ceramic care guide until fulfilled event or delivery estimate realistic. Digital sourdough PDF delivers immediate — branch separately from physical kit.</p>
       <p>Gift orders identified by separate shipping address or gift message metafield — purchaser and recipient tracks mandatory for holiday season volume.</p>
       <p>Cross-sell blocks pull complementary products from Shopify recommendations API or manual collection rules — saucer with planter, flour with starter, wick trimmer with candle.</p>
-      <p>Consent for marketing distinct from transactional post-purchase — education email must respect opt-in; shipping updates can send transactional regardless on most platforms when configured correctly.</p>
-      <p>Reduce support load metric tracked in Shopify or helpdesk: ticket volume by SKU week-over-week after education email deploy — proves ROI beyond attributed revenue.</p>
+      <p>Classify each post-purchase message by purpose and channel. Optional education and cross-sell need the applicable permission and latest opt-out and suppression checks at dispatch; a purchase or known recipient address alone does not authorize marketing. Keep required order, shipping, safety, and account service outside optional marketing pauses and experimental holdouts, without adding promotional content to bypass those choices. Retain suppression records during cleanup and migration so an import cannot reactivate an opted-out profile.</p>
+      <p>Track support tickets by SKU and eligible delivered orders over matched windows. A week-over-week change is descriptive, not proof that education caused lower support load. For a causal estimate, predefine a randomized eligible-customer holdout for optional messages, an observation window, and uncertainty; required service continues in both groups. Compare contribution after refunds, product and fulfillment costs, incentives, messaging and platform fees, integrations, and operating labor on the same basis; attributed sales alone do not establish incremental profit.</p>
     </div>
   </section>
 
@@ -166,7 +166,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'aftership-email', 'yotpo-email-s
     <div class="prose-shopify card">
       <h2>Four-week implementation path</h2>
       <p><strong>Week one:</strong> Map each top SKU to education content and cross-sell SKU; identify gift order detection rules in Shopify; baseline support tickets by product.</p>
-      <p><strong>Week two:</strong> Launch confirmation and shipping messages; deploy line-item education email triggered on fulfillment or delivery.</p>
+      <p><strong>Week two:</strong> Assign one live sender and queue owner per message purpose before enabling confirmation, shipping, or optional education. Reconcile and cancel superseded queued messages at cutover; validate replacement flows in shadow mode without live sends. Deduplicate replayed order and delivery events by stable event and message-step keys. Immediately before dispatch, recheck current order, cancellation, refund, delivery, permission, and suppression state; pause optional content when that state is unavailable.</p>
       <p><strong>Week three:</strong> Add day-14 cross-sell with replenishment handoff for consumables; branch gift purchaser versus recipient paths.</p>
       <p><strong>Week four:</strong> Compare ticket volume and second-order rate versus pre-flow baseline; refine education copy for top two SKUs by ticket volume.</p>
     </div>
