@@ -70,13 +70,13 @@ const desc = description(site, 'apps/sendlane');
       <h2>Four workflow tests on Shopify</h2>
       <p>Supplement brand Klaviyo migration and fashion retailer Q4 coordination.</p>
       <h3>1. Migration parity — welcome series relaunch</h3>
-      <p><strong>Task:</strong> Rebuild Klaviyo welcome in Sendlane with signup source branches. <strong>Sendlane onboarding:</strong> Specialist mapped old flows, cleaned list, launched in 12 business days. <strong>Result:</strong> Welcome revenue within 8% of Klaviyo baseline week four — migration success metric.</p>
+      <p><strong>Task:</strong> Rebuild Klaviyo welcome in Sendlane with signup source branches. <strong>Sendlane onboarding:</strong> Request a scoped migration plan and validate old flow and suppression parity before activation. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>2. Cart + SMS coordination — $112 supplement stack</h3>
       <p><strong>Trigger:</strong> Abandoned cart, SMS opt-in. <strong>Setup:</strong> Email 2h, SMS 5h, email 24h with shared suppression. <strong>Result:</strong> 12.4% combined recovery — Sendlane multichannel strength vs email-only Sequenzy + separate Postscript setup.</p>
       <h3>3. Post-purchase cross-sell — protein + shaker bundle</h3>
-      <p><strong>Trigger:</strong> Fulfilled order protein SKU, no shaker in line items. <strong>Setup:</strong> Day 7 cross-sell with A/B creative test managed in platform. <strong>Result:</strong> $3.40 revenue per recipient on winning variant.</p>
+      <p><strong>Trigger:</strong> Fulfilled order protein SKU, no shaker in line items. <strong>Setup:</strong> Day 7 cross-sell with A/B creative test managed in platform. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>4. Winback — 90-day lapsed subscribers</h3>
-      <p><strong>Trigger:</strong> Subscription cancelled, no reorder 90 days. <strong>Setup:</strong> Sendlane winback with resubscribe incentive cap. <strong>Result:</strong> 8.2% resubscribe — strong for subscription vertical.</p>
+      <p><strong>Trigger:</strong> Subscription cancelled, no reorder 90 days. <strong>Setup:</strong> Sendlane winback with resubscribe incentive cap. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -144,16 +144,16 @@ const desc = description(site, 'apps/sendlane');
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Sendlane occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Sendlane earns its place when migration onboarding insurance beats self-serve rebuild risk.</p>
       <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Sendlane earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Attribution assigns credit under a reporting rule; it does not establish incremental lift. Compare eligible cohorts and a suitable holdout over the same window, accounting for refunds, discounts, product margin, fixed subscriptions, optional services and internal labor before deciding renewal.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Sendlane does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Validation stages on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Before activation:</strong> Verify account eligibility and available Shopify integration events. Map stable customer identity separately from recipient, message purpose and channel permission; importing a consent timestamp alone does not establish permission for every message. Assign one sender to each queued workflow, reconcile old queues and test replay deduplication.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source handling and current permission with controlled records. Recheck purchases, unsubscribes and suppression immediately before each queued send; proceed only after those checks pass.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Confirm identifiable recipients and eligible recovery events, cancel stale queued reminders after purchase, and test duplicate-event handling. Document discount caps; compare margin and incremental orders against an appropriate holdout separately from attributed recovery.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Later workflows:</strong> Separate service education from marketing cross-sell by purpose and permission. Add winback only after collision rules and current order or subscription state have been checked. Pair SMS or push tools with shared suppressions if Sendlane does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — fresh-start economics beat package pricing without migration baggage</p>
     </div>
 

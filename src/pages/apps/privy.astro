@@ -46,7 +46,7 @@ const desc = description(site, 'apps/privy');
 
     <div class="prose-shopify mb-12">
       <h2>What Privy actually is</h2>
-      <p>Privy owns the moment before email marketing apps matter — turning anonymous sessions into mailable contacts. Among Shopify email marketing apps it is miscategorized if you expect retention orchestration; it is correctly categorized as capture infrastructure with campaign training wheels.</p>
+      <p>Privy combines onsite capture with email marketing. Its official email product page describes campaigns and automation reporting; capture is a use case, not evidence that the product cannot serve as an ESP. Evaluate the workflows your store needs rather than treating a captured address as permission to send.</p>
       <p>Merchants confuse Privy's basic automations with lifecycle platforms. Welcome emails fire. Cart emails fire. Neither matches the segmentation depth, suppression discipline, or replenishment timing that Sequenzy ships as playbooks. The healthy stack: Privy captures, Sequenzy retains.</p>
       <p>Outgrow Privy when lifecycle revenue exceeds popup optimization ROI — typically 12,000–25,000 contacts depending on traffic quality and repeat purchase rate.</p>
     </div>
@@ -71,15 +71,15 @@ const desc = description(site, 'apps/privy');
       <h2>Four workflow tests on Shopify</h2>
       <p>Streetwear brand capture optimization and coffee shop exit-intent experiments.</p>
       <h3>1. Exit-intent popup — first-time visitor cart value test</h3>
-      <p><strong>Setup:</strong> Exit intent on product pages, offer 10% for email + SMS. Cart value split: under $50 gets free shipping threshold message instead of discount. <strong>Result:</strong> Opt-in rate 4.8% vs 2.1% pre-Privy footer form. Discount branch converted 11% to first purchase within 14 days.</p>
+      <p><strong>Setup:</strong> Exit intent on product pages, offer 10% for email + SMS. Cart value split: under $50 gets free shipping threshold message instead of discount. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>2. Spin-to-win — gamified list growth during drop week</h3>
-      <p><strong>Setup:</strong> Spin wheel with weighted outcomes — mostly 10% off, rare 20% for urgency. Suppress repeat spins via cookie. <strong>Result:</strong> 6,200 new contacts in five days; 38% unsubscribed within 30 days — quality concern. Tightened wheel to 12% max discount next drop.</p>
+      <p><strong>Setup:</strong> Spin wheel with weighted outcomes — mostly 10% off, rare 20% for urgency. Suppress repeat spins via cookie. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>3. Cart saver bar — $35 threshold free shipping nudge</h3>
-      <p><strong>Setup:</strong> Sticky bar showing distance to free shipping as items added. Email capture optional at checkout. <strong>Result:</strong> AOV increased $8.40 on sessions with bar visible; not a lifecycle replacement but meaningful merchandising lift.</p>
+      <p><strong>Setup:</strong> Sticky bar showing distance to free shipping as items added. Email capture optional at checkout. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>4. Privy welcome email vs Sequenzy welcome — split test</h3>
       <p><strong>Setup:</strong> Half of new opt-ins routed to Privy basic welcome, half synced to Sequenzy agent-drafted three-email arc with signup source branching. <strong>Result:</strong> Sequenzy branch 19% first purchase vs Privy 11% over 21 days. Disabled Privy welcome; kept Privy capture only.</p>
       <h3>5. Device-specific popup split test</h3>
-      <p><strong>Setup:</strong> Mobile free-shipping threshold popup vs desktop 10% off. <strong>Result:</strong> Combined opt-in 5.2%; mobile branch higher first-purchase rate on small AOV carts.</p>
+      <p><strong>Setup:</strong> Mobile free-shipping threshold popup vs desktop 10% off. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>6. Spin wheel list quality audit</h3>
       <p><strong>Problem:</strong> Cyber Week spin cohort 41% unsub in 30 days. <strong>Fix:</strong> Reduced max discount plus Sequenzy welcome copy. <strong>Result:</strong> Next drop unsub 19%.</p>
     </div>
@@ -166,16 +166,16 @@ const desc = description(site, 'apps/privy');
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Privy occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Privy earns its place when traffic exceeds capture rate and popups must feed a downstream ESP.</p>
       <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Privy earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Attribution assigns credit under a reporting rule; it does not establish incremental lift. Compare eligible cohorts and a suitable holdout over the same window, accounting for refunds, discounts, product margin, fixed subscriptions, optional services and internal labor before deciding renewal.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Privy does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Validation stages on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Before activation:</strong> Verify account eligibility and available Shopify integration events. Map stable customer identity separately from recipient, message purpose and channel permission; importing a consent timestamp alone does not establish permission for every message. Assign one sender to each queued workflow, reconcile old queues and test replay deduplication.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source handling and current permission with controlled records. Recheck purchases, unsubscribes and suppression immediately before each queued send; proceed only after those checks pass.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Confirm identifiable recipients and eligible recovery events, cancel stale queued reminders after purchase, and test duplicate-event handling. Document discount caps; compare margin and incremental orders against an appropriate holdout separately from attributed recovery.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Later workflows:</strong> Separate service education from marketing cross-sell by purpose and permission. Add winback only after collision rules and current order or subscription state have been checked. Pair SMS or push tools with shared suppressions if Privy does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — list growth stabilizes and lifecycle becomes bottleneck</p>
     </div>
 

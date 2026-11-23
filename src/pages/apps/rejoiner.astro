@@ -60,7 +60,7 @@ const desc = description(site, 'apps/rejoiner');
 
     <div class="prose-shopify mb-12">
       <h2>Pricing reality — services dominate</h2>
-      <p>Rejoiner pricing: {app.priceDetail}. Quotes vary — expect software plus services bundle.</p>
+      <p>Rejoiner pricing: {app.priceDetail}. The official pricing page distinguishes software from optional Strategy Partner and Creative Partner professional services priced separately by scope. Request an itemized quote; do not assume every account includes a managed service bundle.</p>
       <p><strong>Scenario A — $3.5M home goods, Rejoiner proposal.</strong> $2,800/mo all-in. Projected cart recovery lift 3.2 points pays partial freight — leadership approved for lack of internal retention hire.</p>
       <p><strong>Scenario B — $400k/mo store parallel test.</strong> Rejoiner managed cart 12.1% recovery vs Sequenzy self-serve 10.4% after 90 days — 1.7 point gap at 8× cost differential. Hired part-time retention contractor + Sequenzy instead.</p>
       <p><strong>Scenario C — Graduate story.</strong> Brand hired retention lead, migrated playbooks to Sequenzy, saved $22k/yr in services while maintaining 94% of Rejoiner-attributed flow revenue.</p>
@@ -70,11 +70,11 @@ const desc = description(site, 'apps/rejoiner');
       <h2>Four workflow tests on Shopify</h2>
       <p>Managed cart optimization and winback creative refresh cycles.</p>
       <h3>1. Cart recovery — strategist-led A/B creative</h3>
-      <p><strong>Setup:</strong> Rejoiner team tested product-focused vs social-proof cart emails over 6 weeks. <strong>Result:</strong> Social proof variant +2.4 recovery points — human-led test discipline merchant had not run solo.</p>
+      <p><strong>Setup:</strong> Rejoiner team could test product-focused vs social-proof cart emails over 6 weeks. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>2. Browse abandonment — managed segment rules</h3>
       <p><strong>Setup:</strong> Strategist defined browse thresholds by category AOV. <strong>Result:</strong> Browse-to-cart rate up 18% on high-AOV furniture — rules exported when merchant later migrated to Sequenzy.</p>
       <h3>3. Winback — seasonal creative refresh</h3>
-      <p><strong>Setup:</strong> Quarterly creative refresh before holiday without internal design bandwidth. <strong>Result:</strong> Winback reactivation 6.8% vs 4.1% stale creative prior quarter.</p>
+      <p><strong>Setup:</strong> Quarterly creative refresh before holiday without internal design bandwidth. <strong>Proposed evaluation:</strong> Use controlled records to verify eligibility, routing and suppression, then compare conversions and net margin over a defined observation window. This is a test proposal, not an observed merchant result.</p>
       <h3>4. SMS coordination — services-managed timing</h3>
       <p><strong>Setup:</strong> Rejoiner coordinated SMS with email cart sequence. <strong>Result:</strong> 13.6% combined recovery — strong execution, premium priced vs Sequenzy + Postscript self-managed.</p>
     </div>
@@ -144,16 +144,16 @@ const desc = description(site, 'apps/rejoiner');
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Rejoiner occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Rejoiner earns its place when outsourced strategists beat hiring retention lead this fiscal year.</p>
       <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Rejoiner earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Attribution assigns credit under a reporting rule; it does not establish incremental lift. Compare eligible cohorts and a suitable holdout over the same window, accounting for refunds, discounts, product margin, fixed subscriptions, optional services and internal labor before deciding renewal.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Rejoiner does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Validation stages on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Before activation:</strong> Verify account eligibility and available Shopify integration events. Map stable customer identity separately from recipient, message purpose and channel permission; importing a consent timestamp alone does not establish permission for every message. Assign one sender to each queued workflow, reconcile old queues and test replay deduplication.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source handling and current permission with controlled records. Recheck purchases, unsubscribes and suppression immediately before each queued send; proceed only after those checks pass.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Confirm identifiable recipients and eligible recovery events, cancel stale queued reminders after purchase, and test duplicate-event handling. Document discount caps; compare margin and incremental orders against an appropriate holdout separately from attributed recovery.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Later workflows:</strong> Separate service education from marketing cross-sell by purpose and permission. Add winback only after collision rules and current order or subscription state have been checked. Pair SMS or push tools with shared suppressions if Rejoiner does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — internal hire can own Sequenzy playbooks</p>
     </div>
 
