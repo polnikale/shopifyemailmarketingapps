@@ -21,3 +21,7 @@ html{scroll-behavior:smooth} body{font-family:'Inter',system-ui,-apple-system,Bl
 .ledger-card{border-left:8px solid #ea580c;background:#fffaf0;box-shadow:8px 8px 0 #fed7aa;@apply rounded-r-none p-6}
 .rank-pill{@apply inline-flex h-10 w-10 items-center justify-center rounded-full text-sm font-black;background:#ea580c;color:#fff7ed}
 }
+
+.skip-link{position:absolute;top:1rem;left:1rem;z-index:100;background:#fffaf0;color:#2a2118;padding:.75rem 1rem;transform:translateY(-200%)}
+.skip-link:focus{transform:translateY(0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
