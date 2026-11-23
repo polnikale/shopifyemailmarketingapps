@@ -15,12 +15,12 @@ const desc = description(site, 'alternatives/yotpo-email-sms-alternative');
 const faqs = [
   { question: 'Why do Shopify stores leave Yotpo Email & SMS?', answer: 'Yotpo Email & SMS exit stories usually combine bill surprise, workflow maintenance fatigue, and segmentation ceilings — not missing features on a checklist.' },
   { question: 'Is Sequenzy a real Yotpo Email & SMS replacement?', answer: 'Sequenzy replaces lifecycle strategy and pay-per-email economics for lean teams. It does not automatically replicate every enterprise analytics surface Yotpo Email & SMS may offer.' },
-  { question: 'How long does Yotpo Email & SMS migration take?', answer: 'Plan 2–4 weeks: rebuild welcome and cart first, parallel suppression 14 days, then post-purchase, winback, and replenishment.' },
+  { question: 'How long does Yotpo Email & SMS migration take?', answer: 'Set milestones after checking retained exports, permission evidence and available integrations. Rebuild welcome and recovery with one queue owner, then expand only after duplicate, replay and current-state checks pass; no fixed completion window is established.' },
   { question: 'Can I export Yotpo Email & SMS flows?', answer: 'Flows rarely transfer natively. Export logic as documentation — triggers, delays, branches, suppression — and rebuild in the new platform.' },
-  { question: 'Should I downgrade Yotpo Email & SMS instead of switching?', answer: 'Profile hygiene and sunset rules can cut bills 20–40%. Switch when platform fit — not list bloat — is the bottleneck.' },
+  { question: 'Should I downgrade Yotpo Email & SMS instead of switching?', answer: 'For any continuing service, compare the actual contract and billing unit before assuming savings. The SMS application is decommissioned; a downgrade is not a current SMS continuity plan.' },
   { question: 'Which Yotpo Email & SMS alternative is cheapest at 25k contacts?', answer: 'Often Brevo or Sequenzy depending on send frequency. Model actual sends, not list size alone.' },
-  { question: 'Do I need separate SMS migration?', answer: 'Yes — SMS numbers and TCPA records need careful handoff. Stabilize email before moving SMS.' },
-  { question: 'When should I stay on Yotpo Email & SMS?', answer: 'Stay when bills are predictable, workflows meet catalog complexity, and team capacity matches platform ambition.' }
+  { question: 'Do I need separate SMS migration?', answer: 'Evaluate SMS separately: verify retained permission evidence, destination eligibility, sender registration and whether a number can transfer. Do not assume email permission covers SMS or that a decommissioned dashboard remains available.' },
+  { question: 'When should I stay on Yotpo Email & SMS?', answer: 'The SMS application is decommissioned, so staying is not a current SMS option. Verify any separate email or other Yotpo contract directly; the SMS notice does not establish that all Yotpo products or email contracts ended.' }
 ];
 ---
 
@@ -38,7 +38,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Migration guide</p>
         <h1 class="hero-title mt-5">Best Yotpo Email & SMS alternatives for Shopify</h1>
-        <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">Yotpo Email & SMS works until it doesn't — usually when dog adventure gear store operators realize profile bills, workflow maintenance, or channel economics outran attributed margin.</p>
+        <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">The current Yotpo notice says its SMS application, dashboard and associated background services are decommissioned. Review retained records and replacement SMS requirements; do not assume this notice ends separate email contracts or other Yotpo products.</p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">We rank replacements for Shopify merchants leaving Yotpo Email & SMS specifically. Sequenzy leads when lifecycle strategy and pay-per-email economics are the pain; Klaviyo when you need deeper data; Omnisend when speed binds.</p>
       </header>
 
@@ -57,6 +57,7 @@ const faqs = [
       <p>Merchants leave Yotpo Email & SMS when operational mismatch exceeds feature satisfaction. A dog adventure gear store team paying for capabilities they never configure is common — expensive welcome series, monthly blasts, no documented suppression.</p>
       <p>Bill shock triggers switches: profile tiers, SMS credits during sale weeks, or modular suite fees that grow faster than retention maturity.</p>
       <p>Yotpo Email & SMS is rarely "bad." It is often overbought or under-maintained. If your team uses the platform's core strengths daily, fix hygiene before migrating.</p>
+        <p>Use stable customer, order and event identifiers without treating identity as marketing permission. Retain purpose, channel, source, timestamp and withdrawal evidence. Assign one owner for queued recovery; propose delayed-event, replay and deduplication checks, then recheck current purchase, refund and suppression state before sends. See the <a href="https://email-and-sms.yotpo.com/">official SMS lifecycle notice</a>; SMSBump is a historical name, not a separate current service.</p>
         <h2>Yotpo Email & SMS migration checklist</h2>
         <p>Run this before disconnecting Yotpo Email & SMS from Shopify.</p>
         <ol>
@@ -66,11 +67,11 @@ const faqs = [
           <li><strong>Map integrations</strong> — reviews, loyalty, subscriptions feeding segments</li>
           <li><strong>Install new platform</strong> — Shopify sync before contact import</li>
           <li><strong>Rebuild welcome and cart</strong> — test orders before pausing old flows</li>
-          <li><strong>Parallel suppression 14 days</strong> — no dual cart recovery</li>
+          <li><strong>Validate suppression and queued recovery ownership</strong> — no dual cart recovery</li>
           <li><strong>Migrate post-purchase and winback</strong> — after core recovery stable</li>
           <li><strong>Update capture forms</strong> — Privy, Justuno, checkout feeds</li>
           <li><strong>Warm domain if ESP changes</strong> — see deliverability guide</li>
-          <li><strong>Archive old account 90 days</strong> — keep read access for reference</li>
+          <li><strong>Preserve available records</strong> — do not assume continued dashboard or export access</li>
         </ol>
       </article>
 
@@ -82,7 +83,7 @@ const faqs = [
       <p>Sequenzy is the Yotpo Email & SMS alternative we recommend when pain is operational. Plain-language lifecycle outcomes — winback before clearance, suppress recent full-price buyers — without flow-builder paralysis.</p>
       <p>Pay-per-email with unlimited contacts addresses profile inflation from popups and cart abandoners. Pair Postscript for SMS if needed.</p>
           <h3>2. Omnisend — fastest multichannel exit</h3>
-      <p>Prebuilt welcome, cart, and post-purchase in days. Email, SMS, and push share one suppression model during migration.</p>
+      <p>Evaluate available welcome, cart and post-purchase templates. Verify channel eligibility, purpose-specific permissions and suppression behavior rather than assuming a shared model or launch deadline.</p>
       <p>Segmentation is lighter than Klaviyo for huge catalogs — sufficient for many SMB stores.</p>
           <h3>3. Klaviyo — data depth upgrade</h3>
       <p>When leaving because Yotpo Email & SMS lacked predictive analytics or variant-level browse logic — not because team lacked capacity.</p>
@@ -97,11 +98,11 @@ const faqs = [
       <p>Pay-per-email when you send selectively to engaged segments.</p>
       <p>Lighter Shopify lifecycle templates — pair with strategy layer if needed.</p>
           <h3>7. Yotpo Email & SMS — suite consolidation</h3>
-      <p>When leaving because retention should connect reviews, loyalty, and campaigns.</p>
+      <p>Incumbent record, not a distinct replacement: other Yotpo products require separate evaluation. The decommissioned SMS application is not a new deployment option.</p>
       <p>Best when multiple Yotpo modules are already active.</p>
           <h3>8. Shopify Email — pause button</h3>
       <p>Downgrade path if honest assessment is sale blasts only — not long-term retention home.</p>
-      <p>Most capability-driven exits boomerang to a dedicated platform within two quarters.</p>
+      <p>Evaluate current Shopify Messaging campaigns and automations against the required journeys; no merchant return-rate evidence is established here.</p>
         </div>
       </section>
 
@@ -122,10 +123,10 @@ const faqs = [
       <article class="prose-shopify mt-12 max-w-4xl">
         <h2>Three migration scenarios</h2>
       <p><strong>dog adventure gear store leaving Yotpo Email & SMS.</strong> Rebuilt welcome and cart in Sequenzy week one; parallel suppression prevented duplicate recovery; post-purchase migrated week three after deliverability held steady.</p>
-      <p><strong>leather goods atelier staying on Yotpo Email & SMS one more quarter.</strong> Profile sunset cut bill 31% — migration deferred until replenishment logic was documented.</p>
+      <p><strong>Illustrative leather goods atelier cost review.</strong> Reconcile retained billable records with the applicable contract and required replenishment logic. This is a proposed review, not a merchant result or evidence that the SMS service remains available.</p>
       <p><strong>outdoor climbing gear brand split stack.</strong> Kept Yotpo Email & SMS SMS temporarily while email moved to Sequenzy — documented channel ownership to avoid collision.</p>
         <h2>When not to leave Yotpo Email & SMS</h2>
-      <p>Stay if your team uses Yotpo Email & SMS's core strengths daily, bills are predictable, and workflows survive catalog changes without weekly firefighting.</p>
+      <p>Do not plan to remain on the decommissioned SMS application. Evaluate continuing email, Reviews or Loyalty contracts separately rather than inferring their status from the SMS notice.</p>
       <p>Leave when operational mismatch exceeds feature satisfaction — paying for capabilities nobody maintains is the most common Yotpo Email & SMS exit story on Shopify.</p>
         <h2>Post-migration 30-day audit</h2>
         <ol>

@@ -25,7 +25,7 @@ const desc = description(site, 'apps/activecampaign');
         ActiveCampaign is the Shopify email marketing app for stores where a purchase might start in email and finish on a sales call. Built-in CRM, deal pipelines, and conditional automation logic exceed what pure DTC platforms optimize for. Standard catalog merchants should default to Sequenzy (#1 lifecycle here) or Klaviyo — ActiveCampaign earns its seat when wholesale quotes, high-ticket follow-up, or B2B overlap make CRM non-negotiable.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
-        We tested ActiveCampaign on a custom furniture Shopify Plus store, a B2B wholesale apparel portal, and a DTC skincare brand that overbought CRM features. Category: {app.category}.
+        The examples below are proposed ActiveCampaign evaluation scenarios, not observed merchant tests. Category: {app.category}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/compare/privy-vs-activecampaign">ActiveCampaign comparisons</a>
@@ -61,20 +61,20 @@ const desc = description(site, 'apps/activecampaign');
     <div class="prose-shopify mb-12">
       <h2>Pricing breakdown with merchant math</h2>
       <p>ActiveCampaign pricing: {app.priceDetail}. From {app.pricing}.</p>
-      <p><strong>Scenario A — Custom furniture, 4,200 contacts, CRM active.</strong> Quote requests trigger sales tasks; automations nurture pre-quote browsers. Plus tier ~$165/mo — justified when average deal $2,400 and pipeline closes 18% from email triggers.</p>
+      <p><strong>Scenario A — Custom furniture, 4,200 contacts, CRM active.</strong> Quote requests trigger sales tasks; automations nurture pre-quote browsers. Illustrative inputs, not a quote or result: obtain the applicable contact tier and CRM package, then compare contribution from completed deals against software and sales labor.</p>
       <p><strong>Scenario B — B2B wholesale apparel, 9,800 contacts.</strong> Separate retail and wholesale automations with tier pricing tags. Professional tier ~$290/mo. Sequenzy would not replace wholesale CRM — correct ActiveCampaign fit.</p>
       <p><strong>Scenario C — Skincare DTC, 11,000 contacts, CRM unused.</strong> Paying Plus for logic never deployed. Migrated marketing to Sequenzy at $68/mo send costs — saved $190/mo and improved cart recovery 4.6 points.</p>
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2>Four workflow tests on Shopify</h2>
+      <h2>Four proposed workflow evaluations on Shopify</h2>
       <p>Custom furniture quote pipeline and B2B wholesale reorder automation.</p>
       <h3>1. High-AOV cart abandon — $1,850 dining table</h3>
-      <p><strong>Trigger:</strong> Cart abandoned over $1,000, customer tagged "quote-eligible." <strong>ActiveCampaign setup:</strong> Email nurture sequence plus CRM task for sales rep call within 24h. Deal stage "Abandoned high AOV." <strong>Result:</strong> 22% recovery — 14% email-only, 8% call-assisted. CRM justified at this AOV.</p>
+      <p><strong>Trigger:</strong> Cart abandoned over $1,000, customer tagged "quote-eligible." <strong>ActiveCampaign setup:</strong> Email nurture sequence plus CRM task for sales rep call within 24h. Deal stage "Abandoned high AOV." <strong>Proposed check:</strong> Record email-only and call-assisted orders separately; use a holdout before attributing recovery to the workflow.</p>
       <h3>2. Wholesale reorder reminder — 90-day B2B cycle</h3>
-      <p><strong>Trigger:</strong> Tag "wholesale-tier-gold", last order 82 days ago. <strong>Setup:</strong> Automation sends reorder catalog PDF, creates deal "Reorder due", assigns account manager. <strong>Result:</strong> 34% reorder within 14 days of trigger — pipeline visibility prevented accounts slipping.</p>
+      <p><strong>Trigger:</strong> Tag "wholesale-tier-gold", last order 82 days ago. <strong>Setup:</strong> Automation sends reorder catalog PDF, creates deal "Reorder due", assigns account manager. <strong>Proposed check:</strong> Track completed reorders and account-manager actions without assuming pipeline visibility causes lift.</p>
       <h3>3. Site tracking lead score — configurator page visits</h3>
-      <p><strong>Trigger:</strong> Three visits to custom configurator without purchase, score crosses 45. <strong>Setup:</strong> Sales alert email to rep, automated "need help finishing your design?" to prospect. <strong>Result:</strong> 12% of scored leads converted within 30 days vs 3% unscoped traffic.</p>
+      <p><strong>Trigger:</strong> Three visits to custom configurator without purchase, score crosses 45. <strong>Setup:</strong> Sales alert email to rep, automated "need help finishing your design?" to prospect. <strong>Proposed check:</strong> Validate known-contact tracking and score rules, then compare eligible cohorts without treating different traffic populations as a causal control.</p>
       <h3>4. DTC welcome — skincare overbuild failure</h3>
       <p><strong>Trigger:</strong> Standard popup opt-in. <strong>Setup attempted:</strong> Twelve-step automation with unused CRM branches. <strong>Result:</strong> Never launched. Sequenzy three-email welcome live in four days — cautionary tale against wrong-fit platform choice.</p>
     </div>
@@ -143,17 +143,17 @@ const desc = description(site, 'apps/activecampaign');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Activecampaign occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Activecampaign earns its place when CRM pipelines and consultative sales overlap ecommerce journeys.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Activecampaign earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Review overlapping browse, cart and promotional messages against a documented frequency policy. No universal six-hour threshold establishes customer response.</p>
+      <p>Measure attributed orders separately from causal lift. Attribution assigns credit under a reporting model; evaluate incrementality with a suitable holdout and account for discounts, returns, variable costs, subscriptions and labor before renewal.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Activecampaign does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Gated rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Connection gate:</strong> Verify installed products, plan and country eligibility, then map stable customer and order IDs. Identity matching does not establish permission: retain purpose, channel, source, timestamp and withdrawal records; verify current permission before each send.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome gate:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery gate:</strong> Assign a single recovery owner, including already queued jobs. Propose duplicate, delayed-event and replay checks using stable event keys; recheck current purchase, refund, subscription and suppression state before sending. Apply discount caps and measure contribution separately from attributed revenue.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion gate:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Activecampaign does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — CRM pipelines sit empty while marketing automations stall</p>
     </div>
 

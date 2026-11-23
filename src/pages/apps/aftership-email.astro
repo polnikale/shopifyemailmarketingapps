@@ -25,7 +25,7 @@ const desc = description(site, 'apps/aftership-email');
         AfterShip Email is not competing to be your only Shopify email marketing app — it is the messaging layer when delivery scans, tracking pages, and returns status should trigger the send. Merchants already living in AfterShip for tracking find natural extension here. Everyone else should default to Sequenzy (#1 lifecycle) and treat AfterShip as optional post-purchase precision.
       </p>
       <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
-        We tested AfterShip Email on a furniture brand with long transit times, a skincare shop using delivery-triggered review asks, and a merchant duplicating post-purchase across AfterShip and Klaviyo. Category: {app.category}.
+        The examples below are proposed AfterShip Email evaluation scenarios, not observed merchant tests. Category: {app.category}.
       </p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/use-cases/post-purchase">Post-purchase guide</a>
@@ -46,36 +46,36 @@ const desc = description(site, 'apps/aftership-email');
 
     <div class="prose-shopify mb-12">
       <h2>What AfterShip Email actually is</h2>
-      <p>AfterShip built logistics infrastructure for Shopify — tracking pages, delivery notifications, returns portals. Email and SMS modules extend that timeline into marketing moments: delivered → review request, delayed → proactive apology, return initiated → exchange offer.</p>
+      <p>AfterShip Email is an email marketing product. Its official product page describes ecommerce automation; the Shopify listing also identifies forms, segmentation and SMS. Tracking and Returns are separate products: do not infer that installing Email supplies carrier events or a returns portal.</p>
       <p>Among Shopify email marketing apps, AfterShip Email is a specialist bolt-on. Sequenzy owns the lifecycle arc from first opt-in to winback. AfterShip owns the hours between shipped and delivered when customer anxiety peaks — if you already pay for the tracking stack.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Shopify integration depth</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">Tracking events as send triggers</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700">Shipping triggered emails, delivery notifications, review requests post-delivery, SMS updates, returns messaging, and tracking page integration form the core event library. Standard campaign segmentation and welcome series are not the product focus.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What works well:</strong> Delivery-accurate review timing, branded tracking page CTAs, returns communication, reduced WISMO support tickets.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">Evaluate marketing campaigns, capture and automation separately from transactional tracking notifications. For delivery or return triggers, verify the supplying product, event payload, permissions and integration in the installed account before designing a workflow.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What works well:</strong> Evaluate email campaigns and automation in Email; assess tracking pages and returns communication under their respective products. Reduced support volume is an outcome to measure, not an established benefit here.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What Sequenzy adds:</strong> Full lifecycle orchestration, education before cross-sell, replenishment windows, agent-first strategy, pay-per-email economics.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2>Pricing and stack economics</h2>
       <p>AfterShip Email pricing: {app.priceDetail}. Bundled with AfterShip products — isolate incremental email cost vs Sequenzy post-purchase features before stacking both.</p>
-      <p><strong>Scenario A — Furniture, 14-day average transit.</strong> Delivery-triggered "your table arrived" care guide plus review ask day 3 post-delivery. Reduced damage claim confusion tickets 26%. AfterShip bundle increment ~$45/mo over tracking-only.</p>
+      <p><strong>Scenario A — Furniture, 14-day average transit.</strong> Delivery-triggered "your table arrived" care guide plus review ask day 3 post-delivery. Illustrative care-message proposal, not a measured result or bundle quote. Confirm event availability and separately quote Email, Tracking and any review integration.</p>
       <p><strong>Scenario B — Skincare duplicate stack mistake.</strong> Klaviyo post-purchase day 2 + AfterShip delivery review day 1 post-scan = two review asks. Consolidated to AfterShip delivery trigger + Sequenzy education sequence day 5 — review rate up, complaints down.</p>
     </div>
 
     <div class="prose-shopify mb-12">
-      <h2>Four workflow tests on Shopify</h2>
+      <h2>Four proposed workflow evaluations on Shopify</h2>
       <p>Furniture long-transit brand and skincare delivery-triggered reviews.</p>
       <h3>1. In-transit anxiety — delayed shipment proactive email</h3>
-      <p><strong>Trigger:</strong> Carrier scan shows delay beyond SLA. <strong>AfterShip setup:</strong> Automated apology with updated ETA and support link. <strong>Result:</strong> WISMO tickets down 34% during carrier disruption week.</p>
+      <p><strong>Trigger:</strong> Carrier scan shows delay beyond SLA. <strong>AfterShip setup:</strong> Automated apology with updated ETA and support link. <strong>Result:</strong> Proposed check: classify delivery enquiries and compare equivalent disruption periods; no ticket reduction has been demonstrated here.</p>
       <h3>2. Delivery-triggered review — vitamin C serum</h3>
-      <p><strong>Trigger:</strong> Delivered scan confirmed, product tag skincare. <strong>Setup:</strong> Review request day 3 post-delivery (usage buffer). <strong>Result:</strong> 16.2% review rate vs 9.8% on fulfillment-triggered Klaviyo flow prior.</p>
+      <p><strong>Trigger:</strong> Delivered scan confirmed, product tag skincare. <strong>Setup:</strong> Review request day 3 post-delivery (usage buffer). <strong>Result:</strong> Proposed check: compare eligible review requests after confirming delivery-event access; no comparative review rate has been measured here.</p>
       <h3>3. Returns exchange offer — wrong size sweater</h3>
-      <p><strong>Trigger:</strong> Return initiated via AfterShip Returns portal. <strong>Setup:</strong> Email with size guide and exchange link before refund completes. <strong>Result:</strong> 41% exchange vs refund — margin preserved.</p>
+      <p><strong>Trigger:</strong> Return initiated via AfterShip Returns portal. <strong>Setup:</strong> Email with size guide and exchange link before refund completes. <strong>Result:</strong> Proposed check: verify the Returns integration and current refund state, then measure completed exchanges and contribution after costs.</p>
       <h3>4. Tracking page upsell — complementary pillow</h3>
-      <p><strong>Trigger:</strong> Customer views tracking page for sofa order. <strong>Setup:</strong> Merchandising block for throw pillows in tracking UI + follow-up email 24h post-delivery. <strong>Result:</strong> $2.80 attach revenue per tracking page session.</p>
+      <p><strong>Trigger:</strong> Customer views tracking page for sofa order. <strong>Setup:</strong> Merchandising block for throw pillows in tracking UI + follow-up email 24h post-delivery. <strong>Result:</strong> Proposed check: verify Tracking-page merchandising and email permissions separately; measure completed incremental orders rather than assuming attach revenue.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -117,9 +117,9 @@ const desc = description(site, 'apps/aftership-email');
 
     <div class="prose-shopify mb-12">
       <h2>Retention magazine take: logistics-triggered messaging</h2>
-      <p>AfterShip Email makes sense in a specific architectural slot — post-purchase messages whose timing depends on carrier scans, not merchant assumptions about transit time. Furniture, oversized goods, international shipping: fulfillment-triggered review requests arrive too early; delivery-triggered requests convert higher because customer actually has product.</p>
+      <p>AfterShip Email makes sense in a specific architectural slot — post-purchase messages whose timing depends on carrier scans, not merchant assumptions about transit time. Furniture, oversized goods, international shipping: a fulfillment event is not proof of delivery. Delivery-based timing may be appropriate, but conversion improvement requires a controlled comparison.</p>
       <p>Do not duplicate post-purchase across AfterShip, Klaviyo, and Sequenzy simultaneously. Pick delivery-precise messages for AfterShip; pick education-before-cross-sell and replenishment for Sequenzy (#1 lifecycle). Document handoff: AfterShip review ask day 3 post-delivery, Sequenzy cross-sell day 14, Sequenzy replenishment day 28 for consumables.</p>
-      <p>Standalone AfterShip Email without tracking stack is rarely worth incremental cost — the product assumes you already live in AfterShip ecosystem.</p>
+      <p>Evaluate standalone Email on its marketing requirements and quote; Tracking ownership alone does not determine its value.</p>
     </div>
 
     <div class="card mb-12">
@@ -142,17 +142,17 @@ const desc = description(site, 'apps/aftership-email');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>AfterShip Email occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. AfterShip Email earns its place when delivery scans and tracking events should trigger the send.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether AfterShip Email earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Review overlapping browse, cart and promotional messages against a documented frequency policy. No universal six-hour threshold establishes customer response.</p>
+      <p>Measure attributed orders separately from causal lift. Attribution assigns credit under a reporting model; evaluate incrementality with a suitable holdout and account for discounts, returns, variable costs, subscriptions and labor before renewal.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
-      <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if AfterShip Email does not own those channels natively.</p>
+      <h2 class="mt-3 text-3xl font-black text-stone-950">Gated rollout on Shopify</h2>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Connection gate:</strong> Verify installed products, plan and country eligibility, then map stable customer and order IDs. Identity matching does not establish permission: retain purpose, channel, source, timestamp and withdrawal records; verify current permission before each send.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome gate:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery gate:</strong> Assign a single recovery owner, including already queued jobs. Propose duplicate, delayed-event and replay checks using stable event keys; recheck current purchase, refund, subscription and suppression state before sending. Apply discount caps and measure contribution separately from attributed revenue.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion gate:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if AfterShip Email does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — no AfterShip tracking stack exists to justify module</p>
     </div>
 
