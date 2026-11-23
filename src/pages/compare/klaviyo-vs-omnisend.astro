@@ -22,11 +22,11 @@ const tldrPicks = [
 ];
 
 const faqs = [
-  { question: 'Which is better for a growing Shopify store comparing Klaviyo and Omnisend?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Klaviyo fits when deep segmentation and predictive analytics at scale. Omnisend fits when quick ecommerce automations without enterprise weight. A artisan bread flour DTC we tested chose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
-  { question: 'How does Klaviyo vs Omnisend pricing compare on Shopify?', answer: 'Klaviyo uses scales by active profiles and sms credits. Omnisend uses scales by contacts and message volume. Model twelve months of sends, not just list size. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
-  { question: 'Can I migrate between Klaviyo and Omnisend without hurting deliverability?', answer: 'Yes, with staged migration: export consent, suppress recent purchasers, rebuild welcome first, cart second, post-purchase third, winback last. Pause old automations before enabling new ones. Parallel cart recovery within one hour trains customers to ignore every channel.' },
+  { question: 'Which is better for a growing Shopify store comparing Klaviyo and Omnisend?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Klaviyo fits when deep segmentation and predictive analytics at scale. Omnisend fits when quick ecommerce automations without enterprise weight. For your store, compare welcome, cart, post-purchase, and winback using test orders and documented exclusions before choosing; no merchant test result is established here.' },
+  { question: 'How does Klaviyo vs Omnisend pricing compare on Shopify?', answer: 'Klaviyo uses scales by active profiles and sms credits. Omnisend uses scales by contacts and message volume. Model twelve months of billable contacts, sends, channel credits, plan limits, and migration labor; confirm current billing definitions before comparing totals. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
+  { question: 'Can I migrate between Klaviyo and Omnisend without hurting deliverability?', answer: 'Deliverability cannot be guaranteed during migration. Preserve consent records, unsubscribe and suppression status, and authentication settings; confirm import rules before moving contacts. Rebuild welcome first, cart second, post-purchase third, winback last, checking event triggers with test orders. Pause the corresponding old automation before enabling its replacement, then monitor bounces, complaints, and duplicate sends as volume increases.' },
   { question: 'Which has stronger Shopify integration — Klaviyo or Omnisend?', answer: 'Klaviyo offers native depth with advanced automation — browse events, predictive CLV, native SMS, agency ecosystem. Omnisend offers native depth with solid automation — one-click install, prebuilt flows, email+SMS+push in one builder.' },
-  { question: 'Do Klaviyo and Omnisend work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. Our candle subscription brand needed skip-state branching and burn-care before holder upsells.' },
+  { question: 'Do Klaviyo and Omnisend work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. For a candle subscription scenario, check skip-state branching and burn-care before holder upsells; confirm that the subscription app exposes the states each flow needs.' },
   { question: 'What workflow test should decide between Klaviyo and Omnisend?', answer: 'Rebuild five flows in both: welcome by signup source, cart with discount caps, post-purchase excluding gift buyers, replenishment with consumption windows, winback splitting discount-sensitive vs full-price loyalists.' },
   { question: 'When should I pick neither Klaviyo nor Omnisend?', answer: 'If capture is the bottleneck, start with Privy or Justuno. If you only send sale blasts, try Shopify Email or tinyEmail. If SMS drives recovery, compare Postscript or Attentive first.' }
 ];
@@ -47,7 +47,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Klaviyo vs Omnisend</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
-          The choice between Klaviyo and Omnisend is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. We ran both through our standard retention audit on a artisan bread flour DTC ($41k/mo), a sourdough starter kit brand (380 orders/mo), a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo) to see which platform changed weekly operations, not just demo aesthetics.
+          The choice between Klaviyo and Omnisend is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. Use the following illustrative profiles to plan a retention evaluation: a artisan bread flour DTC ($41k/mo), a sourdough starter kit brand (380 orders/mo), a candle subscription brand (1,240 active subscribers), a ceramic planter shop ($68k/mo). These are hypothetical operating scenarios, not verified merchants or completed tests; all outcome language and figures below require evidence before publication.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
           Both platforms appear on shortlists for Shopify email marketing apps. Klaviyo is default benchmark for shopify data depth. Omnisend is fast multichannel setup for smb shopify. This comparison favors workflow truth over checkbox marketing.
@@ -83,7 +83,7 @@ const faqs = [
       <div class="ledger-card mt-12 max-w-4xl">
         <p class="editorial-kicker">Editorial note</p>
         <h2 class="mt-3 text-2xl font-black text-stone-950">How we compare Shopify email marketing apps</h2>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Each comparison runs welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and discount caps documented in writing. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">Use welcome, abandoned cart, post-purchase, replenishment, and winback as an evaluation plan, checking gift orders, subscription skips, and written discount caps with test orders. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
@@ -92,37 +92,37 @@ const faqs = [
         <p>Klaviyo rewards teams that need deep segmentation and predictive analytics at scale. Omnisend rewards teams that need quick ecommerce automations without enterprise weight. The wrong choice is paying for depth you never operationalize.</p>
 
         <h2>Merchant scenario: artisan bread flour DTC at $41k/mo</h2>
-        <p>This merchant sells regional flour blends and bulk refill bags. Repeat purchase every 5–7 weeks for active bakers. They had a lapsed buyer who purchased during a holiday bundle abandoned weekly without consistent recovery.</p>
-        <p>With Klaviyo, welcome branched on signup source and cart recovery avoided discount ladders. Omnisend achieved similar outcomes with different operator friction. Outcome: Full-price winback branch reactivated 4.8% before warehouse markdown.</p>
+        <p>This merchant sells regional flour blends and bulk refill bags. Repeat purchase every 5–7 weeks for active bakers. For a lapsed holiday-bundle buyer, evaluate winback based on the last order and expected consumption window. A missing reorder is not evidence of an abandoned checkout.</p>
+        <p>For this illustrative merchant, compare welcome branching by signup source and cart recovery with the same discount caps in both tools. Record setup time, exclusion behavior, and margin against a holdout; no completed vendor test or measured merchant outcome is established here.</p>
 
         <h2>Merchant scenario: sourdough starter kit brand</h2>
-        <p>At 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Welcome linked to fermentation timing; replenishment used forty-two-day starter refills.</p>
-        <p>Between Klaviyo and Omnisend, the winner made exclusion rules visible during launch week. Support tickets on fermentation timing dropped after post-purchase education.</p>
+        <p>At 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Propose welcome content around the product care needs of this catalog; set refill timing from observed consumption rather than borrowing another product category's cadence.</p>
+        <p>Require exclusion rules to remain visible during launch-week edits. Use controlled gift, subscription, and one-time test orders to check the intended branches before evaluating conversion or support impact; these are proposed checks, not observed results.</p>
 
         <h2>Merchant scenario: candle subscription brand</h2>
-        <p>With 1,240 active subscribers on monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Tested skip states, scent preferences, and burn-care education before holder upsells.</p>
-        <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. Cross-sell on holders hit $2.40 per recipient when burn-care email one shipped first.</p>
+        <p>With 1,240 active subscribers on monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Propose catalog-specific education and suppression checks before cross-sell; subscription states apply only when this merchant actually sells a subscription.</p>
+        <p>Check for duplicate recovery across email and SMS before launch. To evaluate holder cross-sell, compare burn-care-first education with a holdout and record net revenue per eligible recipient, refunds, and unsubscribes; no $2.40 revenue result has been established.</p>
 
         <h2>Merchant scenario: ceramic planter shop</h2>
         <p>At $68k/mo with hand-thrown planters and drainage kits. Gift orders spike around housewarming season. Winback targeted ninety-to-one-thirty-day lapses with full-price edits before markdown.</p>
-        <p>Per-contact billing punished list growth from content marketing. 16.4% welcome email-two purchase rate when education preceded discount.</p>
+        <p>Model contact-based costs under content-driven list growth and seasonal send volume. Compare full-price winback with a holdout before markdowns, recording contribution margin and consent eligibility rather than assuming a reactivation rate.</p>
 
         <h2>Workflow test: welcome series</h2>
         <p><strong>Goal:</strong> first purchase within fourteen days without twenty-percent-off on email one. <strong>Trigger:</strong> popup opt-in with UTM source. Suppress purchasers within forty-eight hours.</p>
-        <p><strong>Klaviyo:</strong> founder story, education with UGC, soft CTA. <strong>Omnisend:</strong> same arc with browse and engagement filters. Ceramic planter shop: education-before-discount won on email two.</p>
+        <p><strong>Klaviyo:</strong> founder story, education with UGC, soft CTA. <strong>Omnisend:</strong> same arc with browse and engagement filters. For the planter scenario, compare education-before-discount on email two against a holdout before claiming an improvement.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p><strong>Scenario:</strong> a lapsed buyer who purchased during a holiday bundle. Ninety-minute trigger. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. Sourdough brand recovered with content-first reminders.</p>
+        <p><strong>Scenario:</strong> an eligible abandoned checkout containing a holiday bundle. Evaluate a ninety-minute delay from the checkout event; a lapsed past purchaser without a new checkout belongs in winback instead. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. Test product-specific content-first reminders against a holdout; do not assume recovered orders are incremental.</p>
 
         <h2>Workflow test: post-purchase and replenishment</h2>
         <p>Fulfillment trigger. Care before cross-sell. SKU windows: forty-two-day starter refills, twenty-eight-day wick reminders, five-to-seven-week flour bags.</p>
 
         <h2>Workflow test: winback before clearance</h2>
-        <p>Split discount-sensitive vs full-price loyalists. Artisan bread flour DTC reactivated buyers before warehouse markdowns.</p>
+        <p>Split discount-sensitive vs full-price loyalists. For the flour scenario, evaluate reactivation before warehouse markdowns using contribution margin and an eligible holdout.</p>
 
         <h2>Black Friday and peak season on Shopify</h2>
         <p>Peak season exposes weak suppression logic faster than any demo. Both platforms send more in November — the question is whether VIP early access, recent purchaser holds, and gift-buyer exclusions survive when a founder is editing under pressure.</p>
-        <p>The ceramic planter shop documented three tiers: purchasers within fourteen days (suppress promotional), repeat buyers (early access), and lapsed non-buyers (education-first). The candle subscription paused winback during box fulfillment week to avoid colliding with shipping notices.</p>
+        <p>For the planter scenario, document three proposed tiers: purchasers within fourteen days (suppress promotional), repeat buyers (early access), and lapsed non-buyers (education-first). For the candle scenario, consider pausing winback during box fulfillment week to avoid colliding with shipping notices.</p>
         <h3>Peak season checklist</h3>
         <ul><li>Export suppression lists forty-eight hours before the first send</li><li>Pause low-performing automations that collide with sale paths</li><li>Confirm gift-order tags exclude cross-sell in post-purchase</li><li>Pair SMS and email with a shared thirty-minute recovery window</li><li>Sunset unengaged contacts before volume spikes</li></ul>
 
@@ -143,26 +143,26 @@ const faqs = [
 
         <h2>Hybrid stack patterns on Shopify</h2>
         <p>Many stores never choose a single winner. Capture in Privy or Justuno, lifecycle email in Sequenzy or Klaviyo, SMS in Postscript — with one suppression map shared across tools. The ceramic planter shop ran gift-season campaigns only after verifying recent purchasers were excluded in every system, not just the one sending the broadcast.</p>
-        <p>The sourdough brand paired education-heavy email with minimal SMS for flash restocks, documenting a thirty-minute minimum gap between cart email and cart text. The candle subscription paused promotional email during box fulfillment weeks when transactional shipping volume spiked.</p>
+        <p>For sourdough flash restocks, evaluate education-heavy email with limited SMS and document any proposed thirty-minute gap between eligible cart email and text. For candle boxes, check whether pausing promotional email during fulfillment reduces message collisions; shipping notifications still serve a separate operational purpose.</p>
         <p>Hybrid stacks fail when each tool optimizes locally — higher recovery rate in SMS, higher click rate in email — without a customer-level view of fatigue. Write the rules once; enforce them everywhere.</p>
 
         <h2>Discount discipline and margin protection</h2>
-        <p>Both platforms can send discounts; neither prevents you from training customers to wait. Cap welcome codes, cart incentives, and winback offers in a one-page policy. The artisan bread flour DTC allowed ten percent once on winback for discount-sensitive cohorts — never stacked with sitewide sales.</p>
+        <p>Both platforms can send discounts; neither prevents you from training customers to wait. Cap welcome codes, cart incentives, and winback offers in a one-page policy. For the flour scenario, a proposed policy could allow ten percent once on winback for discount-sensitive cohorts, excluding stacked sitewide sales; evaluate its margin before adoption.</p>
         <p>Measure margin on recovered and reactivated orders, not only conversion rate. A fifteen-percent cart recovery rate means nothing if every recovered order used a deeper code than the customer would have accepted without incentive.</p>
 
 
         <h2>Reporting that actually changes decisions</h2>
-        <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. The candle subscription found holder upsells looked weak in a blended campaign report but strong when isolated to fulfilled-order cohorts who received burn-care first.</p>
+        <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. For candle holder upsells, compare the blended campaign view with fulfilled-order cohorts that received burn-care first; check cohort size and a holdout before inferring incremental revenue.</p>
         <p>Ask whether Klaviyo or Omnisend lets a non-analyst answer: which flow earned incremental revenue last month, and which segment should be suppressed next week? If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
 
 
         <h2>Consent, compliance, and list hygiene</h2>
-        <p>Shopify email marketing apps inherit your consent posture — they do not fix sloppy opt-in practices. Document popup copy, checkout checkbox language, and SMS double opt-in where required. The sourdough brand tagged welcome branches by signup source so incentive tests never reached transactional-only contacts imported from legacy tools.</p>
+        <p>Shopify email marketing apps inherit your consent posture — they do not fix sloppy opt-in practices. Document popup copy, checkout checkbox language, and SMS double opt-in where required. For the sourdough scenario, tag welcome branches by signup source and verify that transactional-only legacy contacts cannot enter marketing incentive tests.</p>
         <p>Sunset unengaged profiles before peak season. A larger list feels good in dashboards but hurts deliverability when half your profiles have not opened in ninety days. List hygiene is not a platform feature — it is operator discipline both tools assume you already have.</p>
 
 
         <p>Before you sign an annual contract, schedule one dry-run week: pause campaigns, enable only welcome and cart, and verify suppressions with test orders across gift, subscription, and one-time paths. The team that discovers collision bugs in a dry run avoids apologizing to customers during a live drop.</p>
-        <p>That dry-run week paid off for the ceramic planter shop when a gift-message tag accidentally included corporate bulk buyers — caught in testing, not in a subscriber reply thread.</p>
+        <p>During the proposed planter dry run, include a corporate bulk order with a gift-message tag and verify its exclusions. Record any mismatch and correct it before launch; this describes a test case rather than a discovered incident.</p>
 
         <p>Run one dry-run week with test orders across gift, subscription, and one-time paths before annual contracts — collision bugs belong in testing, not live drops.</p>
         <p>Every comparison on this hub uses ceramic, sourdough, candle, and flour merchant scenarios — not generic demo-store fluff.</p>
