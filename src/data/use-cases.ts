@@ -128,7 +128,7 @@ export const USE_CASES: UseCase[] = [
     trigger: 'All campaign and flow sends',
     timing: 'Mobile-first design; test on iOS Mail and Gmail app before every launch',
     exclusions: ['Desktop-only templates', 'Image-heavy emails without alt text', 'Tiny tap targets on mobile'],
-    metrics: ['Mobile click rate', 'Image-off rendering quality', 'Time on email (proxy via clicks)', 'Accessibility complaint rate'],
+    metrics: ['Mobile click rate', 'Image-off rendering quality', 'Unique click rate (does not measure reading time)', 'Accessibility complaint rate'],
     topApps: ['klaviyo', 'omnisend', 'sequenzy', 'shopify-email'],
     mistakes: ['Desktop-only preview', 'Product grids with 6+ items on mobile', 'No plain-text fallback'],
   },
