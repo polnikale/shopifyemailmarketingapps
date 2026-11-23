@@ -15,11 +15,11 @@ const desc = description(site, 'alternatives/shopify-email-alternative');
 const faqs = [
   { question: 'Why do Shopify stores leave Shopify Email?', answer: 'Shopify Email exit stories usually combine bill surprise, workflow maintenance fatigue, and segmentation ceilings — not missing features on a checklist.' },
   { question: 'Is Sequenzy a real Shopify Email replacement?', answer: 'Sequenzy replaces lifecycle strategy and pay-per-email economics for lean teams. It does not automatically replicate every enterprise analytics surface Shopify Email may offer.' },
-  { question: 'How long does Shopify Email migration take?', answer: 'Plan 2–4 weeks: rebuild welcome and cart first, parallel suppression 14 days, then post-purchase, winback, and replenishment.' },
+  { question: 'How long does Shopify Email migration take?', answer: 'Set the schedule from export access, channel eligibility and workflow complexity. Rebuild welcome and cart recovery first; verify permission, suppression and duplicate prevention before enabling post-purchase, winback and replenishment. A fixed overlap period does not establish readiness.' },
   { question: 'Can I export Shopify Email flows?', answer: 'Flows rarely transfer natively. Export logic as documentation — triggers, delays, branches, suppression — and rebuild in the new platform.' },
-  { question: 'Should I downgrade Shopify Email instead of switching?', answer: 'Profile hygiene and sunset rules can cut bills 20–40%. Switch when platform fit — not list bloat — is the bottleneck.' },
+  { question: 'Should I downgrade Shopify Email instead of switching?', answer: 'Model the actual billing basis before changing plans: eligible contacts, sends, SMS destination and message segments, fixed fees and labor. Suppressing inactive contacts does not guarantee a lower invoice. Switch when the required workflows cannot be maintained at an acceptable total cost.' },
   { question: 'Which Shopify Email alternative is cheapest at 25k contacts?', answer: 'Often Brevo or Sequenzy depending on send frequency. Model actual sends, not list size alone.' },
-  { question: 'Do I need separate SMS migration?', answer: 'Yes — SMS numbers and TCPA records need careful handoff. Stabilize email before moving SMS.' },
+  { question: 'Do I need separate SMS migration?', answer: 'If SMS is in scope, plan it separately from email. Verify purpose-specific permission records, opt-outs, sender registration, number portability, supported countries and receiving-account eligibility. An email subscription or a phone number alone does not authorize marketing texts; confirm requirements for each destination before enabling sends.' },
   { question: 'When should I stay on Shopify Email?', answer: 'Stay when bills are predictable, workflows meet catalog complexity, and team capacity matches platform ambition.' }
 ];
 ---
@@ -54,6 +54,7 @@ const faqs = [
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Why Shopify merchants leave Shopify Email</h2>
+      <p>Shopify Email is now Shopify Messaging. Its native campaigns and automations should be evaluated directly, rather than assumed to be newsletter-only. Billing is based on messages sent; third-party profile tiers and SMS fees are separate costs.</p>
       <p>Merchants leave Shopify Email when operational mismatch exceeds feature satisfaction. A modular office furniture brand team paying for capabilities they never configure is common — expensive welcome series, monthly blasts, no documented suppression.</p>
       <p>Bill shock triggers switches: profile tiers, SMS credits during sale weeks, or modular suite fees that grow faster than retention maturity.</p>
       <p>Shopify Email is rarely "bad." It is often overbought or under-maintained. If your team uses the platform's core strengths daily, fix hygiene before migrating.</p>
@@ -61,12 +62,12 @@ const faqs = [
         <p>Run this before disconnecting Shopify Email from Shopify.</p>
         <ol>
           <li><strong>Audit profiles</strong> — export counts; identify inactive inflation</li>
-          <li><strong>Export consent</strong> — email, SMS status, timestamp, source</li>
+          <li><strong>Export permission records</strong> — channel, purpose, timestamp, source and opt-outs; customer, cart, checkout and order identifiers establish identity, not permission</li>
           <li><strong>Document live flows</strong> — triggers, delays, splits, suppression</li>
           <li><strong>Map integrations</strong> — reviews, loyalty, subscriptions feeding segments</li>
           <li><strong>Install new platform</strong> — Shopify sync before contact import</li>
-          <li><strong>Rebuild welcome and cart</strong> — test orders before pausing old flows</li>
-          <li><strong>Parallel suppression 14 days</strong> — no dual cart recovery</li>
+          <li><strong>Rebuild welcome and cart</strong> — propose tests for duplicate, delayed and replayed events; recheck current order state, permission and suppression immediately before sending</li>
+          <li><strong>Assign recovery ownership</strong> — inventory Shopify recovery, old and new workflows and queued messages; enable one owner per channel and purpose after verification</li>
           <li><strong>Migrate post-purchase and winback</strong> — after core recovery stable</li>
           <li><strong>Update capture forms</strong> — Privy, Justuno, checkout feeds</li>
           <li><strong>Warm domain if ESP changes</strong> — see deliverability guide</li>
@@ -82,7 +83,7 @@ const faqs = [
       <p>Sequenzy is the Shopify Email alternative we recommend when pain is operational. Plain-language lifecycle outcomes — winback before clearance, suppress recent full-price buyers — without flow-builder paralysis.</p>
       <p>Pay-per-email with unlimited contacts addresses profile inflation from popups and cart abandoners. Pair Postscript for SMS if needed.</p>
           <h3>2. Omnisend — fastest multichannel exit</h3>
-      <p>Prebuilt welcome, cart, and post-purchase in days. Email, SMS, and push share one suppression model during migration.</p>
+      <p>Evaluate welcome, cart and post-purchase templates separately. Verify email, SMS and push eligibility and channel-specific suppression; a shared interface does not establish shared permission or a migration deadline.</p>
       <p>Segmentation is lighter than Klaviyo for huge catalogs — sufficient for many SMB stores.</p>
           <h3>3. Klaviyo — data depth upgrade</h3>
       <p>When leaving because Shopify Email lacked predictive analytics or variant-level browse logic — not because team lacked capacity.</p>
@@ -97,11 +98,11 @@ const faqs = [
       <p>Pay-per-email when you send selectively to engaged segments.</p>
       <p>Lighter Shopify lifecycle templates — pair with strategy layer if needed.</p>
           <h3>7. Yotpo Email & SMS — suite consolidation</h3>
-      <p>When leaving because retention should connect reviews, loyalty, and campaigns.</p>
-      <p>Best when multiple Yotpo modules are already active.</p>
+      <p>Treat this as a legacy product record. <a href="https://email-and-sms.yotpo.com/">Yotpo’s lifecycle notice</a> says its SMS application, dashboard and associated background services are decommissioned; it does not establish the status of every Yotpo product.</p>
+      <p>Do not plan a new SMS deployment from this listing. Verify email availability separately from Reviews and Loyalty and obtain account-specific export guidance.</p>
           <h3>8. Shopify Email — pause button</h3>
-      <p>Downgrade path if honest assessment is sale blasts only — not long-term retention home.</p>
-      <p>Most capability-driven exits boomerang to a dedicated platform within two quarters.</p>
+      <p><a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging">Shopify Messaging</a>, formerly Shopify Email, supports marketing campaigns and automations. Evaluate the native option against the actual workflows needed.</p>
+      <p>Email capability does not establish SMS sender or country eligibility. Check the current requirements and account configuration before treating channels as replacements.</p>
         </div>
       </section>
 
@@ -122,14 +123,14 @@ const faqs = [
       <article class="prose-shopify mt-12 max-w-4xl">
         <h2>Three migration scenarios</h2>
       <p><strong>modular office furniture brand leaving Shopify Email.</strong> Rebuilt welcome and cart in Sequenzy week one; parallel suppression prevented duplicate recovery; post-purchase migrated week three after deliverability held steady.</p>
-      <p><strong>artisan hot sauce brand staying on Shopify Email one more quarter.</strong> Profile sunset cut bill 31% — migration deferred until replenishment logic was documented.</p>
+      <p><strong>Illustrative artisan hot sauce brand cost review.</strong> Compare the current invoice with a proposed plan after documenting replenishment logic. Count fixed subscriptions, usage, discounts and implementation labor; no merchant savings result is established by this example.</p>
       <p><strong>premium tea importer split stack.</strong> Kept Shopify Email SMS temporarily while email moved to Sequenzy — documented channel ownership to avoid collision.</p>
         <h2>When not to leave Shopify Email</h2>
       <p>Stay if your team uses Shopify Email's core strengths daily, bills are predictable, and workflows survive catalog changes without weekly firefighting.</p>
       <p>Leave when operational mismatch exceeds feature satisfaction — paying for capabilities nobody maintains is the most common Shopify Email exit story on Shopify.</p>
         <h2>Post-migration 30-day audit</h2>
         <ol>
-          <li>Compare welcome and cart revenue per recipient vs last 30 days on Shopify Email</li>
+          <li>Compare attributed revenue per eligible recipient with matched periods and consistent attribution windows; use a suitable holdout to estimate incremental effects, accounting for discounts, returns and variable costs separately from fixed subscriptions and labor</li>
           <li>Check complaint rate and Gmail Postmaster metrics</li>
           <li>Verify no duplicate automations fired during overlap window</li>
           <li>Confirm popup and checkout feeds hit the new platform only</li>
