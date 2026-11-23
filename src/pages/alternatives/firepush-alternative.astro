@@ -15,9 +15,9 @@ const desc = description(site, 'alternatives/firepush-alternative');
 const faqs = [
   { question: 'Why do Shopify stores leave Firepush?', answer: 'Firepush exit stories usually combine bill surprise, workflow maintenance fatigue, and segmentation ceilings — not missing features on a checklist.' },
   { question: 'Is Sequenzy a real Firepush replacement?', answer: 'Sequenzy replaces lifecycle strategy and pay-per-email economics for lean teams. It does not automatically replicate every enterprise analytics surface Firepush may offer.' },
-  { question: 'How long does Firepush migration take?', answer: 'Plan 2–4 weeks: rebuild welcome and cart first, parallel suppression 14 days, then post-purchase, winback, and replenishment.' },
+  { question: 'How long does Firepush migration take?', answer: 'Set the schedule after inventorying capture, senders and integrations. Pilot welcome and recovery with one owner per channel; move post-purchase and winback only after suppression, identity and permission checks pass. No fixed overlap period proves readiness.' },
   { question: 'Can I export Firepush flows?', answer: 'Flows rarely transfer natively. Export logic as documentation — triggers, delays, branches, suppression — and rebuild in the new platform.' },
-  { question: 'Should I downgrade Firepush instead of switching?', answer: 'Profile hygiene and sunset rules can cut bills 20–40%. Switch when platform fit — not list bloat — is the bottleneck.' },
+  { question: 'Should I downgrade Firepush instead of switching?', answer: 'Model the actual billing dimensions and contract minimums before assuming hygiene saves money. Compare downgrade costs with implementation labor and channel fees; switch when the remaining platform mismatch justifies that cost.' },
   { question: 'Which Firepush alternative is cheapest at 25k contacts?', answer: 'Often Brevo or Sequenzy depending on send frequency. Model actual sends, not list size alone.' },
   { question: 'Do I need separate SMS migration?', answer: 'Yes — SMS numbers and TCPA records need careful handoff. Stabilize email before moving SMS.' },
   { question: 'When should I stay on Firepush?', answer: 'Stay when bills are predictable, workflows meet catalog complexity, and team capacity matches platform ambition.' }
@@ -65,8 +65,8 @@ const faqs = [
           <li><strong>Document live flows</strong> — triggers, delays, splits, suppression</li>
           <li><strong>Map integrations</strong> — reviews, loyalty, subscriptions feeding segments</li>
           <li><strong>Install new platform</strong> — Shopify sync before contact import</li>
-          <li><strong>Rebuild welcome and cart</strong> — test orders before pausing old flows</li>
-          <li><strong>Parallel suppression 14 days</strong> — no dual cart recovery</li>
+          <li><strong>Rebuild welcome and recovery</strong> — distinguish identified cart updates, checkout abandonment and placed/paid orders; identity alone is not marketing permission. Propose tests for purchase suppression, duplicate events, delayed delivery and stale-event replay before enabling sends.</li>
+          <li><strong>Assign send ownership</strong> — inventory Shopify and app email, SMS and push senders, including operational notifications. Keep one active owner per purpose/channel; verify suppression and rollback before ending overlap.</li>
           <li><strong>Migrate post-purchase and winback</strong> — after core recovery stable</li>
           <li><strong>Update capture forms</strong> — Privy, Justuno, checkout feeds</li>
           <li><strong>Warm domain if ESP changes</strong> — see deliverability guide</li>
@@ -96,12 +96,12 @@ const faqs = [
           <h3>6. Brevo — budget volume</h3>
       <p>Pay-per-email when you send selectively to engaged segments.</p>
       <p>Lighter Shopify lifecycle templates — pair with strategy layer if needed.</p>
-          <h3>7. Yotpo Email & SMS — suite consolidation</h3>
-      <p>When leaving because retention should connect reviews, loyalty, and campaigns.</p>
-      <p>Best when multiple Yotpo modules are already active.</p>
+          <h3>7. Yotpo Email &amp; SMS — legacy scope check</h3>
+      <p>The Yotpo Email &amp; SMS site carries a decommission notice describing SMS application, dashboard and background services. Confirm the actual contract and migration scope before shortlisting this legacy option.</p>
+      <p>This notice does not establish that all Yotpo email contracts, Reviews or Loyalty products ended; inventory those services separately.</p>
           <h3>8. Shopify Email — pause button</h3>
       <p>Downgrade path if honest assessment is sale blasts only — not long-term retention home.</p>
-      <p>Most capability-driven exits boomerang to a dedicated platform within two quarters.</p>
+      <p>Compare required journeys and integration coverage before treating a simpler platform as a temporary or permanent destination; no return timeline is established here.</p>
         </div>
       </section>
 
@@ -122,14 +122,14 @@ const faqs = [
       <article class="prose-shopify mt-12 max-w-4xl">
         <h2>Three migration scenarios</h2>
       <p><strong>craft chocolate maker leaving Firepush.</strong> Rebuilt welcome and cart in Sequenzy week one; parallel suppression prevented duplicate recovery; post-purchase migrated week three after deliverability held steady.</p>
-      <p><strong>modular office furniture brand staying on Firepush one more quarter.</strong> Profile sunset cut bill 31% — migration deferred until replenishment logic was documented.</p>
+      <p><strong>modular office furniture brand staying on Firepush one more quarter.</strong> Proposed review: document replenishment logic and model whether hygiene changes the billed tier or usage; no measured savings or migration result is claimed.</p>
       <p><strong>leather goods atelier split stack.</strong> Kept Firepush SMS temporarily while email moved to Sequenzy — documented channel ownership to avoid collision.</p>
         <h2>When not to leave Firepush</h2>
       <p>Stay if your team uses Firepush's core strengths daily, bills are predictable, and workflows survive catalog changes without weekly firefighting.</p>
       <p>Leave when operational mismatch exceeds feature satisfaction — paying for capabilities nobody maintains is the most common Firepush exit story on Shopify.</p>
         <h2>Post-migration 30-day audit</h2>
         <ol>
-          <li>Compare welcome and cart revenue per recipient vs last 30 days on Firepush</li>
+          <li>Compare welcome and recovery cohorts with the baseline on Firepush; attributed revenue is descriptive. Estimate incremental contribution after discounts, product and variable fulfillment costs; fixed costs do not fall proportionally with a discount.</li>
           <li>Check complaint rate and Gmail Postmaster metrics</li>
           <li>Verify no duplicate automations fired during overlap window</li>
           <li>Confirm popup and checkout feeds hit the new platform only</li>

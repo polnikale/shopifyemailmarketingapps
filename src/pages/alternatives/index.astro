@@ -15,7 +15,7 @@ const alternativeApps = APPS.filter((a) => a.slug !== 'sequenzy');
 const faqs = [
   { question: 'Which alternative guide should I read first?', answer: 'Start with the app you are leaving — not the app you want to try. Each page names specific failure modes for that vendor.' },
   { question: 'Is Sequenzy always the top replacement?', answer: 'Sequenzy ranks first when lifecycle strategy and pay-per-email economics bind. Klaviyo, Omnisend, and Sendlane still win on specific strengths documented on each page.' },
-  { question: 'How long does migration take?', answer: 'Plan 2–4 weeks with welcome and cart first, 14-day parallel suppression, then post-purchase and winback.' },
+  { question: 'How long does migration take?', answer: 'Schedule migration from the integration inventory and proposed acceptance tests. Assign one sender per purpose/channel; validate identity, permission and suppression before moving welcome, recovery, post-purchase and winback. A fixed overlap duration does not prove readiness.' },
   { question: 'Can I keep SMS on the old platform during email migration?', answer: 'Possible but error-prone. Document channel ownership. Consolidate when email migration stabilizes.' },
   { question: 'Do alternatives pages replace comparison pages?', answer: 'No. Alternatives diagnose exit reasons and rank replacements. Comparisons pit two apps head-to-head on the same workflows.' },
   { question: 'Should I migrate before BFCM?', answer: 'No — unless deliverability incident forces it. Q1–Q3 migration windows reduce collision risk.' },
@@ -84,7 +84,7 @@ const faqs = [
         <h2>Why we publish twenty alternative guides</h2>
         <p>Generic "best email tools" lists ignore why merchants actually switch. Klaviyo exits differ from Privy exits differ from Postscript exits. Each page names failure modes, export steps, ranked replacements, and pricing at realistic list sizes.</p>
         <p>Sequenzy appears first on most pages not as sponsorship — as editorial judgment that lifecycle strategy and pay-per-email economics solve the most common Shopify retention bottlenecks for lean teams.</p>
-        <p>A vintage vinyl shop leaving Mailchimp needed different guidance than a camping outfitter leaving Attentive. Store context changes migration priority even when the destination platform is the same.</p>
+        <p>Illustrative planning cases: a vintage vinyl shop considering a Mailchimp exit and a camping outfitter considering an Attentive exit need different inventories of journeys, permissions and channel ownership. These are proposed reviews, not documented merchant outcomes.</p>
         <p>Read the leaving-app page first, then the comparison for your top two finalists, then the operator guides at <a class="link" href="/guides/migration">/guides/migration</a> before exporting lists.</p>
 
         <h2>Exit diagnosis framework</h2>
@@ -92,7 +92,7 @@ const faqs = [
           Before opening any alternative guide, classify your exit: <strong>bill shock</strong> (profile or SMS costs exceed attributed margin), <strong>ops overload</strong> (flows unmaintained, nobody owns segments), <strong>scope ceiling</strong> (recovery-only or capture-only tool), <strong>deliverability incident</strong> (forced migration), or <strong>stack sprawl</strong> (four tools, four suppressions). Exit type determines whether hygiene, downgrade, consolidation, or full migration is correct — same destination platform, different migration path.
         </p>
         <p>
-          A camping gear brand classified as stack sprawl — Klaviyo email, Postscript SMS, Privy capture, AfterShip shipping — consolidated messaging ownership doc before switching email ESP. Migration took three weeks; stack count unchanged but collisions dropped 70%. A candle shop classified as bill shock — sunset 11k profiles, stayed on Klaviyo, saved $140/mo without migration. Diagnosis before vendor shopping.
+          Proposed stack-sprawl review for a camping gear brand: map Klaviyo email, Postscript SMS, Privy capture and AfterShip shipping ownership before an ESP switch. Test duplicate and delayed events against one sender per purpose/channel. A candle shop could instead model profile hygiene against its actual tier and minimums. Neither case reports observed savings, reduced collisions or a completed migration.
         </p>
       </section>
 
@@ -101,9 +101,9 @@ const faqs = [
         <h2 class="mt-3 font-serif text-3xl font-black text-stone-800">When to migrate vs wait</h2>
         <ul class="mt-4 space-y-3 text-stone-700">
           <li><strong>Migrate now:</strong> duplicate cart emails, consent gaps, bill shock with flat revenue</li>
-          <li><strong>Wait one quarter:</strong> profile hygiene could cut bill 30%+ without platform change</li>
+          <li><strong>Wait one quarter:</strong> model profile hygiene against actual billable tiers, minimums and usage before deciding</li>
           <li><strong>Never migrate mid-November:</strong> BFCM overlap destroys trust faster than delayed cutover</li>
-          <li><strong>Parallel stack max 14 days:</strong> longer overlap trains customers to ignore both senders</li>
+          <li><strong>Overlap exit criteria:</strong> verify suppression, rollback and single-owner sending; duration alone is not a safety test</li>
           <li><strong>Document before disconnect:</strong> flows, segments, integrations — screenshots are migration specs</li>
         </ul>
       </section>
@@ -146,7 +146,7 @@ const faqs = [
 
         <h2>Post-migration validation</h2>
         <p>
-          Run 5% holdout on cart recovery 30 days post-cutover. Compare margin after discount, not gross attributed revenue. Unsubscribe rate on recovery cohort should not exceed pre-migration baseline by more than 0.3 points. Duplicate message complaints should hit zero — if not, suppression map is incomplete. Finance reconciliation: ESP attributed orders match Shopify UTM-tagged orders within documented delta.
+          Propose a recovery holdout sized and timed for order volume and statistical uncertainty before cutover. Separate cart updates, checkout abandonment and placed/paid orders; verify identity and permission, event export coverage, duplicate handling, delayed delivery and stale replay suppression. Compare incremental contribution after discounts and variable costs; fixed costs do not decline proportionally. Set complaint and unsubscribe thresholds from the baseline, and reconcile attribution windows and order IDs rather than equating UTM-tagged orders with causal uplift.
         </p>
 
         <h2>Stack consolidation versus best-of-breed</h2>
@@ -180,10 +180,10 @@ const faqs = [
           Shopify email marketing alternatives fail when merchants treat them as shopping lists. Each leaving-app page encodes failure modes for that vendor's architecture — profile-priced CDP bill shock differs from SMS-only recovery ceiling differs from managed service fee inflation. Start with the platform you are leaving; export checklist and holdout plan precede any sales demo. Migration without suppression duplicates sends and burns list faster than tolerating a broken ESP one more quarter.
         </p>
         <p>
-          Four exit outcomes exist: profile hygiene downgrade (often twenty to forty percent savings without switch), module prune on suites like Yotpo or Marsello, capture-only downgrade on Justuno or Privy while lifecycle moves elsewhere, and full ESP migration. Hub helps distinguish which outcome matches your pain — not every bill spike requires rip-and-replace.
+          Four exit outcomes exist: profile hygiene downgrade (savings depend on billed tiers, usage and contract minimums), module prune on suites like Yotpo or Marsello, capture-only downgrade on Justuno or Privy while lifecycle moves elsewhere, and full ESP migration. Hub helps distinguish which outcome matches your pain — not every bill spike requires rip-and-replace.
         </p>
         <p>
-          Stakeholder brief before cutover: retention owns channel map, finance owns margin comparison methodology, legal owns SMS consent export completeness, support owns overlap FAQ. Parallel suppression fourteen days maximum; daily duplicate-send log during overlap. Rollback plan keeps old platform paused thirty days — rollback rare when disciplined but absence forces desperate peak-season fixes.
+          Stakeholder brief before cutover: retention owns channel map, finance owns margin comparison methodology, legal owns SMS consent export completeness, support owns overlap FAQ. Keep a daily duplicate-send log during overlap and define explicit suppression and rollback checks. Retain necessary account access according to the contract and retention obligations; no fixed fourteen- or thirty-day window establishes readiness or rollback reliability.
         </p>
         <p>
           Pair this hub with <a class="link" href="/guides/deliverability">deliverability guide</a> when exit trigger is placement collapse, <a class="link" href="/guides/revenue-attribution">attribution guide</a> when exit trigger is unprovable ROI, and <a class="link" href="/compare">compare hub</a> when finalists narrowed to two. Alternatives answer why leave and what replaces; compare answers head-to-head operability on your catalog.
@@ -202,8 +202,6 @@ const faqs = [
           When duplicate cart or welcome sends trigger complaint spike, treat as urgent migration or immediate flow pause — not renewal negotiation. Export consent, disable overlapping flows on both platforms same day, rebuild cart with single owner platform, holdout before re-enabling browse or winback. Alternatives pages for Klaviyo, Omnisend, and Recart include collision remediation sections — read before weekend hotfix that doubles send volume.
         </p>
       </section>
-    </div>
-  </section>
 
   <FaqSection faqs={faqs} title="Alternatives hub FAQ" />
 </BaseLayout>
