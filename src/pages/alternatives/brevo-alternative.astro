@@ -15,9 +15,9 @@ const desc = description(site, 'alternatives/brevo-alternative');
 const faqs = [
   { question: 'Why do Shopify stores leave Brevo?', answer: 'Brevo exit stories usually combine bill surprise, workflow maintenance fatigue, and segmentation ceilings — not missing features on a checklist.' },
   { question: 'Is Sequenzy a real Brevo replacement?', answer: 'Sequenzy replaces lifecycle strategy and pay-per-email economics for lean teams. It does not automatically replicate every enterprise analytics surface Brevo may offer.' },
-  { question: 'How long does Brevo migration take?', answer: 'Plan 2–4 weeks: rebuild welcome and cart first, parallel suppression 14 days, then post-purchase, winback, and replenishment.' },
+  { question: 'How long does Brevo migration take?', answer: 'Schedule cutover around verified event delivery, permission records, suppression sync, and sender readiness. Rebuild welcome and recovery first, then post-purchase, winback, and replenishment; a fixed number of days does not establish readiness.' },
   { question: 'Can I export Brevo flows?', answer: 'Flows rarely transfer natively. Export logic as documentation — triggers, delays, branches, suppression — and rebuild in the new platform.' },
-  { question: 'Should I downgrade Brevo instead of switching?', answer: 'Profile hygiene and sunset rules can cut bills 20–40%. Switch when platform fit — not list bloat — is the bottleneck.' },
+  { question: 'Should I downgrade Brevo instead of switching?', answer: 'Model hygiene and sunset rules against your actual contract, billable contacts, send volume, and minimum fees; no savings percentage is established here. Switch when platform fit remains the bottleneck after that review.' },
   { question: 'Which Brevo alternative is cheapest at 25k contacts?', answer: 'Often Brevo or Sequenzy depending on send frequency. Model actual sends, not list size alone.' },
   { question: 'Do I need separate SMS migration?', answer: 'Yes — SMS numbers and TCPA records need careful handoff. Stabilize email before moving SMS.' },
   { question: 'When should I stay on Brevo?', answer: 'Stay when bills are predictable, workflows meet catalog complexity, and team capacity matches platform ambition.' }
@@ -66,7 +66,7 @@ const faqs = [
           <li><strong>Map integrations</strong> — reviews, loyalty, subscriptions feeding segments</li>
           <li><strong>Install new platform</strong> — Shopify sync before contact import</li>
           <li><strong>Rebuild welcome and cart</strong> — test orders before pausing old flows</li>
-          <li><strong>Parallel suppression 14 days</strong> — no dual cart recovery</li>
+          <li><strong>Assign one sender per flow and channel</strong> — synchronize suppressions before cutover; distinguish cart updates, checkout abandonment, and paid orders. Test duplicate, delayed, and replayed events with stable identifiers; do not let imported history restart recovery or welcome messages</li>
           <li><strong>Migrate post-purchase and winback</strong> — after core recovery stable</li>
           <li><strong>Update capture forms</strong> — Privy, Justuno, checkout feeds</li>
           <li><strong>Warm domain if ESP changes</strong> — see deliverability guide</li>
@@ -96,12 +96,12 @@ const faqs = [
           <h3>6. Brevo — budget volume</h3>
       <p>Pay-per-email when you send selectively to engaged segments.</p>
       <p>Lighter Shopify lifecycle templates — pair with strategy layer if needed.</p>
-          <h3>7. Yotpo Email & SMS — suite consolidation</h3>
-      <p>When leaving because retention should connect reviews, loyalty, and campaigns.</p>
-      <p>Best when multiple Yotpo modules are already active.</p>
+          <h3>7. Yotpo Email & SMS — legacy migration review</h3>
+      <p>The Email &amp; SMS site displays a decommission notice describing the SMS application, dashboard, and background services as inactive. Do not plan a new SMS pilot from this listing.</p>
+      <p>Confirm email-specific legacy migration scope directly. This notice does not establish that unrelated reviews or loyalty services are discontinued.</p>
           <h3>8. Shopify Email — pause button</h3>
       <p>Downgrade path if honest assessment is sale blasts only — not long-term retention home.</p>
-      <p>Most capability-driven exits boomerang to a dedicated platform within two quarters.</p>
+      <p>Assess the required triggers, segmentation, and ownership against the current product before choosing; no return-to-platform rate or timetable is established here.</p>
         </div>
       </section>
 
@@ -122,17 +122,17 @@ const faqs = [
       <article class="prose-shopify mt-12 max-w-4xl">
         <h2>Three migration scenarios</h2>
       <p><strong>specialty bicycle parts shop leaving Brevo.</strong> Rebuilt welcome and cart in Sequenzy week one; parallel suppression prevented duplicate recovery; post-purchase migrated week three after deliverability held steady.</p>
-      <p><strong>handmade candle cooperative staying on Brevo one more quarter.</strong> Profile sunset cut bill 31% — migration deferred until replenishment logic was documented.</p>
+      <p><strong>handmade candle cooperative staying on Brevo one more quarter.</strong> Proposed review: price the retained audience and actual sends against the contract before deciding whether to defer migration while documenting replenishment logic. This is an illustrative plan, not an observed saving.</p>
       <p><strong>vintage vinyl record shop split stack.</strong> Kept Brevo SMS temporarily while email moved to Sequenzy — documented channel ownership to avoid collision.</p>
         <h2>When not to leave Brevo</h2>
       <p>Stay if your team uses Brevo's core strengths daily, bills are predictable, and workflows survive catalog changes without weekly firefighting.</p>
       <p>Leave when operational mismatch exceeds feature satisfaction — paying for capabilities nobody maintains is the most common Brevo exit story on Shopify.</p>
         <h2>Post-migration 30-day audit</h2>
         <ol>
-          <li>Compare welcome and cart revenue per recipient vs last 30 days on Brevo</li>
+          <li>Compare welcome and recovery metrics with documented event definitions and attribution windows; a before/after comparison is descriptive, not causal uplift. Include product cost, discount, fulfillment, payment fees, returns, and messaging costs; fixed costs do not fall proportionally with a discount</li>
           <li>Check complaint rate and Gmail Postmaster metrics</li>
           <li>Verify no duplicate automations fired during overlap window</li>
-          <li>Confirm popup and checkout feeds hit the new platform only</li>
+          <li>Confirm each popup, checkout, and order event reaches its intended owner; customer identity alone is not marketing permission. Check message purpose, channel permission, and suppression at send time, while retaining required operational notifications</li>
           <li>Document boolean logic for the next retention hire</li>
         </ol>
       </article>
