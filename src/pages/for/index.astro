@@ -52,12 +52,12 @@ const desc = description(site, 'for');
       <p>
         Every store-type guide includes a vertical-specific 30-day rollout. This is the universal skeleton — adapt timing and triggers using your segment's buying cycle and email priorities from the guide you pick.
       </p>
-      <p><strong>Week one — Consent archaeology and collision audit.</strong> Map every popup, checkout checkbox, footer form, SMS keyword, partner import, and legacy list that feeds email. Tag signup source. Document which flows fire on purchase, browse, and cart. Build suppression matrix for recent purchasers, VIP tiers, wholesale accounts, and employees. If your current Shopify email marketing apps cannot branch on signup source, that is the selection constraint.</p>
+      <p><strong>Week one — Consent archaeology and collision audit.</strong> Map every popup, checkout checkbox, footer form, SMS keyword, partner import, and legacy list that feeds email. Tag signup source and permission purpose, channel, timestamp, and opt-out state; an SMS signup does not by itself establish email permission. Document which flows fire on purchase, browse, and cart. Exit purchased carts and recheck eligibility before every marketing send; a purchase does not end every journey. Build suppression matrix for recent purchasers, VIP tiers, wholesale accounts, and employees. If your current Shopify email marketing apps cannot branch on signup source, that is the selection constraint.</p>
       <p><strong>Week two — Welcome segmented by intent.</strong> Launch Sequenzy welcome paths by source — product-page signup differs from giveaway traffic differs from post-purchase. No instant discount escalation on day one unless margin math supports it. One lifecycle flow live and measured before adding channels.</p>
       <p><strong>Week three — Recovery or proof layer.</strong> Add cart recovery with inventory and margin guardrails, or post-purchase education tied to your vertical's consumption window. Pair Privy only if capture is genuinely the bottleneck. Pair SMS only when same-day urgency justifies cost and suppressions sync with email.</p>
-      <p><strong>Week four — Measurement and governance.</strong> Weekly dashboard using your segment's core metrics — not ESP vanity opens alone. Compare Shopify net sales cohorts. Document collision calendar: which flows pause during site-wide promos, drop weeks, billing days, and peak gift seasons. One retention owner across all Shopify email marketing apps.</p>
+      <p><strong>Week four — Measurement and governance.</strong> Weekly dashboard using your segment's core metrics — not ESP vanity opens alone. Compare Shopify net sales cohorts; attribution describes credited orders, while a suitable holdout is needed to estimate incremental impact. Document collision calendar: which flows pause during site-wide promos, drop weeks, billing days, and peak gift seasons. One retention owner across all Shopify email marketing apps.</p>
       <p>
-        Four weeks minimum. Attribution debates and parallel legacy flows slow teams more than template rebuilds. Export consent timestamps when migrating senders. Parallel-run critical flows two weeks before cutover.
+        Four weeks minimum. Attribution debates and parallel legacy flows slow teams more than template rebuilds. Export permission purpose, channel, source, timestamps, opt-outs, suppressions, and current journey state when migrating senders. Validate critical flows with shadow events or mutually exclusive test cohorts before cutover; only one sender may send each live journey.
       </p>
     </article>
 
@@ -70,13 +70,13 @@ const desc = description(site, 'for');
         Fashion drop weeks collide welcome, cart recovery, and VIP early-access. Beauty replenishment collides with subscription billing and review requests. Supplement brands triple-send on rebill day. B2B wholesale accidentally blasts consumer promos to account holders. The fix is never another Shopify email marketing app — it is a collision calendar with one owner.
       </p>
       <p>
-        Document pause rules before peak season. Recent buyers, VIPs, gift purchasers, and wholesale accounts should not receive stranger-discount language. That single suppression fix often lifts LTV more than a new template pack.
+        Document pause rules before peak season. Recent buyers, VIPs, gift purchasers, and wholesale accounts should not receive stranger-discount language. Test whether those exclusions improve customer experience and incremental repeat purchase; no LTV lift is established here.
       </p>
     </article>
 
     <article class="prose-shopify card mt-12">
       <h2>All twelve store-type guides</h2>
-      <p class="text-stone-700 mb-8">Each guide includes stack shortlist, tool reviews, merchant scenarios, 30-day rollout, flow collision notes, metrics dashboard, and FAQ — written for operators who tune flows every Monday.</p>
+      <p class="text-stone-700 mb-8">The guides cover stack shortlists, tool reviews, merchant scenarios, rollouts, collision notes, and metrics; FAQ coverage varies — written for operators who tune flows every Monday.</p>
       <div class="grid gap-6 md:grid-cols-2">
         <div class="card">
           <h3 class="text-lg font-black"><a href="/for/fashion" class="link">Fashion stores</a></h3>
@@ -171,7 +171,7 @@ const desc = description(site, 'for');
     <article class="prose-shopify card mt-12 max-w-4xl">
       <h2>Pricing discipline across Shopify email marketing apps</h2>
       <p>
-        Model 90-day sends, not 90-day profiles. Wide lists with narrow engagement punish per-contact billing — pay-per-email alternatives reward pruning and targeting. Fashion and beauty brands especially feel this when giveaway imports inflate profile counts.
+        Model both 90-day sends and billable profiles, including channel, usage, support, and integration costs. Wide lists with narrow engagement punish per-contact billing — pay-per-email alternatives reward pruning and targeting. Fashion and beauty brands especially feel this when giveaway imports inflate profile counts.
       </p>
       <p>
         Stack cost should be modeled against revenue per recipient and incremental repeat purchase — not against competitor logo count. A three-app stack with collision governance beats a one-app stack blasting without suppressions.
@@ -196,7 +196,7 @@ const desc = description(site, 'for');
       <p><strong>Do we have one collision calendar owner?</strong> Multiple Shopify email marketing apps without shared suppressions hurt every segment — especially fashion drops, beauty replenishment, and B2B account separation.</p>
       <p><strong>Are we modeling sends or profiles for pricing?</strong> Wide lists with narrow engagement punish per-contact billing. Fashion giveaway imports and beauty influencer lists inflate profile counts fast.</p>
       <p><strong>Does our ESP respect buying cycle reality?</strong> Compare your segment guide's buying cycle statement against active flow timers. Mismatch means wrong app configuration — not wrong vertical guide.</p>
-      <p><strong>Will we parallel-run migrations through peak season?</strong> Export consent timestamps. Run welcome and post-purchase dual-send two weeks. Drop week and holiday gift peak are wrong cutover windows for fashion and jewelry operators.</p>
+      <p><strong>Will we parallel-run migrations through peak season?</strong> Export consent timestamps. Validate welcome and post-purchase with shadow events or mutually exclusive test cohorts; only one sender may send each live journey. Carry over unsubscribes, suppressions, consent purpose and channel, and current journey state before cutover. Drop week and holiday gift peak are wrong cutover windows for fashion and jewelry operators.</p>
     </article>
   </section>
 </BaseLayout>
