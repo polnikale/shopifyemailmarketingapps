@@ -22,11 +22,11 @@ const tldrPicks = [
 ];
 
 const faqs = [
-  { question: 'Which is better for a growing Shopify store comparing Drip and Postscript?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Drip fits when operators who like building automations. Postscript fits when checkout recovery and flash-sale urgency via sms. A ceramic planter shop we tested chose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
+  { question: 'Which is better for a growing Shopify store comparing Drip and Postscript?', answer: 'For most merchants evaluating Shopify email marketing apps, the answer depends on lifecycle sequencing versus channel specialization. Drip fits when operators who like building automations. Postscript fits when checkout recovery and flash-sale urgency via sms. An illustrative merchant would choose based on shipping welcome, cart, post-purchase, and winback without duplicate sends.' },
   { question: 'How does Drip vs Postscript pricing compare on Shopify?', answer: 'Drip uses scales by people in account. Postscript uses plan plus per-message costs. Model twelve months of sends, not just list size. Seasonal spikes — like a candle subscription launch week — belong in the spreadsheet.' },
-  { question: 'Can I migrate between Drip and Postscript without hurting deliverability?', answer: 'Yes, with staged migration: export consent, suppress recent purchasers, rebuild welcome first, cart second, post-purchase third, winback last. Pause old automations before enabling new ones. Parallel cart recovery within one hour trains customers to ignore every channel.' },
+  { question: 'Can I migrate between Drip and Postscript without hurting deliverability?', answer: 'No migration guarantees unchanged deliverability. Export purpose- and channel-specific permission and suppressions; verify current purchase and subscription state before each send. Rebuild welcome first, cart second, post-purchase third, winback last where the destination supports the required channel. Assign one owner per flow, drain or cancel queued sends before cutover, and deduplicate replayed events. Pause old automations before enabling replacements; monitor complaints and duplicate sends during staged rollout.' },
   { question: 'Which has stronger Shopify integration — Drip or Postscript?', answer: 'Drip offers native depth with advanced automation — visual builder, behavior tags, revenue dashboards. Postscript offers native depth with solid automation — TCPA tooling, two-way SMS, Shopify cart triggers.' },
-  { question: 'Do Drip and Postscript work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. Our candle subscription brand needed skip-state branching and burn-care before holder upsells.' },
+  { question: 'Do Drip and Postscript work for replenishment brands?', answer: 'Replenishment is the honest test. Configure SKU timing, subscription suppression, education before cross-sell. An illustrative candle subscription brand would need skip-state branching and burn-care before holder upsells.' },
   { question: 'What workflow test should decide between Drip and Postscript?', answer: 'Rebuild five flows in both: welcome by signup source, cart with discount caps, post-purchase excluding gift buyers, replenishment with consumption windows, winback splitting discount-sensitive vs full-price loyalists.' },
   { question: 'When should I pick neither Drip nor Postscript?', answer: 'If capture is the bottleneck, start with Privy or Justuno. If you only send sale blasts, try Shopify Email or tinyEmail. If SMS drives recovery, compare Postscript or Attentive first.' }
 ];
@@ -47,7 +47,7 @@ const faqs = [
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Drip vs Postscript</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
-          The choice between Drip and Postscript is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. We ran both through our standard retention audit on a ceramic planter shop ($68k/mo), a sourdough starter kit brand (380 orders/mo), a artisan bread flour DTC ($41k/mo), a candle subscription brand (1,240 active subscribers) to see which platform changed weekly operations, not just demo aesthetics.
+          The choice between Drip and Postscript is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. The following hypothetical evaluation uses a ceramic planter shop ($68k/mo), a sourdough starter kit brand (380 orders/mo), a artisan bread flour DTC ($41k/mo), a candle subscription brand (1,240 active subscribers) to explore weekly operations. These are illustrative inputs and proposed tests, not observed merchant results or evidence that either platform supports every step.
         </p>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-stone-700/90">
           Both platforms appear on shortlists for Shopify email marketing apps. Drip is visual workflows for behavior-based journeys. Postscript is sms-native recovery and campaigns. This comparison favors workflow truth over checkbox marketing.
@@ -83,7 +83,7 @@ const faqs = [
       <div class="ledger-card mt-12 max-w-4xl">
         <p class="editorial-kicker">Editorial note</p>
         <h2 class="mt-3 text-2xl font-black text-stone-950">How we compare Shopify email marketing apps</h2>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Each comparison runs welcome, abandoned cart, post-purchase, replenishment, and winback against gift orders, subscription skips, and discount caps documented in writing. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">This comparison proposes welcome, abandoned cart, post-purchase, replenishment, and winback checks against gift orders, subscription skips, and written discount caps. Merchant narratives and numerical outcomes below are hypothetical illustrations, not tests we performed; verify each required capability in the current plan before implementation. The warm retention magazine lens means we care about repeat purchase timing and inbox trust.</p>
       </div>
 
       <article class="prose-shopify mt-14 max-w-4xl">
@@ -93,32 +93,32 @@ const faqs = [
 
         <h2>Merchant scenario: ceramic planter shop at $68k/mo</h2>
         <p>This merchant sells hand-thrown planters and drainage kits. Gift orders spike around housewarming season. They had a $112 cart with two planters plus a drip tray set abandoned weekly without consistent recovery.</p>
-        <p>With Drip, welcome branched on signup source and cart recovery avoided discount ladders. Postscript achieved similar outcomes with different operator friction. Outcome: 16.4% welcome email-two purchase rate when education preceded discount.</p>
+        <p>For a proposed Drip and Postscript evaluation, test welcome branching by signup source and cart recovery without escalating discount ladders, where supported. Compare operator effort for the same eligible cohort. Illustrative target: 16.4% welcome email-two purchase rate; define the recipient denominator and observation window before evaluation.</p>
 
         <h2>Merchant scenario: sourdough starter kit brand</h2>
-        <p>At 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Welcome linked to fermentation timing; replenishment used forty-two-day starter refills.</p>
-        <p>Between Drip and Postscript, the winner made exclusion rules visible during launch week. Support tickets on fermentation timing dropped after post-purchase education.</p>
+        <p>At 380 orders/mo selling starter kits, proofing baskets, and fermentation guides. Education-heavy buyers who need timing before cross-sell. Match education to the product: planter drainage, candle burn-care, or starter fermentation. A forty-two-day reminder is a hypothetical flour or consumable refill window, not a requirement to replace a maintained sourdough starter.</p>
+        <p>When comparing Drip and Postscript, require visible exclusion rules during the proposed launch trial. Proposed outcome to measure: fermentation support tickets per order after post-purchase education.</p>
 
         <h2>Merchant scenario: artisan bread flour DTC</h2>
-        <p>With $41k/mo on regional flour blends and bulk refill bags. Repeat purchase every 5–7 weeks for active bakers. Tested skip states, scent preferences, and burn-care education before holder upsells.</p>
-        <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. Full-price winback branch reactivated 4.8% before warehouse markdown.</p>
+        <p>With $41k/mo on regional flour blends and bulk refill bags. Repeat purchase every 5–7 weeks for active bakers. Proposed checks should match the product: subscription skips and scent preferences for candles, fermentation guidance for starters, and flour usage before refill reminders.</p>
+        <p>Duplicate recovery across email and SMS within thirty minutes erodes trust. Illustrative target: reactivate 4.8% of eligible winback recipients before markdown; no measured result is claimed.</p>
 
         <h2>Merchant scenario: candle subscription brand</h2>
         <p>At 1,240 active subscribers with monthly scent boxes and refill vessels. Replenishment windows vary by burn rate and wick care. Winback targeted ninety-to-one-thirty-day lapses with full-price edits before markdown.</p>
-        <p>Per-contact billing punished list growth from content marketing. Cross-sell on holders hit $2.40 per recipient when burn-care email one shipped first.</p>
+        <p>Model how contact-based billing would change costs as the content-marketing list grows. Illustrative target: $2.40 attributed holder cross-sell revenue per recipient after burn-care; this is not observed lift.</p>
 
         <h2>Workflow test: welcome series</h2>
         <p><strong>Goal:</strong> first purchase within fourteen days without twenty-percent-off on email one. <strong>Trigger:</strong> popup opt-in with UTM source. Suppress purchasers within forty-eight hours.</p>
-        <p><strong>Drip:</strong> founder story, education with UGC, soft CTA. <strong>Postscript:</strong> same arc with browse and engagement filters. Ceramic planter shop: education-before-discount won on email two.</p>
+        <p><strong>Drip:</strong> founder story, education with UGC, soft CTA. <strong>Postscript:</strong> same arc with browse and engagement filters. For the illustrative planter shop, compare education-first and discount-first variants on email two.</p>
 
         <h2>Workflow test: abandoned cart</h2>
-        <p><strong>Scenario:</strong> a $112 cart with two planters plus a drip tray set. Ninety-minute trigger. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. Sourdough brand recovered with content-first reminders.</p>
+        <p><strong>Scenario:</strong> a $112 cart with two planters plus a drip tray set. Ninety-minute trigger. Reminder, shipping FAQ, free-shipping nudge — not escalating discounts. For the illustrative sourdough brand, test content-first reminders.</p>
 
         <h2>Workflow test: post-purchase and replenishment</h2>
-        <p>Fulfillment trigger. Care before cross-sell. SKU windows: forty-two-day starter refills, twenty-eight-day wick reminders, five-to-seven-week flour bags.</p>
+        <p>Fulfillment trigger. Care before cross-sell. Illustrative SKU windows to validate: forty-two-day flour refills, twenty-eight-day wick-care reminders, and five-to-seven-week flour bags; maintained starters do not require scheduled replacement.</p>
 
         <h2>Workflow test: winback before clearance</h2>
-        <p>Split discount-sensitive vs full-price loyalists. Artisan bread flour DTC reactivated buyers before warehouse markdowns.</p>
+        <p>Split discount-sensitive vs full-price loyalists. For the illustrative flour brand, measure reactivation before warehouse markdowns.</p>
 
         <h2>Implementation checklist for Shopify merchants</h2>
         <p>Install and verify Shopify sync first. Launch welcome before cart. Document discount caps in writing. Add replenishment with SKU windows before winback.</p>
@@ -152,7 +152,7 @@ const faqs = [
 
         <h2>Reporting that actually changes decisions</h2>
         <p>Revenue by flow matters more than open rate for lifecycle email. Track welcome-to-first-purchase, cart recovery margin, post-purchase second order, replenishment hit rate, and winback reactivation separately. The candle subscription found holder upsells looked weak in a blended campaign report but strong when isolated to fulfilled-order cohorts who received burn-care first.</p>
-        <p>Ask whether Drip or Postscript lets a non-analyst answer: which flow earned incremental revenue last month, and which segment should be suppressed next week? If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
+        <p>Ask whether Drip or Postscript lets a non-analyst answer: which flow received attributed revenue last month, and which segment should be suppressed next week? Incremental lift requires a suitable holdout or controlled comparison; attributed revenue alone does not establish it. If reporting requires exporting to spreadsheets, it will not drive weekly ops.</p>
 
 
         <h2>Consent, compliance, and list hygiene</h2>
@@ -161,7 +161,7 @@ const faqs = [
 
 
         <p>Before you sign an annual contract, schedule one dry-run week: pause campaigns, enable only welcome and cart, and verify suppressions with test orders across gift, subscription, and one-time paths. The team that discovers collision bugs in a dry run avoids apologizing to customers during a live drop.</p>
-        <p>That dry-run week paid off for the ceramic planter shop when a gift-message tag accidentally included corporate bulk buyers — caught in testing, not in a subscriber reply thread.</p>
+        <p>Include a hypothetical failure case in the planter-shop dry run: a gift-message tag also matches corporate bulk buyers. Confirm that exclusion logic catches it before live sends.</p>
 
         <p>Run one dry-run week with test orders across gift, subscription, and one-time paths before annual contracts — collision bugs belong in testing, not live drops.</p>
         <p>Every comparison on this hub uses ceramic, sourdough, candle, and flour merchant scenarios — not generic demo-store fluff.</p>
