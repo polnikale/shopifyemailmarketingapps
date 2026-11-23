@@ -133,9 +133,9 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'omnisend', 'postscript', 'drip',
       <p>Pet food merchants often see higher SMS recovery than email for repeat buyers who trust the brand but forgot auto-ship update. Ceramic studios see the opposite — high-AOV carts need visual proof in email, not truncated SMS. Test channel by cohort, not by platform default.</p>
       <p>Sequenzy ranks first here because cart playbooks ship with inventory gate and graduated discount logic described in plain language — the two settings most SMB teams skip in Klaviyo and regret in Q4. Klaviyo remains mandatory when cart recovery is one branch in a twelve-path boolean graph spanning international markets and subscription states.</p>
       <p>Document cart recovery in your collision calendar alongside welcome, browse, and winback. A subscriber should never receive welcome email three with 15% off and cart email two with free shipping in the same afternoon. Global property: active_offer_type = cart | welcome | none.</p>
-      <p>Measure recovery rate by cart decile, not aggregate. A 9% blended rate can hide 18% on $80–$150 carts and 3% on impulse add-ons — leading you to over-discount small carts and under-invest in high-value recovery creative.</p>
+      <p>Measure recovery rate by cart-value band using completed eligible checkouts divided by eligible abandoned checkouts over the same defined window. For illustration, a 9% blended rate could hide 18% on $80–$150 carts and 3% on impulse add-ons; these are hypothetical figures, not observed results. Attributed recovery describes credited orders, not causal lift. Where volume permits, use a randomized optional marketing holdout with matched follow-up windows and report uncertainty; keep required service outside it. Compare contribution after discounts, returns, product costs, shipping subsidies, app and channel fees, and operating labor for both groups.</p>
       <p>Plain-text cart emails outperform HTML for some B2B sourdough supply buyers checking email on warehouse floor — include plain variant in test matrix. Mobile thumb zone for reorder button must clear iOS safe area; test on device not simulator.</p>
-      <p>After migration to new Shopify email marketing app, parallel-run cart flow two weeks with holdout on old platform disabled sends — attribution debates slow adoption more than template rebuilds. Export consent timestamps; never import purchased cart-abandon lists from apps that scraped checkout.</p>
+      <p>For a cart-flow migration, keep one live sender and queue owner for each recipient and recovery event; compare the other platform in shadow mode with sends disabled. Before cutover, reconcile scheduled messages, cancel superseded jobs, and deduplicate replayed events using a stable checkout and message identity. Export purpose- and channel-specific permission evidence plus current opt-outs and suppression records; checkout activity or an email address alone is not marketing permission. Recheck current eligibility and purchase state at dispatch, exit completed checkouts, and never import purchased or scraped cart-abandon lists. Required order and service messages stay outside optional marketing pauses and holdouts.</p>
     </article>
   </section>
 
@@ -186,7 +186,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'omnisend', 'postscript', 'drip',
         <li>→ Cart contents match Shopify abandoned checkout in test</li>
         <li>→ Inventory check blocks OOS variant send</li>
         <li>→ Email one reminder-only for full-price segment test</li>
-        <li>→ Purchase stops all cart messages within 5 minutes</li>
+        <li>→ Proposed check: completed purchase cancels queued cart recovery and dispatch rechecks current purchase state</li>
         <li>→ Welcome collision rule verified for new subscribers</li>
       </ul>
     </div>
