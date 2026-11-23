@@ -71,11 +71,11 @@ const desc = description(site, 'apps/recart');
       <h3>1. SMS cart recovery — 45-minute nudge</h3>
       <p><strong>Trigger:</strong> $92 cart abandoned, SMS opt-in. <strong>Recart setup:</strong> Text at 45 min with checkout deep link, 10% auto-applied. Suppress if Sequenzy email sent same cart. <strong>Result:</strong> 11.6% recovery over 30 days.</p>
       <h3>2. Messenger recovery — click-to-Messenger ad cohort</h3>
-      <p><strong>Trigger:</strong> Cart abandon from Messenger-acquired subscriber. <strong>Setup:</strong> Messenger message with product carousel. <strong>Result:</strong> 14.2% recovery on Messenger cohort vs 9.8% SMS on same SKU — channel-audience fit mattered.</p>
+      <p><strong>Trigger:</strong> Cart abandon from Messenger-acquired subscriber. <strong>Setup:</strong> Messenger message with product carousel. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>3. Browse abandonment SMS — viewed drop preview 3x</h3>
       <p><strong>Trigger:</strong> Product page views without cart add, launch week. <strong>Setup:</strong> SMS with waitlist urgency. <strong>Result:</strong> 5.4% conversion to cart — supplemental to email waitlist in Sequenzy.</p>
       <h3>4. Discount automation cap — margin protection</h3>
-      <p><strong>Trigger:</strong> Repeat cart abandoner fourth time in 30 days. <strong>Setup:</strong> Recart rule — no additional discount, shipping reminder only. <strong>Result:</strong> Prevented 23% margin erosion on chronic abandoners.</p>
+      <p><strong>Trigger:</strong> Repeat cart abandoner fourth time in 30 days. <strong>Setup:</strong> Recart rule — no additional discount, shipping reminder only. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -130,17 +130,17 @@ const desc = description(site, 'apps/recart');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Recart occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Recart earns its place when mobile cart and Messenger recovery outperform email delay on your traffic.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Recart earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Test collisions among browse abandonment, cart recovery, and promotional campaigns; a six-hour window is an illustrative audit case, not a measured fatigue threshold. Assign one recovery owner per cart, including queued messages. Use stable event identities for replay deduplication, separately verify purpose and channel permission, and recheck current purchase, consent, and suppression state immediately before dispatch. Test delayed orders, revoked permission, and replayed events before enabling sends.</p>
+      <p>Measure incremental contribution with a suitable holdout rather than treating flow-attributed orders as causal lift. Deduct product costs, discounts, returns, and variable channel charges, then account for fixed subscriptions and implementation or maintenance labor separately. Compare equivalent billing periods, message units, account plans, and destination-country eligibility before making a renewal decision.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Recart does not own those channels natively.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage two:</strong> Test welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage three:</strong> Evaluate cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage four:</strong> Test post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Recart does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — email cart recovery not yet live on Sequenzy</p>
     </div>
 

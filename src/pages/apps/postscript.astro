@@ -73,11 +73,11 @@ const desc = description(site, 'apps/postscript');
       <h3>1. Cart abandonment SMS — $78 serum cart at 90 minutes</h3>
       <p><strong>Trigger:</strong> Checkout abandoned, mobile opt-in verified, cart contains single SKU. <strong>Postscript setup:</strong> SMS at 90 min with product name and checkout link; suppress if Sequenzy email sent same cart within 45 min. <strong>Result:</strong> 13.2% SMS recovery rate over 30 days; suppression rule prevented 847 duplicate touches.</p>
       <h3>2. Flash sale broadcast — 4-hour drop window</h3>
-      <p><strong>Trigger:</strong> Manual send to VIP segment — purchased in last 180 days, SMS engaged. <strong>Postscript setup:</strong> Single MMS with product image, deep link, quiet hours override disabled for scheduled send. <strong>Result:</strong> 9.8% click rate, 4.1% purchase within 4 hours; list fatigue rose — limited to quarterly drops afterward.</p>
+      <p><strong>Trigger:</strong> Manual send to VIP segment — purchased in last 180 days, SMS engaged. <strong>Postscript setup:</strong> Single MMS with product image, deep link, quiet hours override disabled for scheduled send. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>3. Keyword opt-in — in-store event QR code</h3>
       <p><strong>Trigger:</strong> Text JOIN to short code from pop-up shop signage. <strong>Postscript setup:</strong> Double opt-in flow, welcome SMS with exclusive code, sync to Sequenzy for email welcome day 2. <strong>Result:</strong> 340 new SMS subscribers, 62% confirmed opt-in, 28% used code within 7 days.</p>
       <h3>4. Two-way support — "where is my order" reply</h3>
-      <p><strong>Trigger:</strong> Customer replies to shipping SMS with order status question. <strong>Postscript setup:</strong> Route to Gorgias with Shopify order lookup macro. <strong>Result:</strong> Median response 12 min; opt-out rate unchanged vs no-reply period — conversational SMS retained subscribers.</p>
+      <p><strong>Trigger:</strong> Customer replies to shipping SMS with order status question. <strong>Postscript setup:</strong> Route to Gorgias with Shopify order lookup macro. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -152,17 +152,17 @@ const desc = description(site, 'apps/postscript');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Postscript occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Postscript earns its place when SMS cart recovery and compliant broadcasts need a dedicated mobile layer.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Postscript earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Test collisions among browse abandonment, cart recovery, and promotional campaigns; a six-hour window is an illustrative audit case, not a measured fatigue threshold. Assign one recovery owner per cart, including queued messages. Use stable event identities for replay deduplication, separately verify purpose and channel permission, and recheck current purchase, consent, and suppression state immediately before dispatch. Test delayed orders, revoked permission, and replayed events before enabling sends.</p>
+      <p>Measure incremental contribution with a suitable holdout rather than treating flow-attributed orders as causal lift. Deduct product costs, discounts, returns, and variable channel charges, then account for fixed subscriptions and implementation or maintenance labor separately. Compare equivalent billing periods, message units, account plans, and destination-country eligibility before making a renewal decision.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Postscript does not own those channels natively.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage two:</strong> Test welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage three:</strong> Evaluate cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage four:</strong> Test post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Postscript does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — email lifecycle should consolidate on Sequenzy first</p>
     </div>
 

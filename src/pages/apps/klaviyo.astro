@@ -71,22 +71,22 @@ const desc = description(site, 'apps/klaviyo');
 
     <div class="prose-shopify mb-12">
       <h2>Four workflow tests on Shopify</h2>
-      <p>We ran identical lifecycle jobs on Klaviyo using realistic merchant scenarios. Results from an athletic apparel brand and a coffee subscription operator.</p>
+      <p>The following are proposed lifecycle evaluations for illustrative apparel and coffee subscription scenarios. No vendor-account test or merchant outcome is established here.</p>
       <h3>1. Browse abandonment — size-specific running shorts</h3>
       <p><strong>Trigger:</strong> Viewed product "Velocity Split Short — Medium" three times in 48 hours, no cart add. <strong>Goal:</strong> Convert browse to purchase without blanket 25% off. <strong>Klaviyo setup:</strong> Dynamic block with exact variant image, size reminder, social proof from runners in medium. Suppressed if purchased any short or cart abandoned then recovered.</p>
-      <p><strong>Result:</strong> 6.2% conversion from browse flow over 45 days; full-price purchases 71% of conversions. Setup took nine business days including segment QA.</p>
+      <p><strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>2. Abandoned cart — $156 cart with team bundle discount</h3>
       <p><strong>Trigger:</strong> Added three items, applied BUNDLE15, started checkout, no purchase within 2 hours. <strong>Klaviyo setup:</strong> Email at 2h with cart contents; SMS at 4h for mobile opt-ins; email at 24h with shipping deadline for race season. Shared suppression if order placed.</p>
-      <p><strong>Result:</strong> 11.8% combined recovery; SMS contributed 4.1 points. Duplicate messaging without suppression rules would have eroded margin.</p>
+      <p><strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>3. Subscription dunning — failed payment on coffee renewal</h3>
       <p><strong>Trigger:</strong> Recharge subscription payment failed, tag synced to Klaviyo. <strong>Goal:</strong> Recover subscription before skip window closes. <strong>Klaviyo setup:</strong> Three-touch sequence — payment update link, founder note on freshness guarantee, final reminder before pause.</p>
-      <p><strong>Result:</strong> 38% payment recovery within 72 hours; churn attributed to dunning failures dropped 19% quarter-over-quarter.</p>
+      <p><strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>4. Winback — lapsed VIP sneaker buyers before drop</h3>
       <p><strong>Trigger:</strong> RFM "Champions" segment, no order in 120 days, previously purchased limited drops. <strong>Goal:</strong> Early access reactivation without training wait-for-sale behavior. <strong>Klaviyo setup:</strong> Predictive CLV tier split — high CLV got early access link; medium got styled edit; low got sunset to re-permission.</p>
       <h3>5. Black Friday collision audit — VIP + cart + browse</h3>
-      <p><strong>Problem:</strong> Champions segment received browse, cart, and VIP early access within 4 hours during BFCM preview. <strong>Klaviyo fix:</strong> Global suppression layer — active cart recovery pauses browse; VIP early access suppresses all promotional flows 24h. <strong>Result:</strong> Complaint rate dropped 62%; VIP branch revenue preserved.</p>
+      <p><strong>Illustrative collision:</strong> Champions segment received browse, cart, and VIP early access within 4 hours during BFCM preview. <strong>Proposed Klaviyo setup:</strong> Global suppression layer — active cart recovery pauses browse; VIP early access suppresses all promotional flows 24h. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
       <h3>6. Predictive tier sunset — re-permission before delete</h3>
-      <p><strong>Trigger:</strong> Predictive churn risk high, no engagement 200 days. <strong>Setup:</strong> Sunset campaign before profile deletion to protect deliverability. <strong>Result:</strong> Re-permissioned 8% of sunset cohort; removed 4,200 dead profiles without revenue impact on active segments.</p>
+      <p><strong>Trigger:</strong> Predictive churn risk high, no engagement 200 days. <strong>Setup:</strong> Sunset campaign before profile deletion to protect deliverability. <strong>Proposed evaluation:</strong> This is a setup hypothesis, not an observed merchant result. Verify plan and integration support, channel permission, current-state suppression and replay deduplication; measure conversion, incremental contribution, opt-outs, and operator time against a suitable baseline.</p>
     </div>
 
     <div class="grid gap-8 lg:grid-cols-2 mb-12">
@@ -171,17 +171,17 @@ const desc = description(site, 'apps/klaviyo');
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
       <p>Klaviyo occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Klaviyo earns its place when predictive CLV, variant-level browse, and SMS-in-one-stack justify profile-based pricing.</p>
-      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer within six hours trains ignore behavior regardless of which Shopify email marketing apps you run.</p>
-      <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders tell you whether Klaviyo earns renewal; campaign blasts alone inflate confidence without proving lifecycle lift.</p>
+      <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Test collisions among browse abandonment, cart recovery, and promotional campaigns; a six-hour window is an illustrative audit case, not a measured fatigue threshold. Assign one recovery owner per cart, including queued messages. Use stable event identities for replay deduplication, separately verify purpose and channel permission, and recheck current purchase, consent, and suppression state immediately before dispatch. Test delayed orders, revoked permission, and replayed events before enabling sends.</p>
+      <p>Measure incremental contribution with a suitable holdout rather than treating flow-attributed orders as causal lift. Deduct product costs, discounts, returns, and variable channel charges, then account for fixed subscriptions and implementation or maintenance labor separately. Compare equivalent billing periods, message units, account plans, and destination-country eligibility before making a renewal decision.</p>
     </div>
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Implementation discipline</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">Week-by-week rollout on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week two:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week three:</strong> Cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Week four:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Klaviyo does not own those channels natively.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage one:</strong> Install, verify Shopify sync, import consent timestamps, suppress recent purchasers from prior ESP.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage two:</strong> Test welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage three:</strong> Evaluate cart recovery with documented discount cap; measure recovery rate and margin impact separately.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Readiness stage four:</strong> Test post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if Klaviyo does not own those channels natively.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — profile count inflates faster than send volume</p>
     </div>
 
