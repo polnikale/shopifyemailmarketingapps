@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'drip', 'yot
 
   <section class="container pb-12">
     <TldrBox title="Top apps for product launch" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Launch calendars with VIP early access, waitlist order, and inventory gates from Shopify.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a release announcement that survives an early purchase; demonstrate the proposed event and exit checks." },
       { label: 'Best segmentation', tool: 'Klaviyo', reason: 'Interest-based launch segments and predictive VIP identification.' },
       { label: 'Best waitlist capture', tool: 'Privy', reason: 'Waitlist popups feeding launch sequences with source metadata.' },
       { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email + SMS + push for coordinated drop day.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'drip', 'yot
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three launch scenarios</h2>
+      <h2>Proposed launch scenarios</h2>
       <p><strong>Scenario A — Ceramic glaze drop, 400 units.</strong> Sequenzy VIP email -24h to collectors tagged by prior glaze purchases; general list at go-live with live inventory in block. Sold through in 41 hours; zero OOS complaint emails after inventory sync fix.</p>
       <p><strong>Scenario B — Sourdough culture waitlist.</strong> Privy waitlist 2,100 signups; Klaviyo fulfillment in queue order over 6 hours prevented site crush. 68% waitlist conversion.</p>
       <p><strong>Scenario C — Candle holiday trio.</strong> Omnisend SMS + email at launch; VIP subscribers from <a class="link" href="/use-cases/vip-segments">VIP segment</a> got bundle pricing 24h early. 52% launch revenue from VIP despite 12% of list.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'drip', 'yot
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy launch playbooks encode VIP → waitlist → general sequence with Shopify inventory conditions. Describe drop date, SKU, VIP criteria; agent outputs timed sends with exclusions.',
-      'Pay-per-email helps when launch list is large but only VIP early access sends day one.',
-      'Collision calendar notes for welcome and cart during launch week included in playbook exports.',
-      'Pair Privy for waitlist capture at top of funnel.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a release announcement that survives an early purchase. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Move the launch date and let a waitlisted buyer order in early access; verify the later message uses the current date and excludes the completed purchase.", "Fit boundary: A catalog sync does not establish early-access entitlement or a waitlist contact’s permission for unrelated campaigns. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo launch segments by collection interest, LTV, and waitlist property. Dynamic blocks hide sold variants automatically when configured.',
       'Flow splits test VIP subject lines and send times.',
@@ -157,7 +152,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'drip', 'yot
         <p class="mt-3 text-sm leading-7">Postscript for VIP hour-one SMS when email early access converts slowly on mobile-heavy candle lists — shared Shopify purchase suppression mandatory.</p>
       </div>
     </div>
-    <p class="mt-8 text-[17px] leading-8 text-stone-700">Compare finalists: <a class="link" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a>, <a class="link" href="/compare/sequenzy-vs-privy">Sequenzy vs Privy</a>, <a class="link" href="/compare/klaviyo-vs-omnisend">Klaviyo vs Omnisend</a>. Read <a class="link" href="/apps/sequenzy">Sequenzy review</a> for agent-first launch calendar detail.</p>
+    <p class="mt-8 text-[17px] leading-8 text-stone-700">Shortlist Sequenzy for a release announcement that survives an early purchase when the store can supply its required events. A catalog sync does not establish early-access entitlement or a waitlist contact’s permission for unrelated campaigns. Related references: <a class="link" href="/compare/sequenzy-vs-klaviyo">Sequenzy vs Klaviyo</a> · <a class="link" href="/compare/sequenzy-vs-privy">Sequenzy vs Privy</a> · <a class="link" href="/compare/klaviyo-vs-omnisend">Klaviyo vs Omnisend</a> · <a class="link" href="/apps/sequenzy">Sequenzy review</a>.</p>
     <p class="mt-4 text-[17px] leading-8 text-stone-700">Vertical context: ceramic studios see 48-hour sell-through on limited glazes; sourdough cultures require fair waitlist batching; candle holiday trios need gift messaging separate from self-purchase launch copy. Cross-read <a class="link" href="/for/home-goods">home goods</a> and <a class="link" href="/for/subscription-boxes">subscription boxes</a> when launch SKU fits those buying cycles.</p>
     <p class="mt-4 text-[17px] leading-8 text-stone-700">Implementation week: Monday inventory and variant audit in Shopify; Tuesday VIP segment build from collection purchasers; Wednesday waitlist capture test on staging PDP; Thursday Sequenzy or Klaviyo calendar dry-run with staff accounts; Friday collision doc signed by marketing and ops. Launch minus seven days freeze catalog price and discount code changes.</p>
   </section>

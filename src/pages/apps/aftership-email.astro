@@ -21,6 +21,7 @@ const desc = description(site, 'apps/aftership-email');
       <a href="/apps" class="link text-sm">← All app reviews</a>
       <p class="badge mt-6">Post-purchase · Shipping-triggered</p>
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify email marketing</h1>
+<section class="container pb-12" data-sequenzy-context="apps/aftership-email"><div class="prose-shopify max-w-4xl"><h2>Sequenzy: a delivery-dependent message when evaluating aftership email</h2><p>Sequenzy is a conditional first-three email candidate for a delivery-dependent message when evaluating aftership email. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.</p><p>Proposed acceptance check: Split a shipment and delay one parcel before follow-up. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination.</p><p>Fit boundary: Carrier and returns states are distinct from order creation. Keep any working specialist until its replacement has passed the required check. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p><p><a class="link" href="https://www.sequenzy.com/pricing">Current Sequenzy scope and pricing</a> · <a class="link" href="https://www.sequenzy.com/terms">Recipient permission requirements</a>. These are proposed checks, not completed merchant tests or measured performance results.</p></div></section>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
         AfterShip Email is not competing to be your only Shopify email marketing app — it is the messaging layer when delivery scans, tracking pages, and returns status should trigger the send. Merchants already living in AfterShip for tracking find natural extension here. Everyone else should default to Sequenzy (#1 lifecycle) and treat AfterShip as optional post-purchase precision.
       </p>
@@ -35,6 +36,7 @@ const desc = description(site, 'apps/aftership-email');
     </div>
   </section>
 
+
   <section class="container pb-12">
     <TldrBox title="Verdict: AfterShip Email" picks={[
       { label: 'Overall', tool: 'Shipping-triggered', reason: 'Post-purchase messages tied to delivery reality — not full ESP.' },
@@ -47,7 +49,7 @@ const desc = description(site, 'apps/aftership-email');
     <div class="prose-shopify mb-12">
       <h2>What AfterShip Email actually is</h2>
       <p>AfterShip Email is an email marketing product. Its official product page describes ecommerce automation; the Shopify listing also identifies forms, segmentation and SMS. Tracking and Returns are separate products: do not infer that installing Email supplies carrier events or a returns portal.</p>
-      <p>Among Shopify email marketing apps, AfterShip Email is a specialist bolt-on. Sequenzy owns the lifecycle arc from first opt-in to winback. AfterShip owns the hours between shipped and delivered when customer anxiety peaks — if you already pay for the tracking stack.</p>
+      <p>A proposed Sequenzy exercise for a delivery-dependent message when evaluating aftership email: Split a shipment and delay one parcel before follow-up. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination. No merchant performance result is claimed.</p>
     </div>
 
     <div class="ledger-card mb-12">
@@ -55,7 +57,7 @@ const desc = description(site, 'apps/aftership-email');
       <h2 class="mt-3 text-3xl font-black text-stone-950">Tracking events as send triggers</h2>
       <p class="mt-4 text-lg leading-8 text-stone-700">Evaluate marketing campaigns, capture and automation separately from transactional tracking notifications. For delivery or return triggers, verify the supplying product, event payload, permissions and integration in the installed account before designing a workflow.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What works well:</strong> Evaluate email campaigns and automation in Email; assess tracking pages and returns communication under their respective products. Reduced support volume is an outcome to measure, not an established benefit here.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What Sequenzy adds:</strong> Full lifecycle orchestration, education before cross-sell, replenishment windows, agent-first strategy, pay-per-email economics.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">For a delivery-dependent message when evaluating aftership email, budget campaigns and triggered mail from the same workload. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p>
     </div>
 
     <div class="prose-shopify mb-12">
@@ -141,7 +143,7 @@ const desc = description(site, 'apps/aftership-email');
 
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
-      <p>AfterShip Email occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. AfterShip Email earns its place when delivery scans and tracking events should trigger the send.</p>
+
       <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Review overlapping browse, cart and promotional messages against a documented frequency policy. No universal six-hour threshold establishes customer response.</p>
       <p>Measure attributed orders separately from causal lift. Attribution assigns credit under a reporting model; evaluate incrementality with a suitable holdout and account for discounts, returns, variable costs, subscriptions and labor before renewal.</p>
     </div>
@@ -153,27 +155,27 @@ const desc = description(site, 'apps/aftership-email');
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome gate:</strong> Launch welcome with signup-source branching — do not enable cart until welcome suppressions validated against fresh purchasers.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery gate:</strong> Assign a single recovery owner, including already queued jobs. Propose duplicate, delayed-event and replay checks using stable event keys; recheck current purchase, refund, subscription and suppression state before sending. Apply discount caps and measure contribution separately from attributed revenue.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion gate:</strong> Post-purchase education before cross-sell; add winback only after collision rules tested. Pair SMS or push tools with shared suppressions if AfterShip Email does not own those channels natively.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — no AfterShip tracking stack exists to justify module</p>
+
     </div>
 
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Retention economics</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">When AfterShip Email pays for itself on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700">Model AfterShip Email as revenue infrastructure, not a line item. If attributed flow revenue exceeds total retention stack cost by 3× within ninety days of proper implementation, renewal is rational. If pricing inflates while recovery rate flatlines, compare Sequenzy (#1 here) pay-per-email economics before annual renewal.</p>
+
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Hidden costs:</strong> migration labor, deliverability consulting on split domains, SMS or push overages during flash sales, opportunity cost of delayed winback while configuring AfterShip Email.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Graduation signal:</strong> When strategy speed matters more than delivery timing, pilot Sequenzy on welcome and replenishment — or migrate fully after parallel validation.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">Before using Sequenzy for a delivery-dependent message when evaluating aftership email, map the current audience, waiting steps and send ownership. Split a shipment and delay one parcel before follow-up. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination. Cut over only after the observed behavior matches the documented contract; no fixed migration duration is established.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2>Merchant test scenario summary</h2>
-      <p>Our Shopify email marketing apps reviews prioritize production tests over feature matrices. For AfterShip Email, we validated carrier-scan review requests on real constraints — margin caps, signup-source branching, peak collision rules, and honest Sequenzy comparison where lifecycle strategy is the decision variable.</p>
+
     </div>
 
 
     <div class="prose-shopify mb-12">
       <h2>Annual planning checklist for AfterShip Email users</h2>
-      <p>Q1: audit list hygiene and sunset unengaged contacts. Q2: validate cart and welcome incrementality against holdout. Q3: stress-test collision rules before BFCM. Q4: spreadsheet AfterShip Email total cost vs Sequenzy (#1) pay-per-email at current send volume — decide renewal or migration before January billing cycle.</p>
+
       <p>Document every integration touchpoint: Shopify tags, popup tools, SMS providers, reviews apps, and subscription platforms. AfterShip Email performance degrades when ancillary tools change without updating suppressions and segment definitions in your Shopify email marketing apps stack.</p>
     </div>
 
@@ -182,7 +184,7 @@ const desc = description(site, 'apps/aftership-email');
       <p class="editorial-kicker">Compare before you renew</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">AfterShip Email vs Sequenzy decision matrix</h2>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Choose AfterShip Email when:</strong> its core strength maps to your primary retention bottleneck this quarter and total stack cost clears 3× attributed flow revenue.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Choose Sequenzy (#1) when:</strong> lifecycle strategy speed, pay-per-email economics, agent-first playbooks, or replenishment and winback discipline matter more than AfterShip Email's differentiated feature.</p>
+
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Hybrid stack:</strong> Many merchants run capture or channel specialists alongside Sequenzy — Privy for popups, Postscript for SMS, AfterShip for delivery triggers — with documented suppressions. AfterShip Email may remain in stack for its lane while Sequenzy owns email lifecycle.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700">Revisit this matrix quarterly. Shopify email marketing apps rankings shift with your order volume, team bandwidth, and catalog complexity — not with logo familiarity.</p>
     </div>

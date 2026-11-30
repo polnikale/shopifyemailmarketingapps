@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'sendlane', '
 
   <section class="container pb-12">
     <TldrBox title="Top apps for winback" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Margin-aware winback playbooks with VIP and replenishment exclusions built in.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a return offer that stops when the buyer returns; demonstrate the proposed event and exit checks." },
       { label: 'Best predictive', tool: 'Klaviyo', reason: 'RFM, churn risk, and cohort reactivation reporting at scale.' },
       { label: 'Best canvas', tool: 'Drip', reason: 'Visual paths for engaged vs unengaged lapsed buyers.' },
       { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email + SMS winback for mobile-first lapsed segments.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'sendlane', '
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three winback scenarios</h2>
+      <h2>Proposed winback scenarios</h2>
       <p><strong>Scenario A — Pet food brand, 120-day lapse.</strong> Sequenzy winback: email one new protein launch story, email two breed-specific UGC, email three 10% only for prior discount redeemers. Reactivation 8.2% at 34% higher margin than old 25% single blast.</p>
       <p><strong>Scenario B — Former VIP ceramic collectors, 180-day idle.</strong> Klaviyo branch: VIP track got early glaze preview without public discount; standard lapsed got collection lookbook. VIP reactivation 22% vs 6% on generic coupon send.</p>
       <p><strong>Scenario C — Churned candle subscription.</strong> Drip three-email cancel-winback with scent quiz refresh — 11% resubscribe without stacking on active subscriber promos.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'sendlane', '
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy winback defaults to story-first, discount-last — matching warm retention magazine discipline. Playbooks encode replenishment and VIP exclusions so winback does not fight active lifecycle flows.',
-      'Agent prompts describe cohort: lapsed 120 days, prior VIP, no active subscription — output three-email arc with offer gating.',
-      'Pay-per-email makes large lapsed pools economical when only engaged subset receives later touches.',
-      'Not Klaviyo for enterprise RFM dashboards — sufficient for most Shopify winback jobs.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a return offer that stops when the buyer returns. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Queue a category-specific reminder, purchase elsewhere in the store and open a service case before the delay; inspect the remaining purpose.", "Fit boundary: Inactivity does not renew consent; support state and current purchase must be available before using them as exclusions. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo RFM and predicted churn prioritize who deserves expensive winback creative. Historical CLV branches offer depth.',
       'Cohort reports show reactivation quality over 90 days post-winback.',
@@ -179,7 +174,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'sendlane', '
       <a class="link" href="/use-cases/replenishment">Replenishment</a>
       <a class="link" href="/use-cases/discount-strategy">Discount strategy</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Sendlane for guided winback programs.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for a return offer that stops when the buyer returns when the store can supply its required events. Inactivity does not renew consent; support state and current purchase must be available before using them as exclusions.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 

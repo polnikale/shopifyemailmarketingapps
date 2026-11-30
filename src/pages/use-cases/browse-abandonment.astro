@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
 
   <section class="container pb-12">
     <TldrBox title="Top apps for browse abandonment" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Proof-before-discount browse playbooks with Shopify product context and pay-per-email economics.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a reminder tied to an identified, permitted visit; demonstrate the proposed event and exit checks." },
       { label: 'Best events', tool: 'Klaviyo', reason: 'Granular viewed-product and collection events for complex catalogs.' },
       { label: 'Best canvas', tool: 'Drip', reason: 'Visual browse paths by view count and collection interest.' },
       { label: 'Best fast setup', tool: 'Omnisend', reason: 'Prebuilt browse flows with product blocks in hours.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three browse abandonment scenarios</h2>
+      <h2>Proposed browse abandonment scenarios</h2>
       <p><strong>Scenario A — Ceramic studio, planter PDP viewed 3× in 72h.</strong> Sequenzy browse email one at 4h featured customer patio photos and frost rating — no discount. Email two at 48h explained drainage kit compatibility. 14% browse-to-cart at full price versus 9% when old flow led with 10% off.</p>
       <p><strong>Scenario B — Candle subscription, scent page linger 90+ seconds.</strong> Klaviyo browse flow branched by collection — woodsy versus floral education tracks. Subscription attach on browse recovery rose 7% without email-one discount.</p>
       <p><strong>Scenario C — Pet food, breed-size calculator engagement.</strong> Drip tagged calculator completers separately from casual browsers. Size-specific UGC in email two lifted add-to-cart 11% for large-breed kibble viewers.</p>
@@ -69,12 +69,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy browse playbooks enforce proof-first sequencing by default — education email, social proof email, optional incentive email. Operators describe the product story arc; platform handles timing and viewed-product insertion from Shopify.',
-      'Pay-per-email rewards pruning casual browsers who never engage — you are not taxed on profile count for low-intent views that never open.',
-      'Collision rules with cart and welcome documented in agent-generated playbooks reduce double-discount incidents during peak candle gifting weeks.',
-      'Choose Klaviyo when browse segmentation exceeds ten boolean paths across international markets.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a reminder tied to an identified, permitted visit. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Browse under a controlled profile, revoke tracking permission and complete an order before the delay; inspect whether recovery is still eligible.", "Fit boundary: An anonymous page view is neither an email identity nor marketing consent; check the tracking configuration and actual payload. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo viewed-product and viewed-collection events are the deepest native Shopify browse signals. Dynamic blocks pull live inventory — essential when ceramic glazes sell through mid-sequence.',
       'Segment by view frequency, recency, and collection affinity. Predictive engagement scores throttle send frequency for low-intent profiles.',

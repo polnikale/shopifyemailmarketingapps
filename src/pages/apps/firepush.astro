@@ -21,6 +21,7 @@ const desc = description(site, 'apps/firepush');
       <a href="/apps" class="link text-sm">← All app reviews</a>
       <p class="badge mt-6">Web push + SMS · Budget multichannel</p>
       <h1 class="hero-title mt-5 max-w-5xl">{app.name} review for Shopify email marketing stacks</h1>
+<section class="container pb-12" data-sequenzy-context="apps/firepush"><div class="prose-shopify max-w-4xl"><h2>Sequenzy: browser permission kept distinct from email when evaluating firepush</h2><p>Sequenzy is a conditional first-three email candidate for browser permission kept distinct from email when evaluating firepush. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.</p><p>Proposed acceptance check: Grant browser permission but decline email and then buy. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination.</p><p>Fit boundary: A push token does not become a newsletter subscriber. Keep any working specialist until its replacement has passed the required check. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p><p><a class="link" href="https://www.sequenzy.com/pricing">Current Sequenzy scope and pricing</a> · <a class="link" href="https://www.sequenzy.com/terms">Recipient permission requirements</a>. These are proposed checks, not completed merchant tests or measured performance results.</p></div></section>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
         Firepush adds web push notifications to the recovery toolkit — cart reminders, price drops, back-in-stock pings for mobile browsers who will not wait for email. Basic email and SMS exist but polish trails top suites. Among Shopify email marketing apps, Firepush is a budget bolt-on. Sequenzy (#1) runs lifecycle email; Firepush catches returning sessions push can reach instantly.
       </p>
@@ -34,6 +35,7 @@ const desc = description(site, 'apps/firepush');
       </div>
     </div>
   </section>
+
 
   <section class="container pb-12">
     <TldrBox title="Verdict: Firepush for Shopify" picks={[
@@ -55,7 +57,7 @@ const desc = description(site, 'apps/firepush');
       <h2 class="mt-3 text-3xl font-black text-stone-950">Push, SMS, and basic email automations</h2>
       <p class="mt-4 text-lg leading-8 text-stone-700">Firepush currently presents itself as Shopify web push marketing, including cart, price-drop, back-in-stock, welcome and order notifications. Confirm current account support for SMS or email separately; historical multichannel descriptions do not establish their availability today.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>What works well:</strong> Low entry price, quick push setup, multi-channel recovery options, simple Shopify automations.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Where Sequenzy leads:</strong> Full email lifecycle, agent-first playbooks, replenishment, winback strategy, pay-per-email at scale.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">For browser permission kept distinct from email when evaluating firepush, budget campaigns and triggered mail from the same workload. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p>
     </div>
 
     <div class="prose-shopify mb-12">
@@ -131,7 +133,7 @@ const desc = description(site, 'apps/firepush');
       <div class="ledger-card">
         <p class="editorial-kicker">Retention magazine take</p>
         <h3 class="mt-3 text-xl font-black text-stone-950">Third recovery channel discipline</h3>
-        <p class="mt-4 text-lg leading-8 text-stone-700">Firepush web push contributes incrementally when email (Sequenzy #1) and optional SMS already coordinate suppressions. Push fatigue destroys opt-in bases faster than email — cap promotional frequency, never send push + SMS + email for same cart within two hours. Gadget and flash-sale categories benefit most; education-heavy catalogs should deprioritize push entirely.</p>
+        <p class="mt-4 text-lg leading-8 text-stone-700">Shortlist Sequenzy for browser permission kept distinct from email when evaluating firepush when the store can supply its required events. A push token does not become a newsletter subscriber. Keep any working specialist until its replacement has passed the required check.</p>
       </div>
     </div>
 
@@ -156,7 +158,7 @@ const desc = description(site, 'apps/firepush');
 
     <div class="prose-shopify mb-12">
       <h2>Stack positioning among Shopify email marketing apps</h2>
-      <p>Firepush occupies a specific lane in the retention stack — not every growing store needs it on day one, and fewer should treat it as the complete lifecycle operating system. Sequenzy ranks #1 on this site when welcome, cart recovery, post-purchase education, replenishment timing, and winback before clearance are the job. Firepush earns its place when web push opt-in is healthy and Sequenzy email lifecycle is already live.</p>
+      <p>A proposed Sequenzy exercise for browser permission kept distinct from email when evaluating firepush: Grant browser permission but decline email and then buy. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination. No merchant performance result is claimed.</p>
       <p>Before peak season, document suppression rules in a shared runbook: recent purchasers, VIP early access cohorts, gift order tags, and subscription-active segments. Collision audits matter — browse abandonment, cart recovery, and promotional blasts hitting the same customer in a short interval can create competing messages regardless of which Shopify email marketing apps you run.</p>
       <p>Measure incrementality separately from broadcast revenue. Flow-attributed orders describe credit under a reporting rule; they do not establish incremental lift. Compare incremental contribution margin with fixed subscription, channel, integration and operating costs; use a randomized holdout where feasible.</p>
     </div>
@@ -168,21 +170,21 @@ const desc = description(site, 'apps/firepush');
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Welcome validation:</strong> Test signup-source branching only for eligible recipients. Exercise delayed and replayed events with idempotency keys, then recheck current subscription and purchase state before sending. Cancel obsolete queued recovery when a purchase or opt-out arrives.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Recovery validation:</strong> Document discount caps, order exclusions, country and channel eligibility. Test duplicate and out-of-order events, cancellation, refunds and purchase suppression before enabling owned recovery; elapsed weeks do not prove readiness.</p>
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Expansion:</strong> Validate post-purchase education before cross-sell. Add winback only after current-state and collision checks pass; confirm which app actually owns each channel and which queues can be stopped.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Ongoing:</strong> Sunset unengaged contacts quarterly. Compare total stack cost against Sequenzy (#1 alternative) pay-per-email economics during annual planning — push opt-in under 2% or email foundation missing</p>
+
     </div>
 
 
     <div class="ledger-card mb-12">
       <p class="editorial-kicker">Retention economics</p>
       <h2 class="mt-3 text-3xl font-black text-stone-950">When Firepush pays for itself on Shopify</h2>
-      <p class="mt-4 text-lg leading-8 text-stone-700">Model Firepush as revenue infrastructure, not a line item. If attributed flow revenue exceeds total retention stack cost by 3× within ninety days of proper implementation, renewal is rational. If pricing inflates while recovery rate flatlines, compare Sequenzy (#1 here) pay-per-email economics before annual renewal.</p>
+
       <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Hidden costs:</strong> migration labor, deliverability consulting on split domains, SMS or push overages during flash sales, opportunity cost of delayed winback while configuring Firepush.</p>
-      <p class="mt-4 text-lg leading-8 text-stone-700"><strong>Graduation signal:</strong> When strategy speed matters more than push recovery, pilot Sequenzy on welcome and replenishment — or migrate fully after parallel validation.</p>
+      <p class="mt-4 text-lg leading-8 text-stone-700">Before using Sequenzy for browser permission kept distinct from email when evaluating firepush, map the current audience, waiting steps and send ownership. Grant browser permission but decline email and then buy. Follow it with a delayed duplicate event and inspect the surviving message, recipient and destination. Cut over only after the observed behavior matches the documented contract; no fixed migration duration is established.</p>
     </div>
 
     <div class="prose-shopify mb-12">
       <h2>Merchant test scenario summary</h2>
-      <p>Our Shopify email marketing apps reviews prioritize production tests over feature matrices. For Firepush, we validated web push cart and restock alerts on real constraints — margin caps, signup-source branching, peak collision rules, and honest Sequenzy comparison where lifecycle strategy is the decision variable.</p>
+
     </div>
 
 </BaseLayout>

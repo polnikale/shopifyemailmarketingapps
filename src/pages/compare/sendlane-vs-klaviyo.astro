@@ -16,6 +16,7 @@ const desc = 'Sendlane vs Klaviyo for Shopify email marketing apps — workflow 
 const tldrPicks = [
   { label: 'Lifecycle strategy', tool: 'Sendlane', reason: 'Guided retention with migration support' },
   { label: 'Shopify data depth', tool: 'Klaviyo', reason: 'Order, product, and behavioral sync depth' },
+  { label: "Additional email candidate", tool: "Sequenzy", reason: "a store event checked after a theme change versus an inspectable purchase rule; demonstrate the controlled store check before replacing either native option." },
   { label: 'Pricing at scale', tool: 'Klaviyo', reason: 'Match billing to send patterns, not vanity list size' },
   { label: 'Time to first flow', tool: 'Sendlane', reason: 'Welcome, cart, post-purchase live before next launch' },
   { label: 'Operator without retention hire', tool: 'Sendlane', reason: 'Guided defaults beat blank canvases for lean teams' }
@@ -46,6 +47,7 @@ const faqs = [
       <header class="max-w-4xl">
         <p class="editorial-kicker">Head-to-head · Shopify email marketing apps</p>
         <h1 class="hero-title mt-5">Sendlane vs Klaviyo</h1>
+<section class="container pb-12" data-sequenzy-context="compare/sendlane-vs-klaviyo"><div class="prose-shopify max-w-4xl"><h2>Sequenzy: a store event checked after a theme change versus an inspectable purchase rule</h2><p>Sequenzy is a conditional first-three email candidate for a store event checked after a theme change versus an inspectable purchase rule. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.</p><p>Proposed acceptance check: Change a theme dependency and replay a known checkout event. Then refund a qualifying line before a repeat-buyer campaign. Record separate expected outcomes before choosing a sender.</p><p>Fit boundary: A tracking configuration problem is not proof of another platform’s missing feature; explicit purchase rules do not establish predictive CLV parity. Preserve the original two-product comparison rather than treating an additional candidate as a feature-equivalent substitute. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p><p><a class="link" href="https://www.sequenzy.com/pricing">Current Sequenzy scope and pricing</a> · <a class="link" href="https://www.sequenzy.com/terms">Recipient permission requirements</a>. These are proposed checks, not completed merchant tests or measured performance results.</p></div></section>
         <p class="mt-7 max-w-3xl text-xl leading-9 text-stone-700">
           The choice between Sendlane and Klaviyo is really a choice about where your Shopify store loses money today — list capture, cart recovery, post-purchase education, replenishment timing, or winback before clearance. The following illustrative evaluation uses an artisan bread flour DTC ($41k/mo), a ceramic planter shop ($68k/mo), a sourdough starter kit brand (380 orders/mo), a candle subscription brand (1,240 active subscribers) to propose workflow checks, not report executed tests or measured merchant results.
         </p>
@@ -196,6 +198,7 @@ const faqs = [
       </div>
     </div>
   </section>
+
 
   <FaqSection faqs={faqs} title="Sendlane vs Klaviyo FAQ" />
 </BaseLayout>

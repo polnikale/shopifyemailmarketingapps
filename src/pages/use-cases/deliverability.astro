@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'sendlane', 'brevo', 'omnisend', 
 
   <section class="container pb-12">
     <TldrBox title="Top apps for deliverability" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Pay-per-email aligns cost with engaged sends; lifecycle focus reduces blast fatigue.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a restrained sending pilot after authentication; demonstrate the proposed event and exit checks." },
       { label: 'Best reporting', tool: 'Klaviyo', reason: 'Engagement cohorts, deliverability dashboards, domain-level trends.' },
       { label: 'Best guided', tool: 'Sendlane', reason: 'Migration and deliverability support for invested programs.' },
       { label: 'Best volume pricing', tool: 'Brevo', reason: 'Affordable sends with basic hygiene tooling.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'sendlane', 'brevo', 'omnisend', 
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three deliverability scenarios</h2>
+      <h2>Proposed deliverability scenarios</h2>
       <p><strong>Scenario A — Candle brand post-BFCM recovery.</strong> Sequenzy sunset removed 18k non-openers in January; complaint rate dropped from 0.28% to 0.09%; inbox placement recovered before spring launch.</p>
       <p><strong>Scenario B — Pet food Klaviyo audit.</strong> Engagement-based send limits stopped daily blasts to cold segment; open rate rose 12 points on remaining cohort — revenue flat because sends targeted interested buyers.</p>
       <p><strong>Scenario C — Sourdough brand domain warm-up.</strong> Sendlane migration plan: 4-week volume ramp on dedicated subdomain; avoided spike penalty during Easter kit push.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'sendlane', 'brevo', 'omnisend', 
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy pay-per-email removes financial incentive to keep zombie profiles — you pay for sends delivered not list size. Encourages sunset discipline naturally.',
-      'Lifecycle-first sending patterns avoid daily promotional blasts that trigger complaint spikes.',
-      'Unified reputation approach when transactional and marketing share infrastructure — document warm-up plan.',
-      'Pair Google Postmaster Tools monitoring regardless of ESP.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a restrained sending pilot after authentication. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Authenticate a controlled domain, import only permitted recipients and inspect bounce, complaint and opt-out handling before expanding volume.", "Fit boundary: A sender is not an independent inbox-placement or DNS diagnostic service, and no inbox-rate guarantee follows from this shortlist. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo engagement reporting and sunset flow templates industry standard.',
       'Deliverability hub surfaces domain issues when configured.',
@@ -120,7 +115,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'sendlane', 'brevo', 'omnisend', 
       <p>Sunset policy: no open 90 days → re-engagement once; no open 180 days → suppress marketing unless re-confirms. Candle brands post-giveaway import especially need aggressive sunset.</p>
       <p>Volume ramp: new domain or ESP migration requires 4-week warm-up — do not jump from 10k to 100k sends because BFCM arrived.</p>
       <p>Complaint rate above 0.1% demands immediate frequency and relevance audit — usually offer mismatch or segment too broad, not ESP fault.</p>
-      <p>Sequenzy pay-per-email reduces zombie profile incentive. Klaviyo engagement dashboards best for diagnosing domain-level trends. Sendlane helps teams migrating off bad habits.</p>
+      <p>For a restrained sending pilot after authentication, budget campaigns and triggered mail from the same workload. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS.</p>
       <p>Post-BFCM January: quiet week, sunset peak bloat, seedlist test before spring launch. Ceramic studios sending daily in November need explicit rehab plan.</p>
     </article>
   </section>
@@ -179,7 +174,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'sendlane', 'brevo', 'omnisend', 
       <a class="link" href="/guides/deliverability">Deliverability guide</a>
       <a class="link" href="/guides/consent-compliance">Consent compliance</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Sendlane for guided deliverability migration.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Before using Sequenzy for a restrained sending pilot after authentication, map the current audience, waiting steps and send ownership. Authenticate a controlled domain, import only permitted recipients and inspect bounce, complaint and opt-out handling before expanding volume. Cut over only after the observed behavior matches the documented contract; no fixed migration duration is established.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 

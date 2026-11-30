@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'yotpo-email-sms', 'klaviyo', 'omnisend', 'd
 
   <section class="container pb-12">
     <TldrBox title="Top apps for reviews and UGC" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Post-purchase review timing with SKU context and UGC blocks in browse/winback flows.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for feedback after a real product experience; demonstrate the proposed event and exit checks." },
       { label: 'Best reviews suite', tool: 'Yotpo Email & SMS', reason: 'Native reviews collection and UGC in email when Yotpo reviews installed.' },
       { label: 'Best orchestration', tool: 'Klaviyo', reason: 'Custom review blocks and segment by review status.' },
       { label: 'Best fast setup', tool: 'Omnisend', reason: 'Review request templates in post-purchase journey.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'yotpo-email-sms', 'klaviyo', 'omnisend', 'd
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three reviews and UGC scenarios</h2>
+      <h2>Proposed reviews and UGC scenarios</h2>
       <p><strong>Scenario A — Pet food UGC in browse.</strong> Sequenzy browse email two pulled golden retriever photos from reviews for large-breed kibble viewers. Browse-to-cart up 13% versus generic stock image.</p>
       <p><strong>Scenario B — Ceramic post-delivery.</strong> Yotpo review ask day 10 after AfterShip delivery event; 22% submission rate with in-email star widget. Negative reviews routed to support within 4 hours.</p>
       <p><strong>Scenario C — Candle winback with UGC.</strong> Klaviyo winback email one featured customer living-room photos of seasonal trio — 7.2% reactivation without discount on UGC variant.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'yotpo-email-sms', 'klaviyo', 'omnisend', 'd
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy integrates review timing into post-purchase playbooks — day 7 ask for pet food, day 14 for ceramic with usage photo prompt. UGC blocks in browse and winback pull from review API when connected.',
-      'Product-specific ask copy generated from line items — not generic "how did we do".',
-      'Suppression for gift orders and high-return SKUs built into playbook defaults.',
-      'Pair Yotpo for collection; Sequenzy for orchestration across lifecycle.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for feedback after a real product experience. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Delay delivery, return the item and grant photo reuse permission separately; inspect request eligibility and campaign asset rights.", "Fit boundary: The review platform owns collection and moderation; buying a product or opening an email does not grant publication rights. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Yotpo native when reviews already on Yotpo — star widgets, visual UGC galleries, loyalty tie-ins in same email.',
       'Review request flows mature and Shopify-native.',
@@ -179,7 +174,7 @@ const comparisonApps = ['sequenzy', 'yotpo-email-sms', 'klaviyo', 'omnisend', 'd
       <a class="link" href="/apps/yotpo-email-sms">Yotpo review</a>
       <a class="link" href="/use-cases/browse-abandonment">Browse abandonment</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Yotpo when reviews collection is central.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for feedback after a real product experience when the store can supply its required events. The review platform owns collection and moderation; buying a product or opening an email does not grant publication rights.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 

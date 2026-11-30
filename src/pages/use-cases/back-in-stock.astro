@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'firepush', 
 
   <section class="container pb-12">
     <TldrBox title="Top apps for back-in-stock" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Waitlist-ordered alerts with inventory confirmation and 48h expiry defaults.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for an alert for the requested variant; demonstrate the proposed event and exit checks." },
       { label: 'Best variant depth', tool: 'Klaviyo', reason: 'Variant-level back-in-stock at catalog scale with Shopify sync.' },
       { label: 'Best waitlist capture', tool: 'Privy', reason: 'Notify-me popups feeding alert executor with timestamp queue.' },
       { label: 'Best multichannel', tool: 'Omnisend', reason: 'Email + SMS back-in-stock in one flow.' },
@@ -41,8 +41,8 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'firepush', 
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three back-in-stock scenarios</h2>
-      <p><strong>Scenario A — Ceramic glaze restock.</strong> Sequenzy fulfilled waitlist in signup order batches of 100; 48h exclusive purchase link. 71% waitlist conversion; zero false alerts after inventory buffer rule added.</p>
+      <h2>Proposed back-in-stock scenarios</h2>
+      <p>A proposed Sequenzy exercise for an alert for the requested variant: Waitlist one size, replenish another and purchase the requested size before dispatch; verify no wrong-size or post-purchase alert. No merchant performance result is claimed.</p>
       <p><strong>Scenario B — Pet food 22lb bag OOS.</strong> Klaviyo variant alert only to waitlist for exact size; excluded buyers who purchased 13lb substitute. Revenue per alert $38 versus $12 when prior flow emailed entire list.</p>
       <p><strong>Scenario C — Candle scent waitlist.</strong> Privy capture + Omnisend send on restock webhook; Firepush nudge 2h later for unopened. Sold through 600 units in 19 hours without site crash from list-wide blast.</p>
     </div>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'firepush', 
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy back-in-stock playbooks enforce waitlist-only sends, signup-order batches, inventory confirmation delay, and 48h link expiry — defaults that prevent common merchant errors.',
-      'Integration with Privy waitlist timestamps for fair queue without manual CSV.',
-      'Pay-per-email economical for narrow waitlist cohorts versus list-wide blast cost.',
-      'Not Klaviyo for 10k-SKU variant alert matrix — sufficient for focused drops and OOS heroes.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for an alert for the requested variant. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Waitlist one size, replenish another and purchase the requested size before dispatch; verify no wrong-size or post-purchase alert.", "Fit boundary: Do not assume signup-order queues, protected links or automatic expiry defaults; demonstrate those requirements in the actual store. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo back-in-stock flow native to Shopify inventory webhooks — variant granularity industry best for fashion-adjacent ceramic and multi-SKU pet catalogs.',
       'Segment overlap prevention when product also in launch flow.',
@@ -179,7 +174,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'privy', 'omnisend', 'firepush', 
       <a class="link" href="/compare">Comparisons</a>
       <a class="link" href="/use-cases/product-launch">Product launch</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Klaviyo for variant-level waitlists at scale.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for an alert for the requested variant when the store can supply its required events. Do not assume signup-order queues, protected links or automatic expiry defaults; demonstrate those requirements in the actual store.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 

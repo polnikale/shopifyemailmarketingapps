@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'omnisend', 'shopify-email', 'bre
 
   <section class="container pb-12">
     <TldrBox title="Top apps for email design" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Mobile-first lifecycle templates with Shopify product blocks and plain-language layout guidance.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a branded draft with a current product destination; demonstrate the proposed event and exit checks." },
       { label: 'Best dynamic blocks', tool: 'Klaviyo', reason: 'Product grids, reviews, and personalized blocks at scale.' },
       { label: 'Best templates speed', tool: 'Omnisend', reason: 'Ecommerce templates with drag-drop and mobile preview.' },
       { label: 'Best native Shopify', tool: 'Shopify Email', reason: 'Brand colors and products from admin with zero friction.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'omnisend', 'shopify-email', 'bre
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three email design scenarios</h2>
+      <h2>Proposed email design scenarios</h2>
       <p><strong>Scenario A — Ceramic studio replenishment.</strong> Sequenzy template: single hero planter photo, 3-line care copy, one reorder CTA. Mobile click rate 2.4× previous six-product desktop template.</p>
       <p><strong>Scenario B — Candle browse recovery.</strong> Klaviyo dynamic block: one scent image, two review quotes, add-to-cart. Image-off plain-text fallback included — 8% of opens still converted.</p>
       <p><strong>Scenario C — Sourdough kit welcome.</strong> Omnisend mobile preview caught 12px footer links — fixed to 16px before send. Unsubscribe complaints dropped; accessibility audit passed.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'omnisend', 'shopify-email', 'bre
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy design defaults favor single-job emails — one CTA, one product story, mobile-readable type. Agent copy suggests layout structure matching lifecycle moment not newsletter magazine.',
-      'Shopify product blocks sync price and image for cart and browse templates.',
-      'Plain-text generation paired with HTML for image-off clients.',
-      'Not deepest drag-drop freedom — optimized for retention clarity over creative chaos.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a branded draft with a current product destination. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Draft a product email, replace its catalog image and check mobile layout, text fallback and current variant destination before approval.", "Fit boundary: Keep human product-claim and accessibility review; AI generation is not independent inbox rendering certification. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo block library deepest — product feeds, reviews, custom HTML when needed.',
       'Template versioning and A/B on layout for data-driven design iteration.',

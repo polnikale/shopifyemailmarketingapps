@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'activecampaign', 'omnise
 
   <section class="container pb-12">
     <TldrBox title="Top apps for segmentation" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Lifecycle segments linked to playbooks — no orphan lists without actions.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a purchase segment with a current exit; demonstrate the proposed event and exit checks." },
       { label: 'Best depth', tool: 'Klaviyo', reason: 'Every Shopify event, predictive metrics, RFM native.' },
       { label: 'Best visual logic', tool: 'Drip', reason: 'Tag and event triggers on canvas with clear segment entry.' },
       { label: 'Best CRM overlap', tool: 'ActiveCampaign', reason: 'Ecommerce segments plus sales pipeline when B2B mix exists.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'activecampaign', 'omnise
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three segmentation scenarios</h2>
+      <h2>Proposed segmentation scenarios</h2>
       <p><strong>Scenario A — Mixed catalog pet + home.</strong> Sequenzy segments by last purchased collection — pet food buyers never receive ceramic planter promos unless cross-shop behavior detected. Campaign revenue per recipient up 28%.</p>
       <p><strong>Scenario B — Candle brand RFM.</strong> Klaviyo quarterly RFM recalc moved 400 customers from "VIP" to "at risk" with targeted winback not public sale. List overlap reduced from 34% to 11% after priority rules.</p>
       <p><strong>Scenario C — Sourdough wholesale overlap.</strong> ActiveCampaign segment excluded B2B tagged accounts from DTC promo automations — stopped accidental 20% on restaurant bulk orders.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'activecampaign', 'omnise
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy ties segments to lifecycle playbooks — creating "VIP ceramic collectors" also suggests launch and winback actions. Reduces orphan segments that inflate profile counts without revenue job.',
-      'Shopify order, product, tag, and consent fields available for segment builder with agent-assisted boolean logic.',
-      'Pay-per-email rewards shrinking over-segmented lists when teams prune inactive cohorts.',
-      'Not Klaviyo for 50-field predictive segment library — sufficient for operational Shopify segmentation.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a purchase segment with a current exit. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Qualify a repeat buyer, refund the qualifying line and unsubscribe before the campaign; inspect membership and suppression at dispatch.", "Fit boundary: A copied contact label is not a dynamic rule; confirm the source property and update cadence. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo benchmark for Shopify event granularity — viewed product, ordered collection, discount code used, churn risk.',
       'Segment performance and overlap reporting built in.',
@@ -180,7 +175,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'activecampaign', 'omnise
       <a class="link" href="/guides/segmentation">Segmentation guide</a>
       <a class="link" href="/use-cases/welcome-series">Welcome series</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate ActiveCampaign for CRM overlap segments.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for a purchase segment with a current exit when the store can supply its required events. A copied contact label is not a dynamic rule; confirm the source property and update cadence.</p>
   </section>
 
   <section class="container py-12">

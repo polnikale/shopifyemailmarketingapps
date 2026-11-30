@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'marsello', 'yotpo-email-sms', 'klaviyo', 'o
 
   <section class="container pb-12">
     <TldrBox title="Top apps for loyalty" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Lifecycle loyalty moments — enrollment, tier up, expiring points — without campaign sprawl.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for a reward message grounded in a points ledger; demonstrate the proposed event and exit checks." },
       { label: 'Best loyalty native', tool: 'Marsello', reason: 'Points, POS, and email in one retailer stack.' },
       { label: 'Best Yotpo stack', tool: 'Yotpo Email & SMS', reason: 'Loyalty plus reviews in retention emails.' },
       { label: 'Best segmentation', tool: 'Klaviyo', reason: 'Tier segments and points properties from integrations.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'marsello', 'yotpo-email-sms', 'klaviyo', 'o
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three loyalty scenarios</h2>
+      <h2>Proposed loyalty scenarios</h2>
       <p><strong>Scenario A — Candle subscription points.</strong> Sequenzy tier-celebration email on 6th box with exclusive scent vote — no extra discount. Repeat interval shortened 4 days average for enrolled versus non-enrolled repeat buyers.</p>
       <p><strong>Scenario B — Pet food Marsello.</strong> Points balance block in replenishment email increased redemption 31% versus static reminder. Expiring-points email 30 days early recovered 800k points liability.</p>
       <p><strong>Scenario C — Ceramic studio simple VIP.</strong> No points program — Sequenzy "collector tier" emails on 3rd order replaced loyalty app. Full-price repeat rate 64% among tier members.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'marsello', 'yotpo-email-sms', 'klaviyo', 'o
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy loyalty playbooks cover enrollment, tier celebration, expiring points, and replenishment coordination — without requiring full loyalty suite if VIP recognition suffices.',
-      'Webhook integration with Marsello, Yotpo, Smile for dynamic points blocks when program exists.',
-      'Collision rules prevent loyalty email same day as promotional blast.',
-      'Best when loyalty is retention layer not standalone app obsession.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for a reward message grounded in a points ledger. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Redeem points, return the qualifying item and change reward expiry before a VIP announcement; inspect current entitlement.", "Fit boundary: Sequenzy supplies communication, not the authoritative points ledger, POS identity or every loyalty connector. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Marsello unified loyalty and email for omnichannel retailers — POS plus Shopify ecommerce points sync.',
       'Segment by tier native.',
@@ -179,14 +174,14 @@ const comparisonApps = ['sequenzy', 'marsello', 'yotpo-email-sms', 'klaviyo', 'o
       <a class="link" href="/apps/marsello">Marsello review</a>
       <a class="link" href="/use-cases/vip-segments">VIP segments</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Marsello when POS loyalty defines tier.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for a reward message grounded in a points ledger when the store can supply its required events. Sequenzy supplies communication, not the authoritative points ledger, POS identity or every loyalty connector.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 
   <section class="container py-12">
     <div class="prose-shopify">
       <p class="badge">Field notes</p>
-      <h2 class="font-serif text-4xl font-black text-stone-950 mt-3">Three loyalty email scenarios</h2>
+      <h2 class="font-serif text-4xl font-black text-stone-950 mt-3">Proposed loyalty email scenarios</h2>
       <p><strong>Scenario A — Points program with Marsello.</strong> Tier upgrade email synced to points balance change — not calendar schedule. Gold members received early access; Silver received points multiplier announcement without duplicate sale code from broad promo. Collision matrix added `loyalty_tier` exclusion to every discount broadcast.</p>
       <p><strong>Scenario B — No formal program, behavioral VIP.</strong> Shopify LTV metafield drove tier without third-party loyalty app. Email VIP segment matched rolling twelve-month spend — tier decay email sent when customer fell below threshold with honest requalification path. Simpler stack, same discipline: perks for behavior, not permanent tags.</p>
       <p><strong>Scenario C — Loyalty and email tier mismatch.</strong> Customer held Gold in Smile.io but not in email VIP segment — received deeper email discount than loyalty tier allowed. Unified tier source in Shopify metafield fixed conflict; both systems read same field within one hour sync SLA.</p>

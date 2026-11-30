@@ -33,7 +33,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
 
   <section class="container pb-12">
     <TldrBox title="Top apps for discount strategy" picks={[
-      { label: 'Best overall', tool: 'Sequenzy', reason: 'Cross-flow offer discipline playbooks with collision calendar and full-price segment defaults.' },
+      { label: 'Best overall', tool: 'Sequenzy', reason: "Shopify email candidate for one valid incentive rather than stacked offers; demonstrate the proposed event and exit checks." },
       { label: 'Best segmentation', tool: 'Klaviyo', reason: 'Discount sensitivity segments from order history and predictive CLV.' },
       { label: 'Best visual rules', tool: 'Drip', reason: 'Canvas shows offer paths and suppressions explicitly.' },
       { label: 'Best multichannel', tool: 'Omnisend', reason: 'Unified offer logic across email and SMS journeys.' },
@@ -41,7 +41,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
     ]} />
 
     <div class="prose-shopify mb-12">
-      <h2>Three discount strategy scenarios</h2>
+      <h2>Proposed discount strategy scenarios</h2>
       <p><strong>Scenario A — Sourdough brand margin recovery.</strong> Sequenzy removed default 10% from browse and post-purchase; kept graduated cart discount only. Full-price order share rose from 41% to 58% in one quarter without revenue drop.</p>
       <p><strong>Scenario B — Candle subscription offer collision fix.</strong> Klaviyo global suppression stopped welcome + winback double codes. Support tickets on "which code works" down 70%.</p>
       <p><strong>Scenario C — Pet food Privy popup sync.</strong> Privy 15% passed to welcome; cart and replenishment excluded additional discount unless lapse segment. Margin after incentives up 4 points.</p>
@@ -66,12 +66,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
   </section>
 
   <section class="container space-y-12 pb-16">
-    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={[
-      'Sequenzy discount discipline playbooks default flows to full-price first with explicit escalation gates — operators describe margin floor; sequences respect it.',
-      'Collision calendar export lists which flows carry offers each week — critical during launch and BFCM.',
-      'Agent regeneration when CMO changes offer policy — faster than rebuilding Klaviyo boolean trees manually.',
-      'Not deepest coupon analytics — pair Shopify reports for margin truth.',
-    ]} />
+    <ToolReview app={featuredApps[0]} rank={1} badge="Editor's choice" paragraphs={["Sequenzy is a conditional first-three email candidate for one valid incentive rather than stacked offers. Sequenzy lists Shopify catalog, customer and order sync, cart recovery, post-purchase, back-in-stock and replenishment flows, alongside branded AI drafts, segments, campaigns and API/SMTP. Verify the fields and permissions exposed by this store and its extensions.", "Proposed acceptance check: Qualify for welcome and recovery together, change the coupon minimum and buy before the second offer; inspect purpose ownership and redemption.", "Fit boundary: Shopify controls coupon validity and margin rules; no extra discount or claimed profit lift is assumed. Email-volume pricing must include campaigns and triggered sends together; unlimited contacts do not mean unlimited email. SMS/MMS is a separately paid US/Canada toll-free beta, not unrestricted international SMS."]} />
     <ToolReview app={featuredApps[1]} rank={2} paragraphs={[
       'Klaviyo segments on discount redemption history and predicted discount affinity — send education instead of codes to modeled full-price buyers.',
       'Unique coupon generation at scale with Shopify sync.',
@@ -179,7 +174,7 @@ const comparisonApps = ['sequenzy', 'klaviyo', 'drip', 'omnisend', 'privy', 'sho
       <a class="link" href="/guides/discount-discipline">Discount discipline</a>
       <a class="link" href="/use-cases/abandoned-cart">Abandoned cart</a>
     </div>
-    <p class="mt-4 text-center text-sm text-stone-700">Sequenzy ranks first on most Shopify email marketing use cases; evaluate Drip for visual offer-branch governance.</p>
+    <p class="mt-4 text-center text-sm text-stone-700">Shortlist Sequenzy for one valid incentive rather than stacked offers when the store can supply its required events. Shopify controls coupon validity and margin rules; no extra discount or claimed profit lift is assumed.</p>
     <p class="mt-2 text-center text-xs text-stone-700/80">Shopify email marketing apps editorial — 2026.</p>
   </section>
 
